@@ -1,0 +1,634 @@
+{
+ "203": [
+  "Payouts: WorkMarket, Rise, Aeropay.",
+  "Funding: Payouts can be requested daily once the minimum is met. Minimum profit is $100. Profit split is 80% or 90% depending on compliance. Amounts are taken from your net profit. Meaning, with 80% payout, you need to request at least $125. With 90% payout, you need to request at least $112.",
+  "Account Sizes: $2K, $5K, $10K, $25K and $50K",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Drawdown: At checkout, you can choose a 2% Daily Loss Limit or No DLL and an 80% or 90% profit split. With the 2% DLL, you can’t lose more than 2% of your account size in one day, counted from where you start each day. The 4% Max Loss Limit is the same on every account and never moves. This customization will be carried to funded stage.",
+  "Buffer: No payout buffer, no consistency rule and no best-day rule.",
+  "Note:",
+  "News Trading: News trading is unrestricted in the challenge stage. In the Performance stage, profit made during news windows counts at only 40% (e.g., $1,000 in news-window profit counts as $400).",
+  "Copy trading is allowed across all accounts you own.",
+  "Expert Advisors - Third-party EAs are permitted, but using a shared or identical strategy across multiple users can lead to account termination. Each trader must use a unique EA.",
+  "HFT Rule - Cannot hold more than 50% of your trades for under 1 minute.",
+  "Risking your entire daily drawdown on a single trade is not permitted.",
+  "60-day inactivity rule applies to all Perpetual Futures accounts."
+ ],
+ "214": [
+  "Perpetuals: No-expiry contracts. Crypto trades 24/7; NQ and other index/commodity perps trade 24/5 (locked Fri 5 PM–Sun 6 PM ET).",
+  "Vest is backed by Coinbase and Jane Street.",
+  "Payouts: USDC",
+  "Payout: Claim profits from your Funded/Instant Account to your Primary Account (processed in ~24 hours), then withdraw USDC to an external wallet with a 1 USDC minimum. There’s no payout cap—you can claim as much and as often as you like. The $50K limit only applies to withdrawals from your Primary Account to your crypto wallet; withdrawals over $50K in 24 hours take an additional 24 hours to process.",
+  "Fees: One-time fee — no monthly subscription or activation fee",
+  "Leverage: Up to 75x on Funded Accounts (50x on NQ). No position limits beyond Max Drawdown, Daily Loss Limit (if any) and TLL.",
+  "Temporary Leverage Limits (TLL): News trading is allowed, but leverage is capped:",
+  "NFP, CPI, FOMC (15 min either side): 5x indices, 3x gold/silver",
+  "Single-stock earnings (same window): 1x on the reporting stock",
+  "Weekends (Fri 4 PM ET until reopen): 5x indices and FX, 3x gold/silver",
+  "Over-limit positions can be reduced, or fully closed if the account is >1% below starting capital.",
+  "Customization: 1-Step accounts can be customized with a 70%, 80% or 90% profit split, max drawdown of 6%, 7% or 8% and 5%, 10%, 15% or 20% profit target. You can trade up to 10 accounts at once; Instant Accounts count toward this limit, while Funded Accounts in Evaluation do not.",
+  "Other: Vest has a built-in trade copier called Multi-Account Trading. Enable it via Settings → Trading → Multi-Account Trading. It’s for KYC-verified users. Third-party trade copiers are not supported and are used at your own risk."
+ ],
+ "18": [
+  "Payouts: Rise or Wire",
+  "Funding: Minimum payout request is $250. Profit Split - 80-20 above $4k net profit (50-50 below 4k net profit).",
+  "Fees: TradeDay now charges a one-time fee.",
+  "Other: You can hold up to 10 evaluation accounts at once. The total is calculated across all evaluation account types and a maximum of 5 Funded Sim accounts.",
+  "Drawdown: intraday in the evaluation and when funded."
+ ],
+ "25": [
+  "Payouts: Rise or Wire",
+  "Funding: 80/20 above $4k net profit, 50/50 below $4K Net Profit.",
+  "Fees: TradeDay now charges a one-time fee.",
+  "Other: You can hold up to 10 evaluation accounts at once. The total is calculated across all evaluation account types and a maximum of 5 Funded Sim accounts.",
+  "Quick pay Drawdowns: (EOD in evaluation, intraday when funded).",
+  "Note: All Quick Pay Funded Sim accounts have an intraday drawdown, whatever the evaluation drawdown. There is no payout buffer."
+ ],
+ "165": [
+  "Payouts: WorkMarket, Rise, Aeropay.",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Funding: There is no minimum number of trading days required before requesting a payout. At least 1% profit must be made between payout requests.",
+  "Buffer: Every eligible profit amount is split 50/50 — 50% becomes the requestable payout portion and 50% remains in the account as buffer. After the first payout, the Static Drawdown Loss Level moves to the initial balance and stays there.",
+  "Other: Perpetuals allow 24/7 trading with no expiry (trade NQ round the clock, hold positions overnight). E8 Pro permits completely unrestricted news trading across both challenge and performance stages.",
+  "Note:",
+  "HFT Rule - Cannot hold more than 50% of your trades for under 1 minute.",
+  "Expert Advisors - Third-party EAs are permitted, but using a shared or identical strategy across multiple users can lead to account termination. Each trader must use a unique EA.",
+  "Daily Profit Cap - Fixed 2% daily profit cap based on initial balance. Excess profit is removed daily after rollover and does not count toward performance results.",
+  "Risking your entire daily drawdown on a single trade is not permitted.",
+  "60-day inactivity rule applies to all Perpetual Futures accounts."
+ ],
+ "210": [
+  "Payout: Rise and cryptocurrency (USDC)",
+  "Funding: Build a $2,600 safety net first; it can never be withdrawn, only profit above it is paid out. First payout: 8 trading days, 5 of them $150+ (up to 2 flipping days). After that: 5 days of $150+, no 8-day minimum, no flipping. 20% consistency (35% with add-on). $500 min, $1,500 max per request, no monthly cap.",
+  "Fees: No activation fee. One-time 30-day evaluation, manual extension at 50% of the regular price. Add-ons: EOD drawdown is available for $9.50 with a 50% promotional discount (original price $19). It is chosen at evaluation purchase only, carries over to funded. 35% consistency $15 and PA reset $349, both chosen at activation only.",
+  "Other: No DLL in eval or funded. No consistency in eval. 5-second minimum hold (profit on shorter trades doesn't count). No bots. News trading and DCA allowed. Max 5 funded accounts per trader or IP. Live accounts with Edgeclear; can move to live at any time. Balance becomes uncapped after 4 consecutive months of withdrawing the full cap."
+ ],
+ "87": [
+  "Payouts via Rise or Crypto.",
+  "Blueberry just launched a futures prop. They are a broker backed prop with a history in forex. They offer a web based platform called Blackarrow.",
+  "Max payout per 5 day cycle is $2,500. Minimum payout per cycle: $500. Eligibility: At least 5 profitable days in the cycle, each with $200+ in profit. $3500 is the max for 100K accounts and $4500 is the cap for $150K accounts.",
+  "Account buffer: After payout, at least $2,100 must remain in the account. If the balance falls below this buffer, the account may be closed and remaining profits split 60/40.",
+  "To qualify for a live trading account at Blueberry Futures, a trader must complete 7 successful payout cycles, or withdraw a total of $28,000. Live accounts begin with:",
+  "$2,000 drawdown limit, 2 mini contracts or 20 micros",
+  "End-of-Day drawdown only",
+  "You cannot execute new trades 3 minutes before and 3 minutes after a Red Folder (High Impact) news event. You can hold existing positions.",
+  "DCA is restricted to only 2 add ons.",
+  "No rebills: this is a 30-day, one-time-purchase challenge.",
+  "Manual scalping is allowed. Tick-scalping and HFT are not.",
+  "Blueberry allows automation only if you built it, it runs your own strategy and support approved it."
+ ],
+ "113": [
+  "Payouts: Rise, Bank Transfer, USDT, USDC",
+  "Funding: Flex 50K, eligibility includes 5 benchmark days of $200, minimum profit $500, minimum payout request $250, and the payout is up to 50% of profit capped at $1,500. 5 Accounts allowed - maximum $750,000 allocation.",
+  "Fees: One-time fee. No setup cost! No activation or Monthly Fee. No time limits.",
+  "Other: Max 5:1 Risk Reward per trade. Only Financial Juice is recognized for determining news timing. Other sources may not align with FNF's policy and will not be accepted in dispute cases.",
+  "Micro scalping restriction is that no more than 40% of trades can be under 10 seconds. 1st offense will be a warning only.",
+  "Note: There’s no minimum “days to pass” requirement for the Flex Challenge. The Flex 50K Challenge is passed by hitting the $2,500 profit target (and following the rules)."
+ ],
+ "50": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: Traders can withdraw once they reach the profit target. Payouts are now unlimited requests with no minimum or time limit between payouts. They do not allow withdrawal past the drawdown value. Funded accounts must keep a minimum balance of $52,500 on the $50K account ($2,500 buffer) before a payout, Same-day or 3-month spread. 8 trading days requirement applies. $1.5K Cap (Removed After 4th Withdrawal)",
+  "Fees: One-time fee.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "A 40% consistency rule now applies to all evaluation accounts to ensure long-term program sustainability.",
+  "Merit Systems: Up to 10 Funded Accounts now. Starting at 4 Standards, 4 Express, and 2 Instants.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts.",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "90": [
+  "Payouts: Rise",
+  "Funding: Minimum payout $500, maximum $1,700 per payout, and never more than 50% of total account profit. To request, you need 5 qualifying days of $150+ with 40% consistency, or 3 with 50%. Unwithdrawn profit carries forward; after the first payout each cycle must be net profitable. This is a broker-backed prop firm — a real path to a scalable live funded account. Live eligibility is triggered after 3 payouts on one Master account, 5 cumulative payouts across accounts, or $30,000 in total sim payouts (Risk Desk may promote earlier, as early as after the 2nd payout). Live accounts offer daily payouts (above starting balance + $100) with no payout caps. Moving to Live forfeits all active sim accounts, and total Live funding is capped at $10,000. If you fail your Live account with no Live accounts remaining, a 30-day wait applies before purchasing new accounts.",
+  "Fees: One-time fee, no activation fee, no monthly fee.",
+  "Trading days and consistency: choose 40% or 50% at checkout. The evaluation needs at least 3 trading days at 40% or 2 at 50%. Your choice stays fixed for the life of the account, including resets.",
+  "Daily loss limit: optional, $1,200 or none, chosen separately for the evaluation and the funded account.",
+  "Inactivity: the account is deactivated after 20 trading days or 30 calendar days with no trades, whichever comes first."
+ ],
+ "23": [
+  "Payouts: Bank wire, Crypto.",
+  "Funding: 80% profit split. First payout: 5 profitable trading days with at least $150 profit each (accounts created before 27 July 2026 needed $200 per day). Days don't need to be consecutive. Later payouts: 5 new qualifying days and net profit above your post-payout balance (even $0.01). Each request can be up to 50% of your profit buffer, capped per request. For accounts bought on or after 2 Dec 2026 the cap is $2,000 on $50K. Accounts bought earlier keep $2,500 for life. Profit above the cap stays in the account for later payouts.",
+  "Fees: One-time fee. Monthly data fee in live account.",
+  "Other: 30-day Challenge. 40% consistency in the Challenge only: going over raises the target instead of failing. Daily Pause of $1,000 in the Challenge only. No overnight or weekend holding: positions are force-closed at 14:55 CT. Copy trading is allowed across up to 5 of your own accounts, but copying other traders is banned. Bots: only Replikanto FlowBots Compliance Edition on NinjaTrader.",
+  "Banned: hedging, microscalping, high-frequency trading, account rolling. Accounts are closed after 21 days without a trade. VPN is allowed, but sharing an IP or device across accounts is not.",
+  "Note: You can buy as many accounts as you like but hold only 5 active Earning accounts at once. Earning accounts start at 2 Std / 20 Micros on $50K and scale up with profit."
+ ],
+ "190": [
+  "Perpetuals: No-expiry contracts. Crypto trades 24/7; NQ and other index/commodity perps trade 24/5 (locked Fri 5 PM–Sun 6 PM ET).",
+  "Vest is backed by Coinbase and Jane Street.",
+  "Payouts: USDC",
+  "Payout: Claim profits from your Funded/Instant Account to your Primary Account (processed in ~24 hours), then withdraw USDC to an external wallet with a 1 USDC minimum. There’s no payout cap—you can claim as much and as often as you like. The $50K limit only applies to withdrawals from your Primary Account to your crypto wallet; withdrawals over $50K in 24 hours take an additional 24 hours to process.",
+  "Fees: One-time fee — no monthly subscription or activation fee",
+  "Leverage: Up to 75x on Funded Accounts (50x on NQ). No position limits beyond Max Drawdown, Daily Loss Limit (if any) and TLL.",
+  "Temporary Leverage Limits (TLL): News trading is allowed, but leverage is capped:",
+  "NFP, CPI, FOMC (15 min either side): 5x indices, 3x gold/silver",
+  "Single-stock earnings (same window): 1x on the reporting stock",
+  "Weekends (Fri 4 PM ET until reopen): 5x indices and FX, 3x gold/silver",
+  "Over-limit positions can be reduced, or fully closed if the account is >1% below starting capital.",
+  "Customization: 1-Step accounts can be customized with a 70%, 80% or 90% profit split, max drawdown of 6%, 7% or 8% and 5%, 10%, 15% or 20% profit target. You can trade up to 10 accounts at once; Instant Accounts count toward this limit, while Funded Accounts in Evaluation do not.",
+  "Other: Vest has a built-in trade copier called Multi-Account Trading. Enable it via Settings → Trading → Multi-Account Trading. It’s for KYC-verified users. Third-party trade copiers are not supported and are used at your own risk."
+ ],
+ "196": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: Minimum payout request: $500. Payout maximum is the amount of simulated profits above the buffer. If you meet or exceed the daily profit threshold, you are automatically moved to live (50K: $8,000/day). Maximum simulated profit paid during the move to live is $15,000, regardless of account size or number of accounts. Any profits above the cap cannot be withdrawn.",
+  "Fees: One-Time Fee, Customize your account at purchase. Choose Daily Loss Limit (On/Off) and Evaluation Drawdown (Intraday or End-of-Day), Funded Drawdown (Intraday or End-of-Day). Intraday drawdown has a lower evaluation price, while End-of-Day offers more flexibility.",
+  "Buffer: Initial Max Loss Limit + $100 (50K account = $2,100).",
+  "Other: Trading red folder news on funded accounts is not permitted and is a hard breach. You must be flat from 1 minute before until 1 minute after the news event.",
+  "***Important: Accounts with DLL now enjoy on demand Payouts. You can now request a payout as soon as your dashboard shows all objectives complete. If you're on a Daily plan, you can request more than once from the same account in a single session. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "178": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: You need 5 trading days with $150+ profit to request a payout, plus a positive net profit (at least $1) in each payout cycle; both reset after every approved payout. Minimum payout request: $500. Maximum payout request: 50% of your profit, up to $2,000. Requesting a payout locks your drawdown at $50,100. You can take up to 5 payouts from each LucidFlex account.",
+  "Fees: One-time fee; no activation fee.",
+  "Optional Consistency: choose 40% consistency (standard, 3+ days to pass) or 50% consistency (paid add-on, 2+ days to pass) for the evaluation; funded accounts have no consistency rule.",
+  "Other: After payout 5, your account enters Lucid's live review pool, and the risk team decides each move to live case by case.",
+  "Update: With DLL on, you get on-demand payouts: once your dashboard shows all objectives complete, you can request a payout during the session, including that session's profit. Objectives update within 5–30 minutes of your last closed trade. With DLL off, payouts follow the end-of-day schedule. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "170": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "204": [
+  "Payouts: Plaid (US banks — instant or ACH), Wise, Routable or PayPal. Wallet withdrawals of $250 or less carry a $50 fee.",
+  "Funding: Withdraw from Day 1 in PRO once you build the $2,000 buffer (balance of $52,000). After that, no withdrawal restrictions on profits above the buffer — 80/20 split, no withdrawal limit, no payout windows, no minimum profit days. PRO daily profit limit of $10,000 (open positions close and trading pauses until the next session — it's not a payout cap).",
+  "Fees: Monthly fees till you pass eval or cancel. PRO reset $649",
+  "Drawdown: $2,000 intraday trailing at every stage — Test, PRO and PRO+. It trails unrealized highs and stops trailing once it reaches the $50,000 starting balance, then stays static. No daily loss limit.",
+  "other:",
+  "PRO and PRO+ must be flat 1 minute before and after FOMC, NFP and CPI. Trade at least one day per calendar month to keep a funded account active. Up to 5 active funded accounts, and up to 10 passed tests can be activated within 30 days.",
+  "Update: PRO+ accounts must stop trading by 4:01 PM ET on days when certain earnings reports are released. PRO and Test accounts can keep trading until 4:55 PM ET as usual."
+ ],
+ "195": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: Minimum payout request: $500. Payout maximum is the amount of simulated profits above the buffer. If you meet or exceed the daily profit threshold, you are automatically moved to live (50K: $8,000/day). Maximum simulated profit paid during the move to live is $15,000, regardless of account size or number of accounts. Any profits above the cap cannot be withdrawn.",
+  "Fees: One-Time Fee, Customize your account at purchase. Choose Daily Loss Limit (On/Off) and Evaluation Drawdown (Intraday or End-of-Day), Funded Drawdown (Intraday or End-of-Day). Intraday drawdown has a lower evaluation price, while End-of-Day offers more flexibility.",
+  "Buffer: Initial Max Loss Limit + $100 (50K account = $2,100).",
+  "Other: Trading red folder news on funded accounts is not permitted and is a hard breach. You must be flat from 1 minute before until 1 minute after the news event.",
+  "***Important: Accounts with DLL now enjoy on demand Payouts. You can now request a payout as soon as your dashboard shows all objectives complete. If you're on a Daily plan, you can request more than once from the same account in a single session. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "22": [
+  "Payouts: Rise, Crypto, Deal, Bayzat",
+  "Funding: Paid once a week. The prop firms process withdrawals once a week, on Wednesdays. Your withdrawal request needs to be emailed to the proprietary trading firm by 2pm on the prior Friday to ensure the withdrawal goes out the next Wednesday. Once five qualifying days ($150 for 50K account) have been completed, the trader can request a withdrawal (minimum $100). For the next withdrawal request, the five-day count starts over",
+  "Fees: Monthly fees till you pass eval or cancel. Free reset when rebilled. The one-time activation fee of $139 is deducted only from your first successful withdrawal.",
+  "Other: Pass eval and move to a LiveSim or a Live account. Account limits are up to 5 evaluations per email and 3 funded accounts (3 LiveSim® or 2 LiveSim® + 1 Live).",
+  "Update:",
+  "For subscriptions purchased on or after November 2, 2026:",
+  "Fixed contract limits replace the Progression Ladder in evaluation and funded stages. Five profitable days are required before each withdrawal.",
+  "Subscriptions purchased before the rule update, along with any funded trading accounts resulting from them, remain under the rules that were in place when the subscription was purchased."
+ ],
+ "150": [
+  "Payout: Wise, Crypto, Revolut bank wire, and instant withdrawal via Visa Direct and Mastercard Send (Mastercard Send is not available for US clients).",
+  "Funding: To become eligible to request a payout, you must trade on at least 4 trading days within the payout cycle, each meeting a minimum daily profit of $150. At least 50% of your payout request must come from profit earned in the current cycle, not carried over from previous cycles. You may request to withdraw up to 50% of your Profit above the Initial Simulated Capital.",
+  "Fees: No Activation Fees. Recurring monthly subscription, not a one-time fee. You can cancel your Evaluation subscription at any time.",
+  "Other: Copy trading across your own accounts is permitted, provided each account independently and fully complies with all applicable rules. DLL on Growth Sim Funded is $1000 (Soft)",
+  "Sim-Funded Accounts (both Pro and Growth) do not have a buffer requirement. A buffer only applies to Live Accounts, where traders must clear a profit threshold equal to the maximum drawdown value before requesting their first payout."
+ ],
+ "184": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: You need 5 trading days with $150+ profit to request a payout, plus a positive net profit (at least $1) in each payout cycle; both reset after every approved payout. Minimum payout request: $500. Maximum payout request: 50% of your profit, up to $2,000. Requesting a payout locks your drawdown at $50,100. You can take up to 5 payouts from each LucidFlex account.",
+  "Fees: One-time fee; no activation fee.",
+  "Optional Consistency: choose 40% consistency (standard, 3+ days to pass) or 50% consistency (paid add-on, 2+ days to pass) for the evaluation; funded accounts have no consistency rule.",
+  "Other: After payout 5, your account enters Lucid's live review pool, and the risk team decides each move to live case by case.",
+  "Update: With DLL on, you get on-demand payouts: once your dashboard shows all objectives complete, you can request a payout during the session, including that session's profit. Objectives update within 5–30 minutes of your last closed trade. With DLL off, payouts follow the end-of-day schedule. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "86": [
+  "Payouts via Rise or Crypto.",
+  "Blueberry just launched a futures prop. They are a broker backed prop with a history in forex. They offer a web based platform called Blackarrow - similar to Tradovate.",
+  "Max payout per 5 day cycle is $2,500. Minimum payout per cycle: $500. Eligibility: At least 5 profitable days in the cycle, each with $200+ in profit. $3500 is the max for 100K accounts and $4500 is the cap for $150K accounts.",
+  "Account buffer: After payout, at least $2,100 must remain in the account. If the balance falls below this buffer, the account may be closed and remaining profits split 60/40.",
+  "To qualify for a live trading account at Blueberry Futures, a trader must complete 7 successful payout cycles, or Withdraw a total of $28,000. Live accounts begin with:",
+  "$2,000 drawdown limit, 2 mini contracts or 20 micros",
+  "End-of-Day drawdown only",
+  "You cannot execute new trades 3 minutes before and 3 minutes after a Red Folder (High Impact) news event. You can hold existing positions.",
+  "DCA is restricted to only 2 add ons.",
+  "No rebills: this is a 30-day, one-time-purchase challenge.",
+  "Manual scalping is allowed. Tick-scalping and HFT are not.",
+  "Blueberry allows automation only if you built it, it runs your own strategy and support approved it"
+ ],
+ "211": [
+  "Payouts: Rise, Crypto, Deal, Bayzat",
+  "Funding: Paid once a week, on Wednesdays. Withdrawal requests must be emailed by 2pm CT on the prior Friday to go out the next Wednesday. Before each withdrawal request you need 5 winning days of $150+ net profit each, and the payout cycle must be net positive. Profit split is 90% on LiveSim®. Maximum payout request is $2,000 for the first two payouts and $2,500 from the third onward. Only 50% of each approved request is paid out; the other half stays in your LiveSim® account and counts toward future payouts. Minimum gross withdrawal is $250.EOD drawdown locks at $50,100 once your end-of-day balance reaches $52,100, or as soon as you submit your first payout request.",
+  "Fees: One-time payment for 60 calendar days of evaluation access. No monthly subscription and no rebilling. $0 activation fee for both LiveSim® and Live.",
+  "Other: After 3 approved LiveSim® payouts you're eligible for review to move to Live. You can hold up to 3 funded accounts at once, with only 1 of them Live. News trading is allowed. You must now place at least one trade every 7 calendar days to keep your Evaluation and LiveSim® accounts active."
+ ],
+ "118": [
+  "Payouts: Rise or Wire",
+  "Funding: Minimum payout request is $250. Min Profitable Days - 5 x $150. Position Limit when funded - 2 contracts (or 20 Micros)",
+  "(scales +1 contract per $2k profit at EOD). Payout Cap Per Withdrawal for a 50K Account is 50% of Account Balance, with a Maximum payout of $1,500 and $1,875 for a 100K Account.",
+  "Fees: TradeDay now charges a one-time fee.",
+  "Other: All Fast Pass Funded Sim accounts are set up with End-of-Day (EOD) Drawdowns. Quick pay Drawdowns: (EOD in evaluation, intraday when funded).",
+  "You can hold up to 10 evaluation accounts at once. The total is calculated across all evaluation account types and a maximum of 5 Funded Sim accounts"
+ ],
+ "93": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: Traders can withdraw once they reach the profit target. Payouts are now unlimited requests with no minimum or time limit between payouts. They do not allow withdrawal past the drawdown value. Funded accounts must keep a minimum balance of $52,500 on the $50K account ($2,500 buffer) before a payout, Same-day or 3-month spread. 8 trading days requirement applies. $1.5K Cap (Removed After 4th Withdrawal)",
+  "Fees: One-time fee.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "A 40% consistency rule now applies to all evaluation accounts to ensure long-term program sustainability.",
+  "Merit Systems: Up to 10 Funded Accounts now. Starting at 4 Standards, 4 Express, and 2 Instants.",
+  "Update (03/03/26): • Move 2 Live Initiative – Officially LIVE • No daily loss limit • Overnight trading allowed • News trading allowed • 20-day inactivity rule • 25% violation grace • No hedging • 90 days to pass on PA.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts.",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "8": [
+  "Payouts: Plaid (US banks — instant or ACH), Wise, Routable or PayPal. Wallet withdrawals of $250 or less carry a $50 fee",
+  "Funding: Withdraw from Day 1 in PRO once you build the $2,000 buffer (balance of $52,000). After that, no withdrawal restrictions on profits above the buffer — 80/20 split, no withdrawal limit, no payout windows, no minimum profit days. PRO daily profit limit of $10,000 (open positions close and trading pauses until the next session — it's not a payout cap).",
+  "Fees: Monthly fees till you pass eval or cancel. PRO reset $649",
+  "Drawdown: $2,000 trailing, and the type changes by stage — End of Day in Test (only your closing balance moves it), Intraday in PRO (unrealized highs move it), End of Day again in PRO+. It stops trailing once it reaches the $50,000 starting balance, then stays static. No daily loss limit.",
+  "other:",
+  "PRO and PRO+ must be flat 1 minute before and after FOMC, NFP and CPI. Trade at least one day per calendar month to keep a funded account active. Up to 5 active funded accounts, and up to 10 passed tests can be activated within 30 days.",
+  "Update: PRO+ accounts must stop trading by 4:01 PM ET on days when certain earnings reports are released. PRO and Test accounts can keep trading until 4:55 PM ET as usual."
+ ],
+ "21": [
+  "Payout: Rise. Request anytime, no payout window.",
+  "Funding: Minimum payout $1,000. Maximum payout $1,200 for the first payout and $2,000 after that. Each payout needs 7 winning days of $200+ and 35% consistency. First payout needs $3,000 profit; each later payout needs $2,000 of rebuilt profit. This is a broker-backed prop firm — a real path to a scalable live funded account. Live eligibility is triggered after 3 payouts on one Master account, 5 cumulative payouts across accounts, or $30,000 in total sim payouts (Risk Desk may promote earlier, as early as after the 2nd payout). Live accounts offer daily payouts (above starting balance + $100) with no payout caps. Moving to Live forfeits all active sim accounts, and total Live funding is capped at $10,000. If you fail your Live account with no Live accounts remaining, a 30-day wait applies before purchasing new accounts.",
+  "Fees: Monthly subscription; activation fee when you pass.",
+  "Other: There's no DLL in eval or funded. News trading allowed in evaluation. Funded accounts can't trade from 2 minutes before to 2 minutes after Tier-1 news.",
+  "Inactivity: the account is deactivated after 20 trading days or 30 calendar days with no trades, whichever comes first."
+ ],
+ "20": [
+  "Payouts: Rise",
+  "Funding: To request a payout, you need total profit of $500 or more. Minimum payout request: $500. Maximum payout request: 50% of your total profit, capped at $2,000 per payout cycle. You can request a payout every 5 winning days. A winning day is a trading day with $150 or more in profit. Processing time: 2 business days.",
+  "Fees: One-time fee; no activation fee. Reset fee applies. At purchase, you can choose a profit split add-on (raises your split to 100%). You can also add $250 Extra Drawdown and Remove DLL by paying 15% extra individually.",
+  "Other: You can hold up to 5 active accounts in total across all Futureify plans and stages. You can use expert advisors (EAs) and automated trading scripts on all account types with no permission or setup request needed.",
+  "Note:",
+  "FX Prop Crossover. VPN allowed, however not during KYC.",
+  "All-or-nothing approach: You can't use maximum leverage on a single position or rely on loss limits as a stop-loss strategy.",
+  "Tick or micro scalping: You can't take trades with minimal movement (such as fewer than 10 ticks) without a clear plan, and open and close positions quickly to make small profits.",
+  "EAs and automated scripts: You can't run EAs or scripts that break the terms and conditions or the prohibited trading strategies policy, which includes latency arbitrage, micro scalping, exploiting platform glitches, and news trading.",
+  "Inactivity: To maintain an active status on both Evaluation and Funded accounts, you must execute at least 1 trade every 3 weeks."
+ ],
+ "155": [
+  "Payouts: WorkMarket, Rise, Aeropay.",
+  "Funding: There is no minimum number of trading days required before requesting a payout. At least 1% profit must be made between payout requests.",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Buffer: Every eligible profit amount is split 50/50 — 50% becomes the requestable payout portion and 50% remains in the account as buffer. After the first payout, the Static Drawdown Loss Level moves to the initial balance and stays there.",
+  "Other: Perpetuals allow 24/7 trading with no expiry (trade NQ round the clock, hold positions overnight). E8 Pro permits completely unrestricted news trading across both challenge and performance stages.",
+  "Note:",
+  "HFT Rule - Cannot hold more than 50% of your trades for under 1 minute.",
+  "Expert Advisors - Third-party EAs are permitted, but using a shared or identical strategy across multiple users can lead to account termination. Each trader must use a unique EA.",
+  "Daily Profit Cap - Fixed 2% daily profit cap based on initial balance. Excess profit is removed daily after rollover and does not count toward performance results.",
+  "Risking your entire daily drawdown on a single trade is not permitted.",
+  "60-day inactivity rule applies to all Perpetual Futures accounts."
+ ],
+ "149": [
+  "Payout: Wise, Crypto, Revolut bank wire, and instant withdrawal via Visa Direct and Mastercard Send (Mastercard Send is not available for US clients).",
+  "Funding: Minimum eligibility for funding is 5 days & $200+. You may request to withdraw up to 100% of your Profit above the Initial Simulated Capital. Please note that the final amount of your payout is further influenced by the payout cap and payout ratio. The minimum amount available for payout is $20. To submit a payout request, at least 50% of the requested amount must represent new profit generated during the current payout cycle, not carried-over profit from prior cycles.",
+  "Fees: No Activation Fees. Recurring monthly subscription, not a one-time fee.",
+  "Other: Copy trading across your own accounts is permitted, provided each account independently and fully complies with all applicable rules.",
+  "DLL: The Pro Account applies a Hard Daily Loss Limit in the Evaluation. If the limit is breached, the Evaluation is unsuccessful. The DLL in Sim Funded is $1000 (Hard).",
+  "Sim-Funded Accounts (both Pro and Growth) do not have a buffer requirement. A buffer only applies to Live Accounts, where traders must clear a profit threshold equal to the maximum drawdown value before requesting their first payout."
+ ],
+ "186": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: Minimum payout request: $500. Payout maximum is the amount of simulated profits above the buffer. If you meet or exceed the daily profit threshold, you are automatically moved to live (50K: $8,000/day). Maximum simulated profit paid during the move to live is $15,000, regardless of account size or number of accounts. Any profits above the cap cannot be withdrawn.",
+  "Fees: One-Time Fee, Customize your account at purchase. Choose Daily Loss Limit (On/Off) and Evaluation Drawdown (Intraday or End-of-Day), Funded Drawdown (Intraday or End-of-Day). Intraday drawdown has a lower evaluation price, while End-of-Day offers more flexibility.",
+  "Buffer: Initial Max Loss Limit + $100 (50K account = $2,100).",
+  "Other: Trading red folder news on funded accounts is not permitted and is a hard breach. You must be flat from 1 minute before until 1 minute after the news event.",
+  "***Important: Accounts with DLL now enjoy on demand Payouts. You can now request a payout as soon as your dashboard shows all objectives complete. If you're on a Daily plan, you can request more than once from the same account in a single session. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "88": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: You need 5 trading days with $150+ profit to request a payout, plus a positive net profit (at least $1) in each payout cycle; both reset after every approved payout. Minimum payout request: $500. Maximum payout request: 50% of your profit, up to $2,000. Requesting a payout locks your drawdown at $50,100. You can take up to 5 payouts from each LucidFlex account.",
+  "Fees: One-time fee; no activation fee.",
+  "Optional Consistency: choose 40% consistency (standard, 3+ days to pass) or 50% consistency (paid add-on, 2+ days to pass) for the evaluation; funded accounts have no consistency rule.",
+  "Other: After payout 5, your account enters Lucid's live review pool, and the risk team decides each move to live case by case.",
+  "Update: With DLL on, you get on-demand payouts: once your dashboard shows all objectives complete, you can request a payout during the session, including that session's profit. Objectives update within 5–30 minutes of your last closed trade. With DLL off, payouts follow the end-of-day schedule. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "205": [
+  "Payouts: Plaid (US banks — instant or ACH), Wise, Routable or PayPal. Wallet withdrawals of $250 or less carry a $50 fee",
+  "Funding: Withdraw from Day 1 in PRO once you build the $2,000 buffer (balance of $52,000). After that, no withdrawal restrictions on profits above the buffer — 80/20 split, no withdrawal limit, no payout windows, no minimum profit days. PRO daily profit limit of $10,000 (open positions close and trading pauses until the next session — it's not a payout cap).",
+  "Fees: Monthly fees till you pass eval or cancel. PRO reset $759",
+  "Drawdown: $2,000 End of Day trailing at every stage — Test, PRO and PRO+. Only your closing balance moves it; unrealized profits during the session don't. It stops trailing once it reaches the $50,000 starting balance, then stays static.",
+  "Daily Loss Limit: $1,000 in Test, PRO and PRO+.",
+  "The DLL counts your loss from where you started the day, including open trades and commissions. Profits made earlier that day give you extra room. When you hit it, all trades close and you're done for the day.",
+  "- Balance still $50,000 or more → Soft breach:",
+  "- Balance below $50,000 → Hard breach",
+  "Examples:",
+  "- Start Day 1 at $50,000 → lose $1,000 → $49,000 = account fails",
+  "- Start the day at $50,600 → lose $1,000 → $49,600 = account fails",
+  "- Start the day at $51,500 → lose $1,000 → $50,500 = paused until next session only",
+  "other:",
+  "PRO and PRO+ must be flat 1 minute before and after FOMC, NFP and CPI. Trade at least one day per calendar month to keep a funded account active. Up to 5 active funded accounts, and up to 10 passed tests can be activated within 30 days.",
+  "Update: PRO+ accounts must stop trading by 4:01 PM ET on days when certain earnings reports are released. PRO and Test accounts can keep trading until 4:55 PM ET as usual."
+ ],
+ "3": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: With the DLL on, you can request a payout on demand during the trading session from profit made that session, once your dashboard shows all objectives complete. Minimum payout request: $500. You need at least $500 profit in each payout cycle. Maximum payout request: $2,000 (payout 1), $2,500 (payouts 2–5). Payout 5 is the final payout. Your share of each payout is 90%. Under the 40% consistency rule, your largest single-day profit can be at most 40% of your total profit in the payout cycle, so you need at least 3 profitable days per cycle. The rule resets after each payout.",
+  "Buffer & MLL Lock: The required buffer is $52,100 ($50,000 + $2,000 max loss limit + $100). You can’t take a payout from the buffer. Once your account closes above $52,100, your end-of-day (EOD) max loss limit (MLL) locks at $50,100 and no longer moves. Minimum balance required: $52,600 for a $500 payout, $54,100 for the maximum payout 1, and $54,600 for the maximum payouts 2–5. If a trade drops your balance into the buffer before your payout is approved, your request may be denied.",
+  "Transition to Live: After payout 5, you enter Lucid’s live review pool. The risk team decides when you move live and can move you earlier. Each funded account needs at least 1 payout to move live. Live accounts start at a $0 balance with a $2,000 EOD drawdown, no DLL, and daily payouts. All your simulated accounts close when you move live.",
+  "Daily Loss Limit & LucidScale DLL: In the evaluation, your DLL is a fixed $1,200 that doesn’t change. In the funded account, you start with the same $1,200 fixed DLL while your balance stays below $52,100. Once your account closes above $52,100, the LucidScale DLL replaces it: 60% of your highest EOD profit. The LucidScale DLL rises as your account grows and never decreases, even if your account draws down. Hitting the DLL is a soft breach (trading paused until the next session)."
+ ],
+ "131": [
+  "Payouts: Rise, Plane",
+  "Funding: Payout limits scale as you go: $1,250 (1st–2nd), $2,250 (3rd–4th), and $3,250 (5th+).",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Other: Traders using Futures products can have an unlimited number of evaluation accounts. The maximum E8 Trader (Simulated Funded) you can have is limited to 5. The maximum number of E8Pro Dedicated accounts is 1. Inactivity rule of 7 days for both the evaluation and funded accounts. 5 winning trading days unlock 50% payout share, and 10 winning trading days unlock 100% payout share. Minimum winning trading days between each payout request: 5. News trading on evals only.",
+  "Note: There is no daily loss limit in the eval stage but there is a daily pause of 2% on the E8 Trader stage. Tick Scalping - A minimum of 50% of all profits must come from trades with a holding period of no less than 10 seconds."
+ ],
+ "140": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto",
+  "Funding: Minimum payout request: $500. Payout maximum is the amount of simulated profits above the buffer. If you meet or exceed the daily profit threshold, you are automatically moved to live (50K: $8,000/day). Maximum simulated profit paid during the move to live is $15,000, regardless of account size or number of accounts. Any profits above the cap cannot be withdrawn.",
+  "Fees: One-Time Fee, Customize your account at purchase. Choose Daily Loss Limit (On/Off) and Evaluation Drawdown (Intraday or End-of-Day), Funded Drawdown (Intraday or End-of-Day). Intraday drawdown has a lower evaluation price, while End-of-Day offers more flexibility.",
+  "Buffer: Initial Max Loss Limit + $100 (50K account = $2,100).",
+  "Other: Trading red folder news on funded accounts is not permitted and is a hard breach. You must be flat from 1 minute before until 1 minute after the news event.",
+  "***Important: Accounts with DLL now enjoy on demand Payouts. You can now request a payout as soon as your dashboard shows all objectives complete. If you're on a Daily plan, you can request more than once from the same account in a single session. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "145": [
+  "Payouts: via bank transfer or crypto",
+  "Caps are:",
+  "50K account Payout Cap is 1st–2nd $1,000 · 3rd–5th $1,500",
+  "100K accounts Payout Cap is 1st–2nd $1,500 · 3rd–5th $2,000",
+  "Maximum of 5 payouts per Funded Account",
+  "Other:",
+  "Daily Loss Limit of $1000 exists in sim funded and breach of this rule more than 1 time is a hard fail.",
+  "Automated systems are only allowed if the trader has full control and transparency over the logic.",
+  "The profit split is based on the plan selected by the user during the upgrade.",
+  "Duration & Inactivity Rule: Unlimited time with no extensions needed, as long as you place at least 1 trade every 8 days (otherwise the account is closed)."
+ ],
+ "197": [
+  "Payouts: Rise, Bank Transfer, USDT, USDC",
+  "Funding: Rapid Pro pays out every 3 days. Rapid Daily pays out every day, with a minimum withdrawal of $250. A minimum profit of $500 is required per cycle, and withdrawals are capped at $1,200 per payout period. Maximum number of withdrawals is 5. 5 accounts allowed - maximum $750,000 allocation.",
+  "Fees: By default, Rapid Pro has no daily loss limit; opting into the $1,000 daily loss limit add-on at checkout gives you a $40 discount. Choosing the add-on locks the daily loss limit for both the challenge and funded stages. One-time fee. No setup cost! No activation or Monthly Fee. No time limits.",
+  "Other: Max 5:1 Risk Reward per trade. Only Financial Juice is recognized for determining news timing. Other sources may not align with FNF's policy and will not be accepted in dispute cases. News trading is fully allowed.",
+  "Micro scalping restriction is that no more than 40% of trades can be under 10 seconds. 1st offense will be a warning only.",
+  "Note: Rapid Pro vs. Rapid Daily: While Rapid Daily features a built-in daily loss limit, a fixed balance buffer rule and no consistency rule, Rapid Pro offers the flexibility of no buffer rule and an optional daily loss limit—enforcing only the 40% consistency rule once you hit the funded stage."
+ ],
+ "185": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: You need 5 trading days with $150+ profit to request a payout, plus a positive net profit (at least $1) in each payout cycle; both reset after every approved payout. Minimum payout request: $500. Maximum payout request: 50% of your profit, up to $2,000. Requesting a payout locks your drawdown at $50,100. You can take up to 5 payouts from each LucidFlex account.",
+  "Fees: One-time fee; no activation fee.",
+  "Optional Consistency: choose 40% consistency (standard, 3+ days to pass) or 50% consistency (paid add-on, 2+ days to pass) for the evaluation; funded accounts have no consistency rule.",
+  "Other: After payout 5, your account enters Lucid's live review pool, and the risk team decides each move to live case by case.",
+  "Update: With DLL on, you get on-demand payouts: once your dashboard shows all objectives complete, you can request a payout during the session, including that session's profit. Objectives update within 5–30 minutes of your last closed trade. With DLL off, payouts follow the end-of-day schedule. If you take a trade before your payout is processed that drops your balance below the required amount, your request may be denied."
+ ],
+ "199": [
+  "Payouts via bank transfer or crypto",
+  "Funding: Flex is a limited-time offer. Payouts every 5 days with a $250 minimum profit day, and a 90% profit split. Maximum payout per cycle is 1st $1,000 · 2nd $1,250 · 3rd $1,500 · 4th $1,750 · 5th $2,000. 5 payout cycles per account. Up to 5 Flex accounts allowed.",
+  "Fees: One-time fee. No subscription and no activation fee! No time limit. Optional version with no daily loss limit for $30 extra.",
+  "Other: 50% consistency rule in the Challenge; none on the funded account. DLL is a soft breach. Duration & Inactivity Rule: Unlimited time with no extensions needed, as long as you place at least 1 trade every 8 days (otherwise the account is closed)."
+ ],
+ "13": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: The 8-trading-day requirement applies only to performance accounts and not to evaluation accounts. Funded accounts must keep a minimum balance of $53,000 on the $50K account ($3,000 buffer) before a payout, trader can withdraw once they have reached the profit target value. No withdrawal allowed past the drawdown value. Payouts are now unlimited requests with no minimum or time limit between payouts. $1.5K Cap (Removed After 4th Withdrawal)",
+  "Fees: Monthly subscription till you pass eval or cancel.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "A 40% consistency rule now applies to all evaluation accounts to ensure long-term program sustainability.",
+  "Merit Systems: Up to 10 Funded Accounts now. Starting at 4 Standards, 4 Express, and 2 Instants.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts.",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "169": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "138": [
+  "Payouts: Rise, Plane",
+  "Funding: Daily. $100 minimum payout request. Payout cap: $3,000 (50K), $5,000 (100K), $6,000 (250K), $7,000 (500K). Maximum of 5 payouts per account. 100% payout share. No consistency rule. No minimum profitable days. No daily profit cap.",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Other: Traders using Futures products can have an unlimited number of evaluation accounts. The maximum E8 Performance account you can have is limited to 5. 100% payout share.",
+  "Note:",
+  "Tick Scalping - A minimum of 50% of all profits must come from trades with a holding period of no less than 10 seconds.",
+  "After the 5th payout, the Performance account is permanently deactivated and replaced with a free Challenge of the same size. Any remaining drawdown buffer is not withdrawable and cannot be claimed later.",
+  "Must place and close at least one trade every 7 days.",
+  "Contract Scaling (Performance): In the E8 Zero Performance account, the maximum allowed contracts increase as your locked profit grows. You start with 2 contracts ($20,000 margin). When your account reaches +1.5% locked profit at the end of the day, the next trading day your limit increases to 3 contracts ($30,000 margin). When your account reaches +3% locked profit at the end of the day, the next trading day your limit increases to 5 contracts ($50,000 margin)."
+ ],
+ "136": [
+  "Payouts: Rise, Bank Transfer, USDT, USDC",
+  "Funding: Rapid Pro pays out every 3 days. Rapid Daily pays out every day, with a minimum withdrawal of $250. A minimum profit of $500 is required per cycle, and withdrawals are capped at $1,200 per payout period. Maximum number of withdrawals is 5. 5 accounts allowed - maximum $750,000 allocation.",
+  "Fees: By default, Rapid Pro has no daily loss limit; opting into the $1,000 daily loss limit add-on at checkout gives you a $40 discount. Choosing the add-on locks the daily loss limit for both the challenge and funded stages. One-time fee. No setup cost! No activation or Monthly Fee. No time limits.",
+  "Other: Max 5:1 Risk Reward per trade. Only Financial Juice is recognized for determining news timing. Other sources may not align with FNF's policy and will not be accepted in dispute cases. News trading is fully allowed.",
+  "Micro scalping restriction is that no more than 40% of trades can be under 10 seconds. 1st offense will be a warning only.",
+  "Note: Rapid Pro vs. Rapid Daily: While Rapid Daily features a built-in daily loss limit, a fixed balance buffer rule and no consistency rule, Rapid Pro offers the flexibility of no buffer rule and an optional daily loss limit—enforcing only the 40% consistency rule once you hit the funded stage."
+ ],
+ "135": [
+  "Payouts: Rise, Bank Transfer, USDT, USDC",
+  "Funding: Rapid Daily pays out every day, with a minimum withdrawal of $250. A minimum profit of $500 is required per cycle, and withdrawals are capped depending on which payout you are on. Maximum number of withdrawals is 5.",
+  "5 Accounts allowed - maximum $750,000 allocation.",
+  "Fees: One-time fee. No setup cost! No activation or Monthly Fee. No time limits.",
+  "Other: Max 5:1 Risk Reward per trade. Only Financial Juice is recognized for determining news timing. Other sources may not align with FNF's policy and will not be accepted in dispute cases. News trading is fully allowed.",
+  "Micro scalping restriction is that no more than 40% of trades can be under 10 seconds. 1st offense will be a warning only.",
+  "Note: Rapid Pro vs. Rapid Daily: While Rapid Daily features a built-in daily loss limit, a fixed balance buffer rule and no consistency rule, Rapid Pro offers the flexibility of no buffer rule and an optional daily loss limit—enforcing only the 40% consistency rule once you hit the funded stage."
+ ],
+ "179": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: Payouts follow Lucid’s end-of-day schedule, not on demand. Minimum payout request: $500. You need at least $500 profit in each payout cycle. Maximum payout request: $2,000 (payout 1), $2,500 (payouts 2–5). Payout 5 is the final payout. Your share of each payout is 90%. Under the 40% consistency rule, your largest single-day profit can be at most 40% of your total profit in the payout cycle, so you need at least 3 profitable days per cycle. The rule resets after each payout.",
+  "Fees: One-time fee, no monthly subscriptions. Real-time activation (funded within 5–30 minutes of hitting target).",
+  "Buffer & MLL Lock: The required buffer is $52,100 ($50,000 + $2,000 max loss limit + $100). You can’t take a payout from the buffer. Once your account closes above $52,100, your end-of-day (EOD) max loss limit (MLL) locks at $50,100 and no longer moves. Minimum balance required: $52,600 for a $500 payout, $54,100 for the maximum payout 1, and $54,600 for the maximum payouts 2–5. If a trade drops your balance into the buffer before your payout is approved, your request may be denied.",
+  "Transition to Live: After payout 5, you enter Lucid’s live review pool. The risk team decides when you move live and can move you earlier. Each funded account needs at least 1 payout to move live. Live accounts start at a $0 balance with a $2,000 EOD drawdown, no daily loss limit, and daily payouts. All your simulated accounts close when you move live.",
+  "Other: No DLL until the account closes above $52,100; then the LucidScale DLL (60% of peak EOD profit) applies, increases with account growth and never decreases."
+ ],
+ "120": [
+  "Payouts: Rise or Wire",
+  "Funding: 80/20 above $4k net profit, 50/50 below $4K Net Profit.",
+  "Fees: TradeDay now charges a one-time fee.",
+  "Other: You can hold up to 10 evaluation accounts at once. The total is calculated across all evaluation account types and a maximum of 5 Funded Sim accounts",
+  "Note: All Quick Pay Funded Sim accounts have an intraday drawdown, whatever the evaluation drawdown. There is no payout buffer."
+ ],
+ "158": [
+  "Perpetuals: No-expiry contracts. Crypto trades 24/7; NQ and other index/commodity perps trade 24/5 (locked Fri 5 PM–Sun 6 PM ET).",
+  "Vest is backed by Coinbase and Jane Street.",
+  "Payouts: USDC",
+  "Payout: Claim profits from your Funded/Instant Account to your Primary Account (processed in ~24 hours), then withdraw USDC to an external wallet with a 1 USDC minimum. There’s no payout cap—you can claim as much and as often as you like. The $50K limit only applies to withdrawals from your Primary Account to your crypto wallet; withdrawals over $50K in 24 hours take an additional 24 hours to process.",
+  "Fees: One-time fee — no monthly subscription or activation fee",
+  "Leverage: Up to 75x on Funded Accounts (50x on NQ). No position limits beyond Max Drawdown, Daily Loss Limit (if any) and TLL.",
+  "Temporary Leverage Limits (TLL): News trading is allowed, but leverage is capped:",
+  "NFP, CPI, FOMC (15 min either side): 5x indices, 3x gold/silver",
+  "Single-stock earnings (same window): 1x on the reporting stock",
+  "Weekends (Fri 4 PM ET until reopen): 5x indices and FX, 3x gold/silver",
+  "Over-limit positions can be reduced, or fully closed if the account is >1% below starting capital.",
+  "Customization: 1-Step accounts can be customized with a 70%, 80% or 90% profit split, max drawdown of 6%, 7% or 8% and 5%, 10%, 15% or 20% profit target. You can trade up to 10 accounts at once; Instant Accounts count toward this limit, while Funded Accounts in Evaluation do not.",
+  "Other: Vest has a built-in trade copier called Multi-Account Trading. Enable it via Settings → Trading → Multi-Account Trading. It’s for KYC-verified users. Third-party trade copiers are not supported and are used at your own risk."
+ ],
+ "144": [
+  "Payouts via bank transfer or crypto",
+  "Payouts - 50% of gains capped at $1500 (50K Account) $2000 ($100K Account) and $3000 ($200K Account). For every later payout, at least 50% new profits must be generated since the last payout. 10 trading days for 1st payout and then 10 trading days with a 50% new profit for subsequent payouts.",
+  "Sim funded reset allowed - 2 max, $299 to reset live sim account -- max of 2 times.",
+  "Max Position Loss: 1% per trade in the Challenge, 0.5% per trade in funded. In both, breaking this rule more than 2 times is a hard fail.",
+  "Other:",
+  "Automated systems are only allowed if the trader has full control and transparency over the logic.",
+  "Duration & Inactivity Rule: Unlimited time with no extensions needed, as long as you place at least 1 trade every 8 days (otherwise the account is closed)."
+ ],
+ "168": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "139": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: The 8-trading-day requirement applies only to performance accounts and not to evaluation accounts. Funded accounts must keep a minimum balance of $53,000 on the $50K account ($3,000 buffer) before a payout, trader can withdraw once they have reached the profit target value. No withdrawal allowed past the drawdown value. Payouts are now unlimited requests with no minimum or time limit between payouts. $1.5K Cap (Removed After 4th Withdrawal)",
+  "Fees: Monthly subscription till you pass eval or cancel.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "A 40% consistency rule now applies to all evaluation accounts to ensure long-term program sustainability.",
+  "Merit Systems: Up to 10 Funded Accounts now. Starting at 4 Standards, 4 Express, and 2 Instants.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts.",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "121": [
+  "Payouts: Rise or Wire",
+  "Funding: 80/20 above $4k net profit, 50/50 below $4K Net Profit.",
+  "Fees: TradeDay now charges a one-time fee.",
+  "Other: You can hold up to 10 evaluation accounts at once. The total is calculated across all evaluation account types and a maximum of 5 Funded Sim accounts.",
+  "Quick pay Drawdowns: (EOD in evaluation, intraday when funded).",
+  "Note: All Quick Pay Funded Sim accounts have an intraday drawdown, whatever the evaluation drawdown. There is no payout buffer."
+ ],
+ "94": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: Traders can withdraw once they reach the profit target. Payouts are now unlimited requests with no minimum or time limit between payouts. They do not allow withdrawal past the drawdown value. Funded accounts must keep a minimum balance of $102,200 ($2,200 buffer) before a payout, Same-day or 3-month spread. 8 trading days requirement applies.",
+  "Fees: One-time fee.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts.",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "172": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "80": [
+  "Payouts: Rise, Plane",
+  "Funding: Daily payouts. $100 minimum payout request. Payout cap: $3,000 (50K), $5,000 (100K), $6,000 (250K), $7,000 (500K). Maximum of 5 payouts per account. 100% payout share. No consistency rule. No minimum profitable days. No daily profit cap.",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Other: Traders using Futures products can have an unlimited number of evaluation accounts. The maximum E8 Performance account you can have is limited to 5. 100% payout share.",
+  "Note:",
+  "Tick Scalping - A minimum of 50% of all profits must come from trades with a holding period of no less than 10 seconds.",
+  "After the 5th payout, the Performance account is permanently deactivated and replaced with a free Challenge of the same size. Any remaining drawdown buffer is not withdrawable and cannot be claimed later.",
+  "Must place and close at least one trade every 7 days.",
+  "Contract Scaling (Performance): In the E8 Zero Performance account, the maximum allowed contracts increase as your locked profit grows. You start with 2 contracts ($20,000 margin). When your account reaches +1.5% locked profit at the end of the day, the next trading day your limit increases to 3 contracts ($30,000 margin). When your account reaches +3% locked profit at the end of the day, the next trading day your limit increases to 5 contracts ($50,000 margin)."
+ ],
+ "51": [
+  "Payouts: Rise, Wise, Crypto, Western Union",
+  "Funding: Same Day or 3-Month Spread. The 8 trading days requirement applies. Payouts are now unlimited requests with no minimum or time limit between payouts Microscalping - 25% of trades cannot be less than 12 ticks NQ or 4 ticks ES or 6 ticks YM or Gold 6 ticks. Payouts can be requested after 5 trading days — limited to 1 request per account per month. $1K Cap (Removed After 4th Withdrawal)",
+  "Fees: One-time fee. DCA is allowed but no more than 5 times per trade. No flipping restrictions.",
+  "New: Updated rules on DCA and scalping. Check out the ‘Prohibited Trading Practices’ section in the FAQs.",
+  "A 40% consistency rule now applies to all evaluation accounts to ensure long-term program sustainability.",
+  "Merit Systems: Up to 10 Funded Accounts now. Starting at 4 Standards, 4 Express, and 2 Instants.",
+  "Update: Micro Scalping Rule — Removed. Enforce an HFT rule with a 10-second minimum hold time. No Hedging Rule — Added.",
+  "Notes: No trading 2 mins before/after economic releases or 5 mins before/after central bank announcements. Inactivity: 20 days eval; funded: one trade per week.",
+  "Update 06/21/26: Payouts are now unlimited requests with no minimum or time limit between payouts.",
+  "EOD Drawdown is now available on all Standard Path accounts",
+  "Update 09/14/26:",
+  "NinjaTrader is now available through PropFirmConnector ($30/m). Setup instructions are provided in the Dashboard.",
+  "New accounts purchased Sept. 14, 2026 and onward: News trading allowed, overnight trading allowed, 1:10 contract size. Accounts purchased before Sept. 14 remain under legacy rules.",
+  "HFT: Previous HFT grace threshold has been removed. Excessive high-frequency trading with repeated trades opened/closed within extremely short periods is prohibited. Normal fast entries, exits, scalping, and clustered trades are permitted. Flagged activity is reviewed individually based on the overall trading context."
+ ],
+ "164": [
+  "Payouts: WorkMarket, Rise, Aeropay.",
+  "Fees: One-time fee, no monthly subscriptions or activation fee.",
+  "Funding: There is no buffer but any payout amount you request is deducted from your account balance, but your Dynamic Drawdown loss level does not reset and stays on the same level as before the payout request.",
+  "Other: Perpetuals allow 24/7 trading with no expiry (trade NQ round the clock, hold positions overnight). E8 One permits news trading during the challenge stage but restricts it in the performance stage (no trading 5 minutes before to 5 minutes after high-impact news events).",
+  "Note:",
+  "Dynamic Drawdown - Loss limit moves up only when you close a profit (floating profit does not move it). Once raised, it stays at that level until you close more profit. ​It becomes static once you reach the starting balance amount.",
+  "HFT Rule - Cannot hold more than 50% of your trades for under 1 minute.",
+  "Expert Advisors - Third-party EAs are permitted, but using a shared or identical strategy across multiple users can lead to account termination. Each trader must use a unique EA.",
+  "Risking your entire daily drawdown on a single trade is not permitted.",
+  "60-day inactivity rule applies to all Perpetual Futures accounts."
+ ],
+ "167": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "119": [
+  "Payouts: Plaid (US banks — instant or ACH), Wise, Routable or PayPal. Wallet withdrawals of $250 or less carry a $50 fee",
+  "Funding: Withdraw from Day 1 in PRO once you build the $4,500 buffer (balance of $154,500). After that, no withdrawal restrictions on profits above the buffer — 80/20 split, no withdrawal limit, no payout windows, no minimum profit days. PRO daily profit limit of $10,000 (open positions close and trading pauses until the next session — it's not a payout cap).",
+  "Fees: Monthly fees till you pass eval or cancel. Pro Reset $1,499",
+  "Drawdown: $4,500 trailing, and the type changes by stage — End of Day in Test (only your closing balance moves it), Intraday in PRO (unrealized highs move it), End of Day again in PRO+. It stops trailing once it reaches the $150,000 starting balance, then stays static. No daily loss limit.",
+  "Positions auto-close at 4:55 PM ET. PRO and PRO+ must be flat 1 minute before and after FOMC, NFP and CPI. Trade at least one day per calendar month to keep a funded account active. Up to 5 active funded accounts, and up to 10 passed tests can be activated within 30 days.",
+  "Update: PRO+ accounts must stop trading by 4:01 PM ET on days when certain earnings reports are released. PRO and Test accounts can keep trading until 4:55 PM ET as usual."
+ ],
+ "176": [
+  "Payouts: Bank wire, Crypto, SEPA.",
+  "Funding: Futures Instant accounts: Payouts are 90% of profits, with a $500 minimum, subject to the payout cap (payouts 1–3: $2,000 for $50k accounts and $2,500 for $100k accounts; payouts 4–5: $2,500 and $3,000; payouts 6+: $3,000 and $3,500). For the first payout, you must complete 5 trading days and reach $3,000 profit on a $50k account or $6,000 on a $100k account, or more if the 20% Consistency Rule requires it. A trading day is any day with at least one trade. Once eligible, you can request a payout every 5 days, with all positions closed.",
+  "Fees: One-time fee. CME Group Level 1 data included free.",
+  "Other: Copy trading allowed but only between your own 2 accounts. Shared or mirrored trading between people or copying another account’s signals, is a breach. Hedging, grid, martingale, HFT, micro-scalping and gambling are prohibited. They allow you to trade using your own Expert Advisor (EA) unless it copies others’ signals, uses latency, reverse, hedge or arbitrage trading, runs HFT or uses emulators. Accounts using such EAs are denied any upgrade/payout, with no refund. Overnight holding is not allowed. News trading is allowed, with no time window. Accounts have no fixed duration, but 14 days without a trade breaches the account. No resets or extensions. If your daily loss hits the Daily Pause, open positions close and trading pauses until the next day, without a breach. Use your own unshared device, and don’t access more than one account from one IP or network. You can trade from anywhere and switch networks. VPNs are allowed unless used to share access or hide coordinated activity."
+ ],
+ "147": [
+  "Payouts via bank transfer or crypto",
+  "Payouts - 50% of gains capped at $1500 (50K Account) $2000 ($100K Account) and $3000 ($200K Account). 10 trading days for 1st payout and then 10 trading days with a 50% new profit for subsequent payouts",
+  "Sim funded reset allowed - 2 max, $299 to reset live sim account -- max of 2 times.",
+  "Other:",
+  "Daily Loss soft breach, 1st breach is a soft violation and 2nd breach is a hard fail",
+  "Automated systems are only allowed if the trader has full control and transparency over the logic.",
+  "Duration & Inactivity Rule: Unlimited time with no extensions needed, as long as you place at least 1 trade every 8 days (otherwise the account is closed)."
+ ],
+ "44": [
+  "Payouts: Plaid, WorkMarket by ADP, Echlon, Crypto.",
+  "Funding: No evaluation. First payout needs $3,000 profit, each later payout $2,500, with 20% consistency (resets after every payout). $500 min; max $2,000 for payouts 1–3, $2,500 for payouts 4–5. Request any day once the dashboard shows all objectives complete",
+  "Fees: One-time fee.",
+  "Other: DLL $1,200 (soft) until the balance closes above $52,100, then 60% of your highest end-of-day profit; it never decreases. EOD drawdown $2,000, locks at $50,100. All positions closed by 4:45 PM EST. Microscalping flagged if over 50% of profit comes from trades held 5 seconds or less. Max 5 funded accounts per household. VPN use is allowed, but activity is monitored for suspicious behavior."
+ ],
+ "171": [
+  "Payouts: USDC on Ethereum (ERC-20).",
+  "Payout: On-demand, 24/7, with no payout cycles or frequency cap. $50 minimum after the profit split. Most withdrawals are processed within hours. 80% profit split, or 90% if you add the upgrade when you buy your evaluation. Each payout comes off your balance, so it shrinks your room above the max loss floor. A payout also lowers that day's daily loss floor by the same amount until the 00:30 UTC reset, so the withdrawal itself can't breach you.",
+  "Fees: One-time evaluation fee. No monthly subscription or activation fee. No reset option.",
+  "DLL/MLL: Daily loss is recalculated every day at 00:30 UTC, and open losses count toward it. Max loss is static: it's set from your starting balance and never trails your profits. Hit either limit and the account is forfeited and a new evaluation must be purchased.",
+  "Platform: Breakout Terminal is the platform used for all new evaluations and accounts. DXTrade is a legacy platform. New accounts can’t be purchased on DXTrade anymore, but if you already have a DXTrade account, you can continue trading on it as usual.",
+  "Other: Perpetuals trade 24/7 with no expiry, including XYZ100, which Breakout sizes to compare with NQ (it isn't a CME futures contract). No consistency rule, no profit cap and no minimum trading days. News trading is allowed, and you can hold positions overnight, over weekends and on holidays. VPNs are allowed but KYC must be done with the VPN off.",
+  "Banned: copying trades or signals from groups, social media or other traders; hedging across accounts or with another trader; sharing an account or trading multiple accounts from the same household, device or IP. Cross-account hedging or copy trading closes every linked account and forfeits profits."
+ ],
+ "189": [
+  "Perpetuals: No-expiry contracts. Crypto trades 24/7; NQ and other index/commodity perps trade 24/5 (locked Fri 5 PM–Sun 6 PM ET).",
+  "Vest is backed by Coinbase and Jane Street.",
+  "Payouts: USDC",
+  "Payout: Claim profits from your Funded/Instant Account to your Primary Account (processed in ~24 hours), then withdraw USDC to an external wallet with a 1 USDC minimum. There’s no payout cap—you can claim as much and as often as you like. The $50K limit only applies to withdrawals from your Primary Account to your crypto wallet; withdrawals over $50K in 24 hours take an additional 24 hours to process.",
+  "Fees: One-time fee — no monthly subscription or activation fee",
+  "Leverage: Up to 75x on Funded Accounts (50x on NQ). No position limits beyond Max Drawdown, Daily Loss Limit (if any) and TLL.",
+  "Temporary Leverage Limits (TLL): News trading is allowed, but leverage is capped:",
+  "NFP, CPI, FOMC (15 min either side): 5x indices, 3x gold/silver",
+  "Single-stock earnings (same window): 1x on the reporting stock",
+  "Weekends (Fri 4 PM ET until reopen): 5x indices and FX, 3x gold/silver",
+  "Over-limit positions can be reduced, or fully closed if the account is >1% below starting capital.",
+  "Customization: 1-Step accounts can be customized with a 70%, 80% or 90% profit split, max drawdown of 6%, 7% or 8% and 5%, 10%, 15% or 20% profit target. You can trade up to 10 accounts at once; Instant Accounts count toward this limit, while Funded Accounts in Evaluation do not.",
+  "Other: Vest has a built-in trade copier called Multi-Account Trading. Enable it via Settings → Trading → Multi-Account Trading. It’s for KYC-verified users. Third-party trade copiers are not supported and are used at your own risk."
+ ]
+}

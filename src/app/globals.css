@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  Palette is the one from the original site: header blue #1670a4, teal #0d516e,
+  cyan #0dcaf0, and charcoal, red and green for the deals. Promo codes stay green.
+*/
+:root {
+  --radius: 0.75rem;
+  --background: #f5f9fc;
+  --foreground: #0c2532;
+  --card: #ffffff;
+  --card-foreground: #0c2532;
+  --popover: #ffffff;
+  --popover-foreground: #0c2532;
+  --primary: #1670a4;
+  --primary-foreground: #ffffff;
+  --secondary: #e3f0f7;
+  --secondary-foreground: #0d516e;
+  --muted: #eaf2f7;
+  --muted-foreground: #4c6471;
+  --accent: #dff0f8;
+  --accent-foreground: #0c2532;
+  --destructive: #c42b3a;
+  --border: #d3e1ea;
+  --input: #bfd3df;
+  --ring: #2a94d4;
+  --brand: #0b7da3;
+  --brand-strong: #0c86b0;
+  --brand-soft: #dcf4fb;
+  --promo: #17692c;
+  --promo-strong: #1b7f35;
+  --promo-soft: #e2f5e7;
+  --gold: #9a6508;
+  --gold-mark: #c98a1b;
+  --gold-soft: #fbf0d9;
+  --silver: #4b5c70;
+  --silver-mark: #7c8fa5;
+  --silver-soft: #e8edf3;
+  --caution: #7a6200;
+  --caution-mark: #e0bd00;
+  --caution-soft: #fbf5cc;
+  --danger: #a81e2d;
+  --danger-mark: #dc3545;
+  --danger-soft: #fce8ea;
+  --header: #10618f;
+  --deep: #0d516e;
+  --deeper: #083244;
+  --shadow-lift: 0 1px 2px rgb(8 50 68 / 0.06), 0 14px 34px -12px rgb(8 50 68 / 0.24);
+}
+
+.dark {
+  --background: #06161f;
+  --foreground: #e5f1f7;
+  --card: #0b212d;
+  --card-foreground: #e5f1f7;
+  --popover: #0e2836;
+  --popover-foreground: #e5f1f7;
+  --primary: #4db8ea;
+  --primary-foreground: #04202e;
+  --secondary: #12303f;
+  --secondary-foreground: #cfe6f2;
+  --muted: #0f2a38;
+  --muted-foreground: #94aebc;
+  --accent: #143748;
+  --accent-foreground: #e5f1f7;
+  --destructive: #f4717e;
+  --border: #1a3a4a;
+  --input: #285062;
+  --ring: #4db8ea;
+  --brand: #3dd5f3;
+  --brand-strong: #1297bd;
+  --brand-soft: #0b3242;
+  --promo: #6fdc8a;
+  --promo-strong: #1f8a3b;
+  --promo-soft: #0e2f1a;
+  --gold: #e9b75a;
+  --gold-mark: #d79a2b;
+  --gold-soft: #302409;
+  --silver: #b3c3d4;
+  --silver-mark: #8ba0b7;
+  --silver-soft: #1e2a35;
+  --caution: #ecd34a;
+  --caution-mark: #d9ba14;
+  --caution-soft: #2e2a08;
+  --danger: #f88f99;
+  --danger-mark: #e0525f;
+  --danger-soft: #3a151a;
+  --header: #0a2f43;
+  --deep: #0a3a50;
+  --deeper: #04141c;
+  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -16px rgb(0 0 0 / 0.6);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist);
+  --font-display: var(--font-bricolage);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-promo: var(--promo);
+  --color-promo-strong: var(--promo-strong);
+  --color-promo-soft: var(--promo-soft);
+  --color-gold: var(--gold);
+  --color-gold-mark: var(--gold-mark);
+  --color-gold-soft: var(--gold-soft);
+  --color-silver: var(--silver);
+  --color-silver-mark: var(--silver-mark);
+  --color-silver-soft: var(--silver-soft);
+  --color-caution: var(--caution);
+  --color-caution-mark: var(--caution-mark);
+  --color-caution-soft: var(--caution-soft);
+  --color-danger: var(--danger);
+  --color-danger-mark: var(--danger-mark);
+  --color-danger-soft: var(--danger-soft);
+  --color-header: var(--header);
+  --color-deep: var(--deep);
+  --color-deeper: var(--deeper);
+  --shadow-lift: var(--shadow-lift);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 10px);
+}
+
+@layer base {
+  [data-sonner-toaster] {
+    font-family: inherit !important;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 8.5rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+    letter-spacing: -0.022em;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--brand-soft);
+    color: var(--foreground);
+  }
+}
+
+@layer utilities {
+  .shell {
+    @apply mx-auto w-full max-w-[84rem] px-4 sm:px-6 lg:px-8;
+  }
+  .link {
+    @apply font-medium text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:decoration-primary;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  [data-print="hide"] {
+    display: none !important;
+  }
+}

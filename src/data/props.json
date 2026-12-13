@@ -1,0 +1,2920 @@
+[
+ {
+  "tier": "gold",
+  "id": 203,
+  "name": "E8 Markets - E8 Classic 2K Perpetual",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$31",
+  "resetFee": "$30",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "E8 Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $100K"
+  ],
+  "drawdown": [
+   "$100",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$160",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$31",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 214,
+  "name": "Vest Markets - 1K Eval",
+  "url": "https://bit.ly/VestFTKA",
+  "totalCost": "$36",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "DEX"
+  ],
+  "maxAccounts": [
+   "10 Accounts"
+  ],
+  "drawdown": [
+   "$80",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$100",
+  "daysToPass": "None",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$36",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 18,
+  "name": "TradeDay $50K (QuickPay Intraday)",
+  "url": "https://bit.ly/TradeDayKellyAnn",
+  "totalCost": "$49",
+  "resetFee": "$60",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Rithmic"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "30%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "5",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$49",
+  "setupFee": "$0",
+  "profitSplit": "80/20 or 50/50",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": false,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 25,
+  "name": "TradeDay $50K (QuickPay EOD)",
+  "url": "https://bit.ly/TradeDayKellyAnn",
+  "totalCost": "$69",
+  "resetFee": "$85",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Rithmic"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "30%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "5",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$69",
+  "setupFee": "$0",
+  "profitSplit": "80/20 or 50/50",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": false,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 165,
+  "name": "E8 Markets - E8 Pro 25K Perpetual",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$70",
+  "resetFee": "$133",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "E8 Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $500K"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Static"
+  ],
+  "consistencyEval": "None*",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$625 (Hard)",
+  "profitTarget": "$2000",
+  "daysToPass": "4",
+  "daysToPayout": "1",
+  "buffer": "50% of Profit",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$70",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 210,
+  "name": "Taurus Prime Zero",
+  "url": "https://bit.ly/taurussale",
+  "totalCost": "$71",
+  "resetFee": "$85",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "TradingView",
+   "Quantower",
+   "ATAS",
+   "Volumetrica",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "4 Minis",
+   "20 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "20%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "8 / 5",
+  "buffer": "$2,600",
+  "maxPayout": [
+   "$1,500"
+  ],
+  "accountPrice": "$71",
+  "setupFee": "$0",
+  "profitSplit": "85/15",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 87,
+  "name": "Blueberry Futures Accelerated",
+  "url": "https://bit.ly/BlueberryFutures",
+  "totalCost": "$74",
+  "resetFee": "$79",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "Blackarrow"
+  ],
+  "maxAccounts": [
+   "3 Accounts",
+   "2 Minis",
+   "20 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "20%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "5",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "$2,500/5-day"
+  ],
+  "accountPrice": "$74",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": false,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 113,
+  "name": "FundedNext - Flex Challenge (50k)",
+  "url": "https://bit.ly/FundedNextKellyAnn",
+  "totalCost": "$75",
+  "resetFee": "$83",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "3 Minis",
+   "30 Micros"
+  ],
+  "drawdown": [
+   "$1,500",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$2500",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $1,500"
+  ],
+  "accountPrice": "$75",
+  "setupFee": "$0",
+  "profitSplit": "Up to 95%",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 50,
+  "name": "Humble Futures (Express Path - Trailing)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$75",
+  "resetFee": "$70",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Onyx",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "10 Accts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "4",
+  "daysToPayout": "5",
+  "buffer": "$2500",
+  "maxPayout": [
+   "$1500"
+  ],
+  "accountPrice": "$75",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 90,
+  "name": "Legends Trading - 50K Elite",
+  "url": "https://bit.ly/LegendsTradingDeal",
+  "totalCost": "$78",
+  "resetFee": "$78",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "MotiveWave"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%*",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "$1,200 (Soft)*",
+  "profitTarget": "$3000",
+  "daysToPass": "5",
+  "daysToPayout": "5",
+  "buffer": "$1500",
+  "maxPayout": [
+   "$1700"
+  ],
+  "accountPrice": "$78",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 23,
+  "name": "The Trading Pit - 50k",
+  "url": "https://bit.ly/TradingPITKellyAnn",
+  "totalCost": "$79",
+  "resetFee": "$79",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Rithmic",
+   "ATAS"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,000",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "$2,000"
+  ],
+  "accountPrice": "$79",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 190,
+  "name": "Vest Markets - 5K Eval",
+  "url": "https://bit.ly/VestFTKA",
+  "totalCost": "$81",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "DEX"
+  ],
+  "maxAccounts": [
+   "10 Accounts"
+  ],
+  "drawdown": [
+   "$300",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$500",
+  "daysToPass": "None",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$81",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 196,
+  "name": "Lucid Daily 50K EOD + DLL + 40%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$85",
+  "resetFee": "$85",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "$8000 Daily"
+  ],
+  "accountPrice": "$85",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 178,
+  "name": "Lucid Flex 50K DLL + 40%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$88",
+  "resetFee": "$80",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $2,000"
+  ],
+  "accountPrice": "$88",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 170,
+  "name": "Breakout - 1-Step Turbo 25K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$90",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$750",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$750 (Hard)",
+  "profitTarget": "$2250",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$90",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 204,
+  "name": "Take Profit Trader Intraday ($50K)",
+  "url": "https://bit.ly/TakeProfitKellyann",
+  "totalCost": "$90",
+  "resetFee": "$89",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "ATAS"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "6 Minis",
+   "60 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$2,000",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$90",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 195,
+  "name": "Lucid Daily 50K EOD + DLL + 50%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$95",
+  "resetFee": "$95",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "1",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "$8000 Daily"
+  ],
+  "accountPrice": "$95",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 22,
+  "name": "Earn2Trade (TCP)",
+  "url": "https://bit.ly/E2TKellyann",
+  "totalCost": "$95",
+  "resetFee": "$85",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "MotiveWave",
+   "DX Feed",
+   "ATAS",
+   "Blackarrow",
+   "DeepCharts",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "30%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,100 (Fail)",
+  "profitTarget": "$3000",
+  "daysToPass": "4*",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$95",
+  "setupFee": "$0",
+  "profitSplit": "50% below $2,250; 80% above $2,250",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 150,
+  "name": "FTMO Growth",
+  "url": "https://bit.ly/FTMOSALE",
+  "totalCost": "$95",
+  "resetFee": "$109",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "3 Accts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None*",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "4",
+  "buffer": "50% of profits",
+  "maxPayout": [
+   "$2,500"
+  ],
+  "accountPrice": "$95",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 184,
+  "name": "Lucid Flex 50K DLL +50%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$96",
+  "resetFee": "$90",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $2,000"
+  ],
+  "accountPrice": "$96",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 86,
+  "name": "Blueberry Futures Ascent",
+  "url": "https://bit.ly/BlueberryFutures",
+  "totalCost": "$98",
+  "resetFee": "$125",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "Blackarrow"
+  ],
+  "maxAccounts": [
+   "3 Accounts",
+   "2 Minis",
+   "20 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "35%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "$2100",
+  "maxPayout": [
+   "$2,500/5-day"
+  ],
+  "accountPrice": "$98",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": false,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 211,
+  "name": "Earn2Trade Access",
+  "url": "https://bit.ly/E2TKellyann",
+  "totalCost": "$99",
+  "resetFee": "$94",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "MotiveWave",
+   "DX Feed",
+   "ATAS",
+   "Blackarrow",
+   "DeepCharts",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "1st-2nd: $2,000",
+   "3rd+: $2,500"
+  ],
+  "accountPrice": "$99",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 118,
+  "name": "TradeDay $50K (FastPass EOD)",
+  "url": "https://bit.ly/TradeDayKellyAnn",
+  "totalCost": "$99",
+  "resetFee": "$89",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Rithmic"
+  ],
+  "maxAccounts": [
+   "10 Accts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "45%",
+  "consistencyPA": "45%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $1500"
+  ],
+  "accountPrice": "$99",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": false,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 93,
+  "name": "Humble Futures (Express Path - EOD)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$100",
+  "resetFee": "$95",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Onyx",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "4",
+  "daysToPayout": "5",
+  "buffer": "$2500",
+  "maxPayout": [
+   "$1500"
+  ],
+  "accountPrice": "$100",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 8,
+  "name": "Take Profit Trader Classic ($50K)",
+  "url": "https://bit.ly/TakeProfitKellyann",
+  "totalCost": "$102",
+  "resetFee": "$99",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "ATAS"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "6 Minis",
+   "60 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$2,000",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$102",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 21,
+  "name": "Legends Trading - Apprentice",
+  "url": "https://bit.ly/LegendsTradingDeal",
+  "totalCost": "$104",
+  "resetFee": "$41",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "MotiveWave"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "2 Minis",
+   "20 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "35%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "7",
+  "buffer": "$3000",
+  "maxPayout": [
+   "$1200"
+  ],
+  "accountPrice": "$35",
+  "setupFee": "$69",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": false,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 20,
+  "name": "Futureify (FXIFY) – 50K Flex",
+  "url": "https://bit.ly/futureify-ARMYNAVY",
+  "totalCost": "$107",
+  "resetFee": "$89",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "3 Minis",
+   "30 Micros"
+  ],
+  "drawdown": [
+   "$1,750",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "$1,000 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $2,000"
+  ],
+  "accountPrice": "$107",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 155,
+  "name": "E8 Markets - E8 Pro 50K Perpetual",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$108",
+  "resetFee": "$198",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "E8 Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $500K"
+  ],
+  "drawdown": [
+   "$4,000",
+   "Static"
+  ],
+  "consistencyEval": "None*",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,250 (Hard)",
+  "profitTarget": "$4000",
+  "daysToPass": "4",
+  "daysToPayout": "1",
+  "buffer": "50% of profits",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$108",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 149,
+  "name": "FTMO Pro",
+  "url": "https://bit.ly/FTMOSALE",
+  "totalCost": "$111",
+  "resetFee": "$129",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "3 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$3,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,000 (Hard)",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "$5,000"
+  ],
+  "accountPrice": "$111",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 186,
+  "name": "Lucid Daily 50K EOD + No DLL + 40%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$115",
+  "resetFee": "$115",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "$8000 Daily"
+  ],
+  "accountPrice": "$115",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 88,
+  "name": "Lucid Flex 50K No DLL + 40%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$123",
+  "resetFee": "$115",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "$2,000"
+  ],
+  "accountPrice": "$123",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 205,
+  "name": "Take Profit Trader EOD($50K)",
+  "url": "https://bit.ly/TakeProfitKellyann",
+  "totalCost": "$125",
+  "resetFee": "$109",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "ATAS"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "6 Minis",
+   "60 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,000 (Soft)*",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$2,000",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$125",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 3,
+  "name": "Lucid Pro 50K DLL",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$126",
+  "resetFee": "$120",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "$2100",
+  "maxPayout": [
+   "1st: $2,000",
+   "2nd+: $2,500"
+  ],
+  "accountPrice": "$126",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 131,
+  "name": "E8 Markets - Signature",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$128",
+  "resetFee": "$153",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "35%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "$2,000",
+  "maxPayout": [
+   "$3,250"
+  ],
+  "accountPrice": "$128",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 140,
+  "name": "Lucid Daily 50K EOD + No DLL + 50%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$130",
+  "resetFee": "$130",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "1",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "$8000 Daily"
+  ],
+  "accountPrice": "$130",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 145,
+  "name": "IQ Capital - Challenge Rapid Daily Payout",
+  "url": "https://bit.ly/IQCAPSALE",
+  "totalCost": "$135",
+  "resetFee": "$134",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "ATAS",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "2 Minis",
+   "20 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "2000",
+  "maxPayout": [
+   "1st & 2nd: $1000",
+   "3rd+ $1500"
+  ],
+  "accountPrice": "$135",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 197,
+  "name": "FundedNext - Rapid Pro With DLL",
+  "url": "https://bit.ly/FundedNextKellyAnn",
+  "totalCost": "$135",
+  "resetFee": "$158",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "$1,000 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "None",
+  "maxPayout": [
+   "$1,200"
+  ],
+  "accountPrice": "$135",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 185,
+  "name": "Lucid Flex 50K No DLL + 50%",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$138",
+  "resetFee": "$130",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "$2,000"
+  ],
+  "accountPrice": "$138",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 199,
+  "name": "IQ Capital - 50K Flex",
+  "url": "https://bit.ly/IQCAPSALE",
+  "totalCost": "$139",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "ATAS",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,300 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "2",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "$1000-$2,000"
+  ],
+  "accountPrice": "$139",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 13,
+  "name": "Humble Futures (Standard Path - Trailing)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$140",
+  "resetFee": "$15",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Onyx",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "10 Accts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "Intraday"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "4",
+  "daysToPayout": "5",
+  "buffer": "$3000",
+  "maxPayout": [
+   "$1500"
+  ],
+  "accountPrice": "$20",
+  "setupFee": "$120",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 169,
+  "name": "Breakout - 1-Step Pro 25K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$142",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$1,250",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$750 (Hard)",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$142",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 138,
+  "name": "E8 Markets - Zero Starter",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$142",
+  "resetFee": "$196",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "3 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$1,500",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "$1,000"
+  ],
+  "accountPrice": "$142",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 136,
+  "name": "FundedNext - Rapid Pro No DLL",
+  "url": "https://bit.ly/FundedNextKellyAnn",
+  "totalCost": "$150",
+  "resetFee": "$158",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "None",
+  "maxPayout": [
+   "$1,200"
+  ],
+  "accountPrice": "$150",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 135,
+  "name": "FundedNext - Rapid Daily",
+  "url": "https://bit.ly/FundedNextKellyAnn",
+  "totalCost": "$150",
+  "resetFee": "$156",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,000",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "$2,100",
+  "maxPayout": [
+   "1-3rd $1000",
+   "4-5th $1250"
+  ],
+  "accountPrice": "$150",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 179,
+  "name": "Lucid Pro 50K No DLL",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$156",
+  "resetFee": "$156",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "$2100",
+  "maxPayout": [
+   "1st: $2,000",
+   "2nd+: $2,500"
+  ],
+  "accountPrice": "$156",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 120,
+  "name": "TradeDay $150K (QuickPay Intraday)",
+  "url": "https://bit.ly/TradeDayKellyAnn",
+  "totalCost": "$159",
+  "resetFee": "$165",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Rithmic"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "15 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$4,500",
+   "Intraday"
+  ],
+  "consistencyEval": "30%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$9000",
+  "daysToPass": "5",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$159",
+  "setupFee": "$0",
+  "profitSplit": "80/20 or 50/50",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": false,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 158,
+  "name": "Vest Markets - 10K Eval",
+  "url": "https://bit.ly/VestFTKA",
+  "totalCost": "$162",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "DEX"
+  ],
+  "maxAccounts": [
+   "10 Accounts"
+  ],
+  "drawdown": [
+   "$600",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$1000",
+  "daysToPass": "None",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$162",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 144,
+  "name": "IQ Capital - Challenge Core (Position Loss)",
+  "url": "https://bit.ly/IQCAPSALE",
+  "totalCost": "$168",
+  "resetFee": "$39",
+  "promoCode": "FTKA",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "ATAS",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "1",
+  "daysToPayout": "10",
+  "buffer": "50% of profits",
+  "maxPayout": [
+   "$1,500 - $2,500"
+  ],
+  "accountPrice": "$39",
+  "setupFee": "$129",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 168,
+  "name": "Breakout - 1-Step Turbo 50K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$171",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$1,500",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,500 (Hard)",
+  "profitTarget": "$4500",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$171",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 139,
+  "name": "Humble Futures (Standard Path - EOD)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$175",
+  "resetFee": "$15",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Onyx",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "10 Accts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "4",
+  "daysToPayout": "5",
+  "buffer": "$3,000",
+  "maxPayout": [
+   "$1500"
+  ],
+  "accountPrice": "$25",
+  "setupFee": "$150",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 121,
+  "name": "TradeDay $150K (QuickPay EOD)",
+  "url": "https://bit.ly/TradeDayKellyAnn",
+  "totalCost": "$176",
+  "resetFee": "$195",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Rithmic"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "15 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$4,500",
+   "EOD"
+  ],
+  "consistencyEval": "30%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$9000",
+  "daysToPass": "5",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$176",
+  "setupFee": "$0",
+  "profitSplit": "80/20 or 50/50",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": false,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 94,
+  "name": "Humble Futures (Standard Path - Static 100k)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$185",
+  "resetFee": "$30",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Static",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Onyx",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "2 Accounts",
+   "8 Minis",
+   "80 Micros"
+  ],
+  "drawdown": [
+   "$1,000",
+   "Static"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$4000",
+  "daysToPass": "4",
+  "daysToPayout": "5",
+  "buffer": "$2,200",
+  "maxPayout": [
+   "$2000"
+  ],
+  "accountPrice": "$35",
+  "setupFee": "$150",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 172,
+  "name": "Breakout - 1-Step Classic 25K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$204",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$1,500",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$750 (Hard)",
+  "profitTarget": "$2500",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$204",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 80,
+  "name": "E8 Markets - Zero Max",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$214",
+  "resetFee": "$295",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView"
+  ],
+  "maxAccounts": [
+   "3 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$1,500",
+   "EOD"
+  ],
+  "consistencyEval": "40%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$3000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "$3,000"
+  ],
+  "accountPrice": "$214",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "silver",
+  "id": 51,
+  "name": "Humble Futures (Instant Path $25K)",
+  "url": "https://bit.ly/HumbleFuturesSale",
+  "totalCost": "$225",
+  "resetFee": "$0",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Straight to Funded",
+  "platforms": [
+   "NinjaTrader",
+   "Quantower",
+   "Sierra Chart",
+   "Rithmic",
+   "EdgeProX",
+   "MotiveWave",
+   "ATAS",
+   "Finamark"
+  ],
+  "maxAccounts": [
+   "5 Accts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$1,000",
+   "Intraday"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "20%",
+  "dailyLossLimit": "None",
+  "profitTarget": "$2000",
+  "daysToPass": "5",
+  "daysToPayout": "5",
+  "buffer": "$1,250",
+  "maxPayout": [
+   "$1000"
+  ],
+  "accountPrice": "$225",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 164,
+  "name": "E8 Markets - E8 One 100K Perpetual",
+  "url": "https://bit.ly/E8Futures",
+  "totalCost": "$230",
+  "resetFee": "$439",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "E8 Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $500K"
+  ],
+  "drawdown": [
+   "$6,000",
+   "EOT"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "40%",
+  "dailyLossLimit": "$4,000 (Hard)",
+  "profitTarget": "$9000",
+  "daysToPass": "1",
+  "daysToPayout": "3",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$230",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 167,
+  "name": "Breakout - 1-Step Pro 50K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$266",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$2,500",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,500 (Hard)",
+  "profitTarget": "$6000",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$266",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 119,
+  "name": "Take Profit Trader classic ($150K)",
+  "url": "https://bit.ly/TakeProfitKellyann",
+  "totalCost": "$279",
+  "resetFee": "$249.00",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Eval",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "ATAS"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "12 Minis",
+   "120 Micros"
+  ],
+  "drawdown": [
+   "$4,500",
+   "EOD"
+  ],
+  "consistencyEval": "50%",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$9000",
+  "daysToPass": "3",
+  "daysToPayout": "1",
+  "buffer": "$4500",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$279",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 176,
+  "name": "The Trading Pit - Instant 50k",
+  "url": "https://bit.ly/TradingPITKellyAnn",
+  "totalCost": "$324",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Straight to Funded",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "ATAS",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "2 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "20%",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "None",
+  "daysToPayout": "5",
+  "buffer": "$500",
+  "maxPayout": [
+   "1–3 : up to $2000",
+   "4–5 : up to $2500",
+   "6+ : up to 3000"
+  ],
+  "accountPrice": "$324",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 147,
+  "name": "IQ Capital - Instant Funding Core DLL",
+  "url": "https://bit.ly/IQCAPSALE",
+  "totalCost": "$349",
+  "resetFee": "$299",
+  "promoCode": "FTKA",
+  "accountType": "Straight to Funded",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "TradingView",
+   "Quantower",
+   "ATAS",
+   "DeepCharts"
+  ],
+  "maxAccounts": [
+   "10 Accounts",
+   "5 Minis",
+   "50 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "30%",
+  "dailyLossLimit": "$1,000 (Soft)",
+  "profitTarget": "none",
+  "daysToPass": "None",
+  "daysToPayout": "10",
+  "buffer": "None",
+  "maxPayout": [
+   "Up to $1500"
+  ],
+  "accountPrice": "$349",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 44,
+  "name": "Lucid Direct",
+  "url": "https://bit.ly/LucidKellyann",
+  "totalCost": "$360",
+  "resetFee": "$0",
+  "promoCode": "ARMYNAVY",
+  "accountType": "Straight to Funded",
+  "platforms": [
+   "NinjaTrader",
+   "Tradovate",
+   "Quantower",
+   "Rithmic",
+   "MotiveWave",
+   "Tradesea"
+  ],
+  "maxAccounts": [
+   "5 Accounts",
+   "4 Minis",
+   "40 Micros"
+  ],
+  "drawdown": [
+   "$2,000",
+   "EOD"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "20%",
+  "dailyLossLimit": "$1,200 (Soft)",
+  "profitTarget": "$3000",
+  "daysToPass": "None",
+  "daysToPayout": "5",
+  "buffer": "None",
+  "maxPayout": [
+   "1st-3rd: $2,000",
+   "4th -5th: $2500"
+  ],
+  "accountPrice": "$360",
+  "setupFee": "$0",
+  "profitSplit": "90/10",
+  "rules": {
+   "Microscalping": false,
+   "DCA": true,
+   "News": true,
+   "Bots": true,
+   "Copy Trading": true,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "caution",
+  "id": 171,
+  "name": "Breakout - 1-Step Classic 50K Perpetual",
+  "url": "https://bit.ly/breakoutprop-FTKA",
+  "totalCost": "$380",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "Breakout Terminal"
+  ],
+  "maxAccounts": [
+   "Max Alloc. $200K"
+  ],
+  "drawdown": [
+   "$3,000",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "$1,500 (Hard)",
+  "profitTarget": "$5000",
+  "daysToPass": "1",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$380",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": false,
+   "VPN": true
+  }
+ },
+ {
+  "tier": "gold",
+  "id": 189,
+  "name": "Vest Markets - 50K Eval",
+  "url": "https://bit.ly/VestFTKA",
+  "totalCost": "$765",
+  "resetFee": "$0",
+  "promoCode": "FTKA",
+  "accountType": "Perpetuals",
+  "platforms": [
+   "DEX"
+  ],
+  "maxAccounts": [
+   "10 Accounts"
+  ],
+  "drawdown": [
+   "$3,000",
+   "Static"
+  ],
+  "consistencyEval": "None",
+  "consistencyPA": "None",
+  "dailyLossLimit": "None",
+  "profitTarget": "$5000",
+  "daysToPass": "None",
+  "daysToPayout": "1",
+  "buffer": "None",
+  "maxPayout": [
+   "None"
+  ],
+  "accountPrice": "$765",
+  "setupFee": "$0",
+  "profitSplit": "80/20",
+  "rules": {
+   "Microscalping": true,
+   "DCA": true,
+   "News": true,
+   "Bots": false,
+   "Copy Trading": true,
+   "VPN": false
+  }
+ }
+]

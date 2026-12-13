@@ -1,0 +1,402 @@
+{
+ "gold": [
+  {
+   "name": "Take Profit Trader",
+   "url": "https://bit.ly/TakeProfitKellyann",
+   "code": null
+  },
+  {
+   "name": "Trade Day",
+   "url": "https://bit.ly/TradeDayKellyAnn",
+   "code": null
+  },
+  {
+   "name": "Lucid",
+   "url": "https://bit.ly/LucidKellyann",
+   "code": null
+  },
+  {
+   "name": "FundedNext",
+   "url": "https://bit.ly/FundedNextKellyAnn",
+   "code": null
+  },
+  {
+   "name": "Legends",
+   "url": "https://bit.ly/LegendsTradingDeal",
+   "code": null
+  },
+  {
+   "name": "E8 Market",
+   "url": "https://bit.ly/E8Futures",
+   "code": null
+  },
+  {
+   "name": "Tradeify",
+   "url": null,
+   "code": "KAGE"
+  },
+  {
+   "name": "FTMO",
+   "url": "https://bit.ly/FTMOSALE",
+   "code": "FTKA"
+  },
+  {
+   "name": "The Trading Pit",
+   "url": "https://bit.ly/TradingPITKellyAnn",
+   "code": null
+  },
+  {
+   "name": "Earn2Trade",
+   "url": "https://bit.ly/E2TKellyann",
+   "code": null
+  }
+ ],
+ "silver": [
+  {
+   "name": "Blueberry Futures",
+   "url": "https://bit.ly/BlueberryFutures",
+   "code": "ARMYNAVY"
+  },
+  {
+   "name": "BluSky",
+   "url": "https://blusky.pro/?ref=njk1nty",
+   "code": "GREEN"
+  },
+  {
+   "name": "Bulenox",
+   "url": "https://bulenox.com/member/aff/go/kellyann",
+   "code": "DOK"
+  },
+  {
+   "name": "Daytraders",
+   "url": "https://bit.ly/DaytradersKorn",
+   "code": "KORN"
+  },
+  {
+   "name": "Humble Futures",
+   "url": "https://bit.ly/HumbleFuturesSale",
+   "code": "ARMYNAVY"
+  },
+  {
+   "name": "Phidias",
+   "url": "https://bit.ly/PhidiasSkySALE",
+   "code": "SKY"
+  },
+  {
+   "name": "TopOne Futures",
+   "url": null,
+   "code": "KORN"
+  },
+  {
+   "name": "TopStep",
+   "url": null,
+   "code": null
+  }
+ ],
+ "caution": [
+  {
+   "name": "Futureify",
+   "url": "https://bit.ly/FXIFY-ARMYNAVY",
+   "code": "ARMYNAVY"
+  },
+  {
+   "name": "Hyperticks",
+   "url": "https://bit.ly/4dP9qKG",
+   "code": "PROPSAVER"
+  },
+  {
+   "name": "IQ Capital",
+   "url": "https://bit.ly/IQCAPSALE",
+   "code": "FTKA"
+  },
+  {
+   "name": "OneUp Trader",
+   "url": "https://bit.ly/OneUpFTKA",
+   "code": null
+  },
+  {
+   "name": "Taurus Arena",
+   "url": "https://bit.ly/taurussale",
+   "code": "ARMYNAVY"
+  },
+  {
+   "name": "Vest",
+   "url": "https://bit.ly/VestFTKA",
+   "code": "FTKA"
+  },
+  {
+   "name": "My Funded Perps",
+   "url": "https://myfundedperpetuals.com/@DOK",
+   "code": "DOK"
+  }
+ ],
+ "warning": [
+  {
+   "name": "Alpha Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Alpha Trader Firm (this is not Alpha Futures)",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Apex Trader Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "AquaFunded Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Arctic Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Atlas Funded",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Blue Guardian Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Elite Trader Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Equity Edge",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Fund2Go",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Funded Futures Family",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Funded Futures Network",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Funding Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Funding Traders",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "FundingPips",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "FundingTicks",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Futures Elite",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Goat Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Halcyon Trader Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Hola Prime",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Infinity Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Infinity Prop Trading",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Leeloo Trading",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Ment Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "My Funded Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Nexgen Pro Trader",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Precision Funding",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "PropEd Capital",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "PropShop Trader",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Purdia Capital",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Redline Futures Trading",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "RevoneTrading",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Savius",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Scale Funded",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Shark Futures",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Tenacity Trading",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "TickTick Trader",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "TrackTrendz",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Trader’s Launch",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "TX3/TopTier Trader",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Uprofit",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Winbance",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "YRM Prop",
+   "url": null,
+   "code": null
+  },
+  {
+   "name": "Zenit Funding",
+   "url": null,
+   "code": null
+  }
+ ],
+ "rise": [
+  {
+   "name": "Take Profit Trader",
+   "url": "https://bit.ly/TakeProfitKellyann",
+   "code": null
+  },
+  {
+   "name": "Lucid",
+   "url": "https://bit.ly/LucidKellyann",
+   "code": null
+  },
+  {
+   "name": "Taurus Arena",
+   "url": "https://bit.ly/taurussale",
+   "code": null
+  },
+  {
+   "name": "E8",
+   "url": "https://bit.ly/E8Futures",
+   "code": null
+  },
+  {
+   "name": "Day Traders",
+   "url": "https://bit.ly/DaytradersKorn",
+   "code": null
+  },
+  {
+   "name": "Humble Futures Funding",
+   "url": "https://bit.ly/HumbleFuturesSale",
+   "code": null
+  },
+  {
+   "name": "Earn2Trade",
+   "url": "https://bit.ly/E2TKellyann",
+   "code": null
+  },
+  {
+   "name": "Bulenox",
+   "url": "https://bulenox.com/member/aff/go/kellyann",
+   "code": null
+  },
+  {
+   "name": "Hyperticks",
+   "url": "https://bit.ly/4dP9qKG",
+   "code": null
+  }
+ ]
+}
