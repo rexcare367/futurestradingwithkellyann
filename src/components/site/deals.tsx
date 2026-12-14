@@ -4,19 +4,12 @@ import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
 import { ArrowUpRight, ChevronDown, ChevronUp, Flame, X } from "lucide-react"
 import { AnimatePresence, motion, useReducedMotion } from "motion/react"
-import { Backdrop, Beam } from "@/components/effects/backdrop"
+import { Backdrop } from "@/components/effects/backdrop"
 import { CopyCode } from "@/components/site/copy-code"
 import { InlineScript } from "@/components/site/inline-script"
 import { Button } from "@/components/ui/button"
-import { DEALS, type Deal } from "@/lib/site"
+import { DEALS } from "@/lib/site"
 import { cn } from "@/lib/utils"
-
-/** The charcoal, red and green of the original deal buttons, as gradients deep enough for white text. */
-const TONE: Record<Deal["tone"], string> = {
-  charcoal: "from-[#4d5257] via-[#33373b] to-[#15181b]",
-  red: "from-[#cf2f3f] via-[#ab2231] to-[#6b0f1b]",
-  green: "from-[#1b7f35] via-[#14662e] to-[#073a20]",
-}
 
 const STORAGE_KEY = "ftka-deals-closed"
 /** Names the current offers, so closing them does not hide the next ones. */
@@ -66,7 +59,7 @@ export function DealsAlert() {
     document.querySelector<HTMLElement>("header a")?.focus({ preventScroll: true })
   }
 
-  const control = "grid h-8 w-7 place-items-center rounded-[3px] text-white/85 transition-colors hover:bg-white/20 hover:text-white"
+  const control = "grid h-8 w-7 place-items-center rounded-[3px] transition-colors hover:bg-black/10"
 
   return (
     <>
@@ -79,7 +72,7 @@ export function DealsAlert() {
         onMouseLeave={() => setPaused(false)}
         onFocusCapture={() => setPaused(true)}
         onBlurCapture={() => setPaused(false)}
-        className="deals-alert relative isolate h-12 overflow-hidden bg-deeper text-white sm:h-11"
+        className="deals-alert relative isolate h-12 overflow-hidden bg-[#2ff3ff] text-[#020814] sm:h-11"
       >
         <AnimatePresence initial={false} custom={direction}>
           <motion.div
@@ -94,16 +87,16 @@ export function DealsAlert() {
             animate="center"
             exit="exit"
             transition={{ duration: reduced ? 0 : 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className={cn("absolute inset-0 bg-linear-to-r", TONE[deal.tone])}
+            className="absolute inset-0 bg-[#2ff3ff]"
           >
             <div className="shell flex h-full items-center gap-2.5 sm:justify-center sm:gap-3">
-              <Flame className="size-4.5 shrink-0 fill-[#ffb199] text-[#ffb199] max-[359px]:hidden" aria-hidden />
+              <Flame className="size-4.5 shrink-0 fill-current max-[359px]:hidden" aria-hidden />
               <a href={deal.url} target="_blank" rel="noopener noreferrer" className="min-w-0 text-sm leading-tight underline-offset-4 hover:underline max-sm:flex-1">
                 <span className="max-sm:block max-sm:text-xs sm:font-semibold">{deal.firm}<span className="max-sm:hidden">: </span></span>
                 <strong className="font-extrabold">{deal.headline}</strong>
-                <span className="text-white/95 max-xl:hidden">. {deal.body}</span>
+                <span className="max-xl:hidden">. {deal.body}</span>
               </a>
-              <CopyCode code={deal.code} size="sm" tone="onDark" className="shrink-0 max-sm:mr-8" />
+              <CopyCode code={deal.code} size="sm" tone="navy" className="shrink-0 max-sm:mr-8" />
             </div>
           </motion.div>
         </AnimatePresence>
@@ -133,12 +126,9 @@ export function Deals() {
           {DEALS.map((deal) => (
             <li
               key={deal.firm}
-              className={cn(
-                "magic magic-dark group flex flex-col rounded-xl bg-linear-to-br p-5 text-white shadow-lift transition-transform duration-300 hover:-translate-y-1 sm:p-6",
-                TONE[deal.tone],
-              )}
+              style={{ borderTop: `3px solid ${deal.accent}` }}
+              className="magic magic-dark glass glass-deep group flex flex-col rounded-xl p-5 text-white transition-transform duration-300 hover:-translate-y-1 sm:p-6"
             >
-              <Beam />
               <h3 className="font-sans text-base font-semibold tracking-normal">{deal.firm}</h3>
               <p className="mt-1 font-display text-3xl leading-tight font-extrabold tracking-tight xl:text-4xl">{deal.headline}</p>
               <p className="mt-2 mb-6 text-sm leading-relaxed text-white/95">{deal.body}</p>
@@ -148,7 +138,7 @@ export function Deals() {
                     Get Deal <ArrowUpRight />
                   </a>
                 </Button>
-                <CopyCode code={deal.code} size="lg" tone="onDark" />
+                <CopyCode code={deal.code} size="lg" tone="mint" />
               </div>
             </li>
           ))}

@@ -4,114 +4,137 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
-  Palette is the one from the original site: header blue #1670a4, teal #0d516e,
-  cyan #0dcaf0, and charcoal, red and green for the deals. Promo codes stay green.
+  Palette from reference/: near-black navy #020814 with royal #2f6fd6 and purple
+  #7c3aed glows, aqua #2ff3ff / #6ff4ff accents, mint promo codes and gold prices.
+  Dark is the reference itself. Light uses the same hues on a pale ground.
 */
 :root {
   --radius: 0.375rem;
-  --background: #f5f9fc;
-  --foreground: #0c2532;
+  --background: #f3f7ff;
+  --foreground: #061233;
   --card: #ffffff;
-  --card-foreground: #0c2532;
+  --card-foreground: #061233;
   --popover: #ffffff;
-  --popover-foreground: #0c2532;
-  --primary: #1670a4;
+  --popover-foreground: #061233;
+  --primary: #1f55b5;
   --primary-foreground: #ffffff;
-  --secondary: #e3f0f7;
-  --secondary-foreground: #0d516e;
-  --muted: #eaf2f7;
-  --muted-foreground: #4c6471;
-  --accent: #dff0f8;
-  --accent-foreground: #0c2532;
-  --destructive: #c42b3a;
-  --border: #d3e1ea;
-  --input: #bfd3df;
-  --ring: #2a94d4;
-  --brand: #0b7da3;
-  --brand-strong: #0c86b0;
-  --brand-soft: #dcf4fb;
-  --promo: #17692c;
-  --promo-strong: #1b7f35;
-  --promo-soft: #e2f5e7;
-  --gold: #9a6508;
-  --gold-mark: #c98a1b;
-  --gold-soft: #fbf0d9;
-  --silver: #4b5c70;
-  --silver-mark: #7c8fa5;
-  --silver-soft: #e8edf3;
-  --caution: #7a6200;
-  --caution-mark: #e0bd00;
+  --secondary: #e4edff;
+  --secondary-foreground: #14336f;
+  --muted: #eaf0fc;
+  --muted-foreground: #475878;
+  --accent: #dbe7ff;
+  --accent-foreground: #061233;
+  --destructive: #c8102e;
+  --border: #cddaf1;
+  --input: #b3c5e7;
+  --ring: #2f6fd6;
+  --brand: #0a6c8c;
+  --brand-strong: #2f6fd6;
+  --brand-soft: #e3e4ff;
+  --promo: #0a655d;
+  --promo-strong: #0f766e;
+  --promo-soft: #d9f8f4;
+  --gold: #8a5a00;
+  --gold-mark: #f5a524;
+  --gold-soft: #fff0cf;
+  --silver: #4a5a78;
+  --silver-mark: #7c8fb5;
+  --silver-soft: #e6ecf7;
+  --caution: #736000;
+  --caution-mark: #dcc000;
   --caution-soft: #fbf5cc;
-  --danger: #a81e2d;
-  --danger-mark: #dc3545;
-  --danger-soft: #fce8ea;
-  --header: #10618f;
-  --deep: #0d516e;
-  --deeper: #083244;
-  --shadow-lift: 0 1px 2px rgb(8 50 68 / 0.06), 0 14px 34px -12px rgb(8 50 68 / 0.24);
-  /* Effects. Every gradient mixes the brand blue, teal and cyan above. */
-  --solid-from: #1a79b0;
-  --solid-to: #0d516e;
-  --solid-edge: #083244;
-  --glow: #0dcaf0;
-  --aurora-a: rgb(13 202 240 / 0.2);
-  --aurora-b: rgb(22 112 164 / 0.17);
-  --grid-line: rgb(22 112 164 / 0.09);
-  --text-from: #0d516e;
-  --text-mid: #1670a4;
-  --text-to: #078bb5;
+  --danger: #b00d28;
+  --danger-mark: #ff2a3a;
+  --danger-soft: #ffe6ea;
+  --positive: #0b6b42;
+  --positive-soft: #d8f8e8;
+  --violet: #6a2bc0;
+  --violet-soft: #efe3ff;
+  --header: #020814;
+  --deep: #0b2f6b;
+  --deeper: #020814;
+  --shadow-lift: 0 1px 2px rgb(6 18 51 / 0.06), 0 14px 34px -12px rgb(27 79 174 / 0.26);
+  /* Effects. Every gradient mixes the royal, aqua and purple above. */
+  --solid-from: #2f6fd6;
+  --solid-to: #4a24b0;
+  --solid-edge: #1b2f78;
+  --glow: #2cc3e6;
+  --aurora-a: rgb(44 195 230 / 0.18);
+  --aurora-b: rgb(124 58 237 / 0.12);
+  --grid-line: rgb(47 111 214 / 0.09);
+  --text-from: #14539a;
+  --text-mid: #2f6fd6;
+  --text-to: #7c3aed;
+  /* The filter panel, table and cards of the Prop Rules page. */
+  --glass: linear-gradient(140deg, #dce9ff, #e3e8ff 55%, #e9dfff);
+  --glass-edge: #9dbcf0;
+  --table-head: #1d3f8f;
+  --row-a: #ffffff;
+  --row-b: #f1f6ff;
+  --row-hover: #dbe7ff;
 }
 
 .dark {
-  --background: #06161f;
-  --foreground: #e5f1f7;
-  --card: #0b212d;
-  --card-foreground: #e5f1f7;
-  --popover: #0e2836;
-  --popover-foreground: #e5f1f7;
-  --primary: #4db8ea;
-  --primary-foreground: #04202e;
-  --secondary: #12303f;
-  --secondary-foreground: #cfe6f2;
-  --muted: #0f2a38;
-  --muted-foreground: #94aebc;
-  --accent: #143748;
-  --accent-foreground: #e5f1f7;
-  --destructive: #f4717e;
-  --border: #1a3a4a;
-  --input: #285062;
-  --ring: #4db8ea;
-  --brand: #3dd5f3;
-  --brand-strong: #1297bd;
-  --brand-soft: #0b3242;
-  --promo: #6fdc8a;
-  --promo-strong: #1f8a3b;
-  --promo-soft: #0e2f1a;
-  --gold: #e9b75a;
-  --gold-mark: #d79a2b;
-  --gold-soft: #302409;
-  --silver: #b3c3d4;
-  --silver-mark: #8ba0b7;
-  --silver-soft: #1e2a35;
-  --caution: #ecd34a;
-  --caution-mark: #d9ba14;
-  --caution-soft: #2e2a08;
-  --danger: #f88f99;
-  --danger-mark: #e0525f;
-  --danger-soft: #3a151a;
-  --header: #0a2f43;
-  --deep: #0a3a50;
-  --deeper: #04141c;
-  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -16px rgb(0 0 0 / 0.6);
-  --solid-from: #7fd6f8;
-  --solid-to: #2ba0dc;
-  --solid-edge: #14597c;
-  --aurora-a: rgb(13 202 240 / 0.13);
-  --aurora-b: rgb(42 148 212 / 0.17);
-  --grid-line: rgb(77 184 234 / 0.07);
-  --text-from: #e5f1f7;
-  --text-mid: #4db8ea;
-  --text-to: #3dd5f3;
+  --background: #020814;
+  --foreground: #ffffff;
+  --card: #0a1c3c;
+  --card-foreground: #ffffff;
+  --popover: #0b1f45;
+  --popover-foreground: #ffffff;
+  --primary: #6ff4ff;
+  --primary-foreground: #03173a;
+  --secondary: #12305f;
+  --secondary-foreground: #d6e6ff;
+  --muted: #0d2348;
+  --muted-foreground: #b3c7ea;
+  --accent: #17407f;
+  --accent-foreground: #ffffff;
+  --destructive: #ff7a8a;
+  --border: #1d3a6b;
+  --input: #34548c;
+  --ring: #3bb4ff;
+  --brand: #2ff3ff;
+  --brand-strong: #2f6fd6;
+  --brand-soft: #1e2468;
+  --promo: #7dfbe9;
+  --promo-strong: #7dfbe9;
+  --promo-soft: #063642;
+  --gold: #ffc24a;
+  --gold-mark: #f5a524;
+  --gold-soft: #3a2a0c;
+  --silver: #b9cbe8;
+  --silver-mark: #8ba3cc;
+  --silver-soft: #1d2f52;
+  --caution: #ffe066;
+  --caution-mark: #e8cf2e;
+  --caution-soft: #33300f;
+  --danger: #ff9aa6;
+  --danger-mark: #ff4d5a;
+  --danger-soft: #3a1530;
+  --positive: #6ffbb8;
+  --positive-soft: #0f3f4b;
+  --violet: #d6a0ff;
+  --violet-soft: #33246b;
+  --header: #020814;
+  --deep: #0b2f6b;
+  --deeper: #020814;
+  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -16px rgb(0 0 0 / 0.7);
+  --solid-from: #6ff4ff;
+  --solid-to: #7aa8ff;
+  --solid-edge: #2f6fd6;
+  --glow: #2ff3ff;
+  --aurora-a: rgb(27 95 214 / 0.34);
+  --aurora-b: rgb(124 58 237 / 0.24);
+  --grid-line: rgb(31 43 68 / 0.5);
+  --text-from: #6ff4ff;
+  --text-mid: #8fb8ff;
+  --text-to: #a77bff;
+  --glass: linear-gradient(140deg, #1f4a9e, #22387a 55%, #3f22a0);
+  --glass-edge: rgb(111 233 255 / 0.4);
+  --table-head: #1d3f8f;
+  --row-a: #0a1c3c;
+  --row-b: #0d2348;
+  --row-hover: #12366f;
 }
 
 @property --beam {
@@ -123,6 +146,7 @@
 @theme inline {
   --font-sans: var(--font-geist);
   --font-display: var(--font-bricolage);
+  --font-script: var(--font-kaushan);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -159,6 +183,11 @@
   --color-danger: var(--danger);
   --color-danger-mark: var(--danger-mark);
   --color-danger-soft: var(--danger-soft);
+  --color-positive: var(--positive);
+  --color-positive-soft: var(--positive-soft);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
+  --color-table-head: var(--table-head);
   --color-header: var(--header);
   --color-deep: var(--deep);
   --color-deeper: var(--deeper);
@@ -195,6 +224,9 @@
       radial-gradient(60rem 36rem at 100% 0%, var(--aurora-a), transparent 70%),
       radial-gradient(56rem 40rem at 0% 100%, var(--aurora-b), transparent 70%);
   }
+  .dark body::before {
+    background: radial-gradient(ellipse 120% 60% at 50% 100%, #06285a, transparent 70%);
+  }
   h1,
   h2,
   h3 {
@@ -212,6 +244,17 @@
 }
 
 @layer components {
+  /* The blue-to-purple glass of the reference, for cards and panels. */
+  .glass {
+    border: 1px solid var(--glass-edge);
+    background-image: var(--glass);
+    box-shadow: 0 0 28px -8px rgb(111 233 255 / 0.35);
+  }
+  .glass-deep {
+    --glass: linear-gradient(150deg, #2f63b8, #2a4590 50%, #4a24b0);
+    --glass-edge: rgb(255 255 255 / 0.2);
+  }
+
   /* Buttons: hard edges, with two corners cut where the browser can draw it. */
   .btn {
     --cut: 8px;
@@ -318,8 +361,8 @@
   }
   .on-deep {
     --text-from: #ffffff;
-    --text-mid: #9be6fa;
-    --text-to: #0dcaf0;
+    --text-mid: #6ff4ff;
+    --text-to: #a7b4ff;
   }
 
   .fx-beam {
@@ -342,15 +385,14 @@
     background: linear-gradient(180deg, var(--card), color-mix(in oklab, var(--background), var(--brand-soft) 45%));
   }
   .fx-backdrop[data-tone="deep"] {
-    --aurora-a: rgb(13 202 240 / 0.3);
-    --aurora-b: rgb(42 148 212 / 0.42);
-    --grid-line: rgb(255 255 255 / 0.06);
-    background: linear-gradient(135deg, #14699b, #0c4a64 48%, #083244);
+    --glow: #2ff3ff;
+    --aurora-a: rgb(47 243 255 / 0.16);
+    --aurora-b: rgb(124 58 237 / 0.34);
+    --grid-line: rgb(255 255 255 / 0.05);
+    background: linear-gradient(135deg, #04163a, #0b2f6b 45%, #1a1450 80%, #020814);
   }
-  .dark .fx-backdrop[data-tone="deep"] {
-    --aurora-a: rgb(13 202 240 / 0.16);
-    --aurora-b: rgb(42 148 212 / 0.26);
-    background: linear-gradient(135deg, #0c4460, #082c3d 50%, #04141c);
+  .dark .fx-backdrop:not([data-tone="deep"]) {
+    background: linear-gradient(180deg, #061233, #030b1f);
   }
   /* The hairline of light where one section meets the next. */
   .fx-backdrop::after {

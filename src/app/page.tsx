@@ -1,24 +1,24 @@
 import Link from "next/link"
 import { About } from "@/components/home/about"
+import { Ecosystem } from "@/components/home/ecosystem"
+import { Finder } from "@/components/home/finder"
 import { GiveawaysTeaser } from "@/components/home/giveaways-teaser"
 import { Hero } from "@/components/home/hero"
 import { Picks } from "@/components/home/picks"
 import { TestimonialCarousel } from "@/components/home/testimonial-carousel"
 import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { ImageCarousel, type Slide } from "@/components/media/image-carousel"
-import { Explorer } from "@/components/props/explorer"
 import { Deals } from "@/components/site/deals"
 import { Reveal } from "@/components/site/reveal"
 import { Button } from "@/components/ui/button"
-import { LINKS } from "@/lib/site"
 
 const FEATURED: Slide[] = [
   {
-    src: "/images/brand/banner.jpg",
+    src: "/images/brand/banner-2027.jpg",
     alt: "Futures Trading with Kelly Ann",
     width: 1920,
-    height: 318,
-    imageClassName: "object-[53%_50%] lg:object-center",
+    height: 480,
+    imageClassName: "object-[58%_50%] lg:object-center",
   },
   {
     src: "/images/charts/workspace.jpg",
@@ -32,10 +32,13 @@ const FEATURED: Slide[] = [
 export default function HomePage() {
   return (
     <>
-      <div className="shell py-5 sm:py-7">
+      <Hero />
+      <Deals />
+
+      <Finder />
+      <div className="shell pb-14 sm:pb-20">
         <div className="relative overflow-hidden rounded-2xl shadow-lift">
           <ImageCarousel
-            priority
             label="Featured images"
             slides={FEATURED}
             sizes="(min-width: 1344px) 1280px, 100vw"
@@ -44,36 +47,6 @@ export default function HomePage() {
           <Beam />
         </div>
       </div>
-      <Hero />
-      <Deals />
-
-      <section id="prop-table" aria-labelledby="prop-table-title">
-        <div className="shell py-14 sm:py-20">
-          <h2 id="prop-table-title" className="max-w-3xl text-3xl leading-tight font-bold sm:text-5xl">
-            Props rules and current pricing <span className="text-magic">searchable table</span>
-          </h2>
-          <div className="mt-6 mb-10 grid gap-x-12 gap-y-4 leading-relaxed text-pretty text-muted-foreground lg:grid-cols-2">
-            <p>
-              This site offers you up-to-date pricing and rules for quality Futures Props. Easily search for the best
-              prop firms for your particular strategy below using the sort and search tools. If a prop is not listed,
-              please check my{" "}
-              <Link className="link" href="/color-coded-props-table">Color-Coded All Props Ranking Table</Link> or{" "}
-              <a className="link" href={LINKS.propsaver} target="_blank" rel="noopener noreferrer">Propsaver.com</a>.
-            </p>
-            <p>
-              This prop table is automatically sorted by lowest price all in (includes any setup fee). I currently use{" "}
-              <a className="link" href={LINKS.tradesyncer} target="_blank" rel="noopener noreferrer">TradeSyncer</a> to
-              copy trade all my prop accounts together and so far this is the best trade copier if you are on Tradovate,
-              Rithmic and/or DX. <strong className="font-semibold text-foreground">Save 30%</strong> with my code{" "}
-              <strong className="font-semibold text-foreground">ARMYNAVY</strong>.
-            </p>
-          </div>
-          <Explorer />
-          <p className="mt-8 rounded-lg border border-danger/20 bg-linear-to-r from-danger-soft to-card p-4 font-medium text-danger">
-            Please manage your risk at all prop firms. No payouts are guaranteed, and you can lose some or all of your money!
-          </p>
-        </div>
-      </section>
 
       <Picks />
 
@@ -109,6 +82,7 @@ export default function HomePage() {
         <GiveawaysTeaser />
       </Reveal>
       <About />
+      <Ecosystem />
     </>
   )
 }

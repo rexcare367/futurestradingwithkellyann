@@ -10,7 +10,7 @@ export default function NotFound() {
       <h1 className="max-w-2xl text-4xl font-bold sm:text-6xl">This page isn&apos;t here</h1>
       <p className="mt-4 max-w-xl text-lg text-muted-foreground">The link may be old, or the page may have moved.</p>
       <div className="mt-8 flex flex-wrap gap-3">
-        <Button asChild size="lg"><Link href="/#prop-table">Search the prop table</Link></Button>
+        <Button asChild size="lg"><Link href="/prop-rules">Search the prop table</Link></Button>
         <Button asChild size="lg" variant="outline"><Link href="/">Go to the homepage</Link></Button>
       </div>
       </div>

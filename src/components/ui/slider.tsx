@@ -44,7 +44,7 @@ function Slider({
         <SliderPrimitive.Range
           data-slot="slider-range"
           className={cn(
-            "absolute bg-primary bg-linear-to-r from-primary to-[#0dcaf0] data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full"
+            "absolute bg-primary bg-linear-to-r from-primary to-[#2ff3ff] data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full"
           )}
         />
       </SliderPrimitive.Track>

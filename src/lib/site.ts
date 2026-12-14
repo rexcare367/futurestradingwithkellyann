@@ -36,14 +36,15 @@ export type Deal = {
   body: string
   code: string
   url: string
-  tone: "charcoal" | "red" | "green"
+  /** Bright edge of the deal card. */
+  accent: string
 }
 
 export const DEALS: Deal[] = [
   {
     firm: "Take Profit Trader",
     headline: "40% off",
-    tone: "charcoal",
+    accent: "#f5a524",
     body: "Accounts are 40% off, with no activation fees, with Day-1 & Daily Pro Payouts.",
     code: "ARMYNAVY",
     url: "https://bit.ly/TakeProfitKellyann",
@@ -51,7 +52,7 @@ export const DEALS: Deal[] = [
   {
     firm: "Vest Markets",
     headline: "Up to 10% off",
-    tone: "red",
+    accent: "#2ff3ff",
     body: "No Consistency. No Buffer. Static Drawdown. News & Overnight Trade Holding Allowed.",
     code: "FTKA",
     url: "https://bit.ly/VestFTKA",
@@ -59,7 +60,7 @@ export const DEALS: Deal[] = [
   {
     firm: "TradeDay",
     headline: "60% off every account",
-    tone: "green",
+    accent: "#c86bff",
     body: "No More Subscriptions. No Buffer and Day-one payouts on QuickPay.",
     code: "ARMYNAVY",
     url: "https://bit.ly/TradeDayKellyAnn",
@@ -95,7 +96,8 @@ export type NavItem = { label: string; href: string; description?: string; exter
 export type NavGroup = { label: string; items: NavItem[] }
 
 const PAGES = {
-  propTable: { label: "Prop Table", href: "/#prop-table" },
+  home: { label: "Home", href: "/" },
+  propRules: { label: "Prop Rules", href: "/prop-rules", description: "Every account, side by side" },
   rankings: { label: "Color-Coded Props Table", href: "/color-coded-props-table", description: "Every firm, ranked by color" },
   giveaways: { label: "Giveaways", href: "/giveaways" },
   videos: { label: "Videos", href: "/videos" },
@@ -119,9 +121,10 @@ export const SISTER_SITES: NavItem[] = [
   { label: "Learn About Livewire Indicators", href: LINKS.livewire, external: true },
 ]
 
-/** Exactly the tabs of the original site, in its order. A tab with `items` also opens a menu. */
+/** Home and Prop Rules, then the tabs of the original site in its order. A tab with `items` also opens a menu. */
 export const NAV: (NavItem & { items?: NavItem[] })[] = [
-  PAGES.propTable,
+  PAGES.home,
+  PAGES.propRules,
   PAGES.giveaways,
   ...SISTER_SITES,
   { ...PAGES.resources, items: [PAGES.rankings] },
@@ -132,7 +135,7 @@ export const NAV: (NavItem & { items?: NavItem[] })[] = [
 
 /** Pages the original site has but never put in its tabs. Linked from the footer so they stay reachable. */
 export const FOOTER_GROUPS: NavGroup[] = [
-  { label: "Explore", items: [PAGES.propTable, PAGES.rankings, PAGES.giveaways, PAGES.videos, PAGES.resources] },
+  { label: "Explore", items: [PAGES.home, PAGES.propRules, PAGES.rankings, PAGES.giveaways, PAGES.videos, PAGES.resources] },
   { label: "Partner sites", items: SISTER_SITES },
   { label: "About", items: [PAGES.contact, PAGES.disclosures, PAGES.testimonials, PAGES.partnerships, PAGES.moves, PAGES.terms] },
 ]

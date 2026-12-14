@@ -1,7 +1,6 @@
 "use client"
 
 import { ChevronDown } from "lucide-react"
-import { Button } from "@/components/ui/button"
 import { Checkbox } from "@/components/ui/checkbox"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { cn } from "@/lib/utils"
@@ -21,19 +20,22 @@ export function FilterMenu({
   selected: string[]
   onToggle: (value: string) => void
 }) {
+  const chosen = options.filter((option) => selected.includes(option.value)).map((option) => option.label).join(", ")
   return (
     <Popover>
-      <PopoverTrigger asChild>
-        <Button variant="outline" className={cn("h-10 bg-card", selected.length > 0 && "border-primary")}>
-          {label}
-          {selected.length > 0 && (
-            <span className="grid h-5 min-w-5 place-items-center rounded-full bg-primary px-1 text-xs text-primary-foreground">
-              {selected.length}
-            </span>
+      <div className="grid min-w-0 gap-1.5 text-[13px] font-semibold">
+        <span aria-hidden>{label}</span>
+        <PopoverTrigger
+          aria-label={`${label}: ${chosen || "All"}`}
+          className={cn(
+            "flex h-11 w-full min-w-0 items-center justify-between gap-2 rounded-lg border border-foreground/25 bg-popover px-3 text-sm font-medium transition-colors hover:border-brand",
+            chosen && "border-brand",
           )}
-          <ChevronDown className="opacity-60" />
-        </Button>
-      </PopoverTrigger>
+        >
+          <span className="truncate">{chosen || "All"}</span>
+          <ChevronDown className="size-4 shrink-0 opacity-70" aria-hidden />
+        </PopoverTrigger>
+      </div>
       <PopoverContent align="start" className="w-64 p-1.5">
         {hint && <p className="px-2 pt-1.5 pb-2 text-xs text-muted-foreground">{hint}</p>}
         <ul className="max-h-80 overflow-y-auto">

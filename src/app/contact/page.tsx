@@ -22,7 +22,7 @@ export default function ContactPage() {
       <div className="shell grid gap-14 py-12 sm:py-16 lg:grid-cols-[1.4fr_1fr] lg:gap-20">
         <ContactForm />
         <aside className="space-y-7 lg:border-l lg:pl-14">
-          <Image src="/images/brand/badge.png" alt="Futures Trading with Kelly Ann" width={200} height={199} className="size-28" />
+          <Image src="/images/brand/logo.webp" alt="Futures Trading with Kelly Ann" width={400} height={400} className="size-28" />
           <div>
             <h2 className="text-xl font-bold">Futures Trading with Kelly Ann</h2>
             <a href={`mailto:${SITE.email}`} className="link mt-3 inline-flex items-center gap-2 break-all">

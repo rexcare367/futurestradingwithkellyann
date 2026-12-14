@@ -1,5 +1,6 @@
 "use client"
 
+import { useRouter } from "next/navigation"
 import { ArrowUpRight, Trophy } from "lucide-react"
 import { FaDiscord } from "react-icons/fa6"
 import { Backdrop } from "@/components/effects/backdrop"
@@ -12,10 +13,11 @@ import { useFinder } from "@/store/finder"
 
 export function Picks() {
   const set = useFinder((s) => s.set)
+  const router = useRouter()
 
   function showAccounts(firm: string) {
     set({ ...EMPTY_FILTERS, query: firm })
-    document.getElementById("prop-table")?.scrollIntoView()
+    router.push("/prop-rules")
   }
 
   return (

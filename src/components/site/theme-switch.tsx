@@ -23,8 +23,8 @@ export function ThemeSwitch({ compact = false, className }: { /** Drops the word
     >
       <span className="relative flex h-8 w-15 items-center justify-between rounded-[2px] bg-black/25 px-2">
         <span className="absolute top-1 left-1 size-6 rounded-[2px] bg-white shadow-sm transition-transform duration-300 ease-out dark:translate-x-7" />
-        <Sun className="relative size-4 text-[#0d516e] transition-colors dark:text-white/70" aria-hidden />
-        <Moon className="relative size-4 text-white/70 transition-colors dark:text-[#0d516e]" aria-hidden />
+        <Sun className="relative size-4 text-[#0b2f6b] transition-colors dark:text-white/70" aria-hidden />
+        <Moon className="relative size-4 text-white/70 transition-colors dark:text-[#0b2f6b]" aria-hidden />
       </span>
       <span className={cn(compact && "max-sm:hidden")}>
         <span className="dark:hidden">Light</span>

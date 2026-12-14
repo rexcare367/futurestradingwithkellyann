@@ -10,14 +10,14 @@ const buttonVariants = cva(
       variant: {
         default: "btn-solid bg-primary text-primary-foreground [--btn-edge:var(--solid-edge)] [--btn-from:var(--solid-from)] [--btn-glow:var(--ring)] [--btn-to:var(--solid-to)]",
         destructive:
-          "btn-solid bg-destructive text-white [--btn-edge:#5c0d18] [--btn-from:#cf2f3f] [--btn-glow:#dc3545] [--btn-to:#8f1724] focus-visible:ring-destructive/40",
+          "btn-solid bg-destructive text-white [--btn-edge:#5c0d18] [--btn-from:#ff4d5a] [--btn-glow:#ff2a3a] [--btn-to:#c8102e] focus-visible:ring-destructive/40",
         outline:
           "border border-primary/45 bg-card bg-linear-to-b from-card to-secondary text-secondary-foreground shadow-xs hover:border-primary hover:to-brand-soft hover:shadow-[0_6px_20px_-8px_var(--ring)]",
         secondary:
           "bg-secondary bg-linear-to-b from-secondary to-accent text-secondary-foreground hover:from-accent hover:to-brand-soft",
         /** White on a deep or coloured surface. */
         light:
-          "btn-solid bg-white text-[#0d516e] [--btn-edge:#8fc4dc] [--btn-from:#ffffff] [--btn-glow:#0dcaf0] [--btn-to:#d3effa] hover:[--btn-to:#9be6fa]",
+          "btn-solid bg-white text-[#0b2f6b] [--btn-edge:#8fb8ff] [--btn-from:#ffffff] [--btn-glow:#2ff3ff] [--btn-to:#d6e6ff] hover:[--btn-to:#6ff4ff]",
         ghost:
           "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",
         link: "text-primary underline-offset-4 hover:underline",

@@ -28,13 +28,14 @@ export function About() {
             any types of signal or other service.
           </p>
         </div>
-        <div className="relative mx-auto w-full max-w-sm overflow-hidden rounded-xl shadow-lift">
+        <div className="relative mx-auto w-full max-w-sm overflow-hidden rounded-xl bg-[radial-gradient(ellipse_at_50%_35%,#2f63b8,#1b2f78_45%,#2a1680)] px-8 pt-8 shadow-lift">
           <Image
-            src="/images/brand/kelly-ann.png"
+            src="/images/brand/kelly.webp"
             alt="Illustration of Kelly Ann"
-            width={288}
-            height={288}
-            className="aspect-square w-full object-cover"
+            width={500}
+            height={621}
+            sizes="320px"
+            className="h-auto w-full"
           />
           <Beam />
         </div>

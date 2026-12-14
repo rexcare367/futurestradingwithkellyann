@@ -32,6 +32,8 @@ export type PropAccount = {
   /** Derived */
   cost: number
   firm: string
+  /** The account name without its firm. */
+  plan: string
   drawdownType: string
 }
 
@@ -60,13 +62,26 @@ const FIRMS: [prefix: string, firm: string][] = [
   ["IQ Capital", "IQ Capital"],
 ]
 
-export const ACCOUNTS: PropAccount[] = (raw as Omit<PropAccount, "cost" | "firm" | "drawdownType">[]).map(
-  (account) => ({
-    ...account,
-    cost: toNumber(account.totalCost),
-    firm: FIRMS.find(([prefix]) => account.name.startsWith(prefix))?.[1] ?? account.name,
-    drawdownType: account.drawdown[account.drawdown.length - 1],
-  }),
+/** "None", with or without the asterisk that points to a note. */
+export const isNone = (value: string) => /^none\*?$/i.test(value)
+
+/** "Humble Futures (Express Path - EOD)" at Humble Futures is the "Express Path - EOD" plan. */
+function planName(name: string, prefix: string, firm: string) {
+  const rest = name.slice(name.startsWith(firm) ? firm.length : prefix.length).replace(/^[\s–-]+/, "")
+  return rest.replace(/^\(([^()]*)\)$/, "$1") || name
+}
+
+export const ACCOUNTS: PropAccount[] = (raw as Omit<PropAccount, "cost" | "firm" | "plan" | "drawdownType">[]).map(
+  (account) => {
+    const [prefix, firm] = FIRMS.find(([start]) => account.name.startsWith(start)) ?? ["", account.name]
+    return {
+      ...account,
+      cost: toNumber(account.totalCost),
+      firm,
+      plan: planName(account.name, prefix, firm),
+      drawdownType: account.drawdown[account.drawdown.length - 1],
+    }
+  },
 )
 
 export const ACCOUNT_BY_ID = new Map(ACCOUNTS.map((account) => [account.id, account]))
@@ -104,6 +119,8 @@ export type Filters = {
   drawdowns: string[]
   platforms: string[]
   rules: Rule[]
+  noDailyLoss: boolean
+  noConsistency: boolean
   maxCost: number
 }
 
@@ -114,6 +131,8 @@ export const EMPTY_FILTERS: Filters = {
   drawdowns: [],
   platforms: [],
   rules: [],
+  noDailyLoss: false,
+  noConsistency: false,
   maxCost: MAX_COST,
 }
 
@@ -124,6 +143,8 @@ export function matches(account: PropAccount, f: Filters): boolean {
   if (f.accountTypes.length && !f.accountTypes.includes(account.accountType)) return false
   if (f.drawdowns.length && !f.drawdowns.includes(account.drawdownType)) return false
   if (f.platforms.length && !f.platforms.some((p) => account.platforms.includes(p))) return false
+  if (f.noDailyLoss && !isNone(account.dailyLossLimit)) return false
+  if (f.noConsistency && !(isNone(account.consistencyEval) && isNone(account.consistencyPA))) return false
   if (f.rules.length && !f.rules.every((rule) => account.rules[rule])) return false
   const query = f.query.trim().toLowerCase()
   if (!query) return true
@@ -137,7 +158,7 @@ export function matches(account: PropAccount, f: Filters): boolean {
 export function activeFilterCount(f: Filters): number {
   return (
     f.tiers.length + f.accountTypes.length + f.drawdowns.length + f.platforms.length + f.rules.length +
-    (f.maxCost < MAX_COST ? 1 : 0) + (f.query.trim() ? 1 : 0)
+    Number(f.noDailyLoss) + Number(f.noConsistency) + (f.maxCost < MAX_COST ? 1 : 0) + (f.query.trim() ? 1 : 0)
   )
 }
 

@@ -1,13 +1,13 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ChevronDown, Menu } from "lucide-react"
 import { NavigationMenu as NavigationMenuPrimitive } from "radix-ui"
 import { FaDiscord } from "react-icons/fa6"
 import { CommandMenu } from "@/components/site/command-menu"
+import { Logo } from "@/components/site/logo"
 import { NavAnchor } from "@/components/site/nav-anchor"
 import { SocialLinks } from "@/components/site/social-links"
 import { ThemeSwitch } from "@/components/site/theme-switch"
@@ -27,27 +27,20 @@ const tab = (active: boolean) =>
   cn(
     "relative inline-flex h-12 items-center rounded-none! bg-transparent px-2 text-[13px] font-medium whitespace-nowrap text-white/90 transition-colors xl:px-3.5 xl:text-sm",
     "hover:bg-white/12 hover:text-white focus:bg-white/12 focus:text-white data-[state=open]:bg-white/12 data-[state=open]:text-white data-[state=open]:hover:bg-white/12 data-[state=open]:focus:bg-white/12",
-    "after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:bg-linear-to-r after:from-[#0dcaf0] after:to-white after:transition-transform after:duration-300 hover:after:scale-x-100",
-    active && "bg-white/12 text-white after:scale-x-100",
+    "after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:bg-linear-to-r after:from-[#2ff3ff] after:to-[#7aa8ff] after:transition-transform after:duration-300 hover:after:scale-x-100",
+    active && "bg-white/8 text-[#2ff3ff] hover:text-[#2ff3ff] after:scale-x-100",
   )
 
 export function Header() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
-  const isActive = (href: string) => (href === "/#prop-table" ? pathname === "/" : pathname.startsWith(href))
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href))
 
   return (
-    <header data-print="hide" className="sticky top-0 z-40 bg-linear-to-r from-header via-[#1670a4] to-deep text-white dark:via-[#0d3e57] shadow-md shadow-black/10">
+    <header data-print="hide" className="sticky top-0 z-40 border-b border-[#0f2d3a] bg-header text-white shadow-md shadow-black/20">
       <div className="shell flex h-16 items-center gap-4 sm:h-18">
         <Link href="/" className="shrink-0 transition-opacity hover:opacity-90">
-          <Image
-            src="/images/brand/logo-script.png"
-            alt="Futures Trading with Kelly Ann"
-            width={391}
-            height={100}
-            priority
-            className="h-10 w-auto min-[360px]:h-12 sm:h-15"
-          />
+          <Logo priority />
         </Link>
         <div className="ml-auto flex items-center gap-1.5 sm:gap-3">
           <SocialLinks className="hidden gap-1 xl:flex" itemClassName="size-9 border-transparent text-white/85" />
@@ -96,7 +89,7 @@ export function Header() {
         </div>
       </div>
 
-      <div className="relative hidden bg-linear-to-r from-deep to-deeper before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-[#0dcaf0]/70 before:to-transparent lg:block">
+      <div className="relative hidden bg-linear-to-r from-[#04163a] via-[#0b2350] to-[#1a1450] before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-[#2ff3ff]/70 before:to-transparent lg:block">
         <NavigationMenu viewport={false} className="shell block max-w-[84rem]">
           <NavigationMenuList className="-ml-2 justify-start gap-0 xl:-ml-3.5">
             {NAV.map((item) => (

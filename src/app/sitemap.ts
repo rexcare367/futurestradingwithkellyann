@@ -4,7 +4,7 @@ import { ALL_PAGES, SITE } from "@/lib/site"
 import { VIDEOS } from "@/lib/videos"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ALL_PAGES.map((item) => item.href).filter((href) => !href.includes("#"))
+  const pages = ALL_PAGES.map((item) => item.href).filter((href) => href !== "/")
   return [
     "",
     ...pages,

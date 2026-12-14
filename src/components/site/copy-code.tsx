@@ -5,7 +5,7 @@ import { Check, Copy } from "lucide-react"
 import { toast } from "sonner"
 import { cn } from "@/lib/utils"
 
-type Props = { code: string; size?: "sm" | "md" | "lg"; tone?: "soft" | "onDark" | "solid"; className?: string }
+type Props = { code: string; size?: "sm" | "md" | "lg"; tone?: "soft" | "onDark" | "solid" | "mint" | "navy"; className?: string }
 
 /** Promo code that copies itself. The dashed edge reads as a tear-off coupon. */
 export function CopyCode({ code, size = "md", tone = "soft", className }: Props) {
@@ -38,10 +38,13 @@ export function CopyCode({ code, size = "md", tone = "soft", className }: Props)
         size === "md" && "h-9 px-3 text-sm",
         size === "lg" && "h-11 px-4 text-base",
         tone === "soft" &&
-          "border-promo/45 bg-promo-soft bg-linear-to-br from-card to-promo-soft text-promo hover:border-solid hover:border-promo-strong hover:from-promo-strong hover:to-[#0d5222] hover:text-white",
+          "border-promo/45 bg-promo-soft bg-linear-to-br from-card to-promo-soft text-promo hover:border-solid hover:border-promo-strong hover:from-promo-strong hover:to-promo-strong hover:text-background",
         tone === "onDark" &&
-          "border-white/40 bg-white/10 text-white hover:border-solid hover:border-white hover:bg-white hover:text-[#0d516e]",
-        tone === "solid" && "border-2 border-white bg-white text-[#0c2532] hover:border-[#0dcaf0] hover:bg-[#0dcaf0]",
+          "border-white/40 bg-white/10 text-white hover:border-solid hover:border-white hover:bg-white hover:text-[#0b2f6b]",
+        tone === "mint" &&
+          "border-solid border-transparent bg-linear-to-r from-[#7dfbe9] to-[#6fe9ff] font-bold text-[#021a26] shadow-[0_8px_22px_-8px_rgb(111_233_255/0.7)] hover:brightness-110",
+        tone === "navy" && "border-solid border-[#020814] bg-[#020814] text-[#2ff3ff] hover:bg-[#0b2f6b]",
+        tone === "solid" && "border-2 border-white bg-white text-[#03173a] hover:border-[#2ff3ff] hover:bg-[#2ff3ff]",
         className,
       )}
     >

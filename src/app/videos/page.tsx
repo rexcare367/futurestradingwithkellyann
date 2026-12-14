@@ -23,7 +23,7 @@ export default function VideosPage() {
       </PageHeader>
       <div className="shell pt-8">
         <a href={LINKS.youtube} target="_blank" rel="noopener noreferrer" aria-label="Visit the YouTube channel" className="group block overflow-hidden rounded-xl">
-          <Image src="/images/brand/banner.jpg" alt="Futures Trading with Kelly Ann" width={1920} height={318} sizes="(min-width: 1344px) 1280px, 100vw" priority className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.02]" />
+          <Image src="/images/brand/banner-2027.jpg" alt="Futures Trading with Kelly Ann" width={1920} height={480} sizes="(min-width: 1344px) 1280px, 100vw" priority className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.02]" />
         </a>
       </div>
       <VideoLibrary />

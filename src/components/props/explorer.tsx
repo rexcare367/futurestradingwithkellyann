@@ -13,19 +13,39 @@ import { Input } from "@/components/ui/input"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
-import { FIELDS, type FieldKey } from "@/lib/fields"
+import { ESSENTIAL, FIELDS, type FieldKey } from "@/lib/fields"
 import {
   ACCOUNTS, ACCOUNT_TYPES, DRAWDOWN_TYPES, MAX_COST, PLATFORMS, RULES, TIERS,
   activeFilterCount, matches, type Filters, type PropAccount, type Tier,
 } from "@/lib/props"
+import { cn } from "@/lib/utils"
 import { useFinder } from "@/store/finder"
 
 type ListKey = "tiers" | "accountTypes" | "drawdowns" | "platforms" | "rules"
-const ESSENTIAL = FIELDS.filter((field) => field.essential).map((field) => field.key)
 const ALL = FIELDS.map((field) => field.key)
 const PAGE_SIZES = [10, 20, 50, 100]
 
 const PHONE = "(max-width: 767px)"
+function Toggle({ label, on, onToggle }: { label: string; on: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      onClick={onToggle}
+      className={cn(
+        "inline-flex h-11 items-center gap-2.5 rounded-lg border px-3 text-sm font-medium transition-colors",
+        on ? "border-brand bg-brand/20" : "border-foreground/20 hover:bg-foreground/10",
+      )}
+    >
+      <span aria-hidden className={cn("relative h-4.5 w-8 rounded-full transition-colors", on ? "bg-brand" : "bg-foreground/25")}>
+        <span className={cn("absolute top-0.5 left-0.5 size-3.5 rounded-full bg-white shadow-sm transition-transform", on && "translate-x-3.5")} />
+      </span>
+      {label}
+    </button>
+  )
+}
+
 function useIsPhone() {
   return useSyncExternalStore(
     (onChange) => {
@@ -39,7 +59,7 @@ function useIsPhone() {
 }
 
 function compare(a: PropAccount, b: PropAccount, { key, desc }: Sort) {
-  const sort = key === "name" ? (x: PropAccount) => x.name : FIELDS.find((f) => f.key === key)!.sort
+  const sort = key === "name" ? (x: PropAccount) => x.name : key === "news" ? (x: PropAccount) => Number(x.rules.News) : FIELDS.find((f) => f.key === key)!.sort
   const [x, y] = [sort(a), sort(b)]
   const order = typeof x === "string" ? x.localeCompare(String(y)) : x === y ? 0 : x < (y as number) ? -1 : 1
   return (desc ? -order : order) || a.cost - b.cost
@@ -82,9 +102,9 @@ export function Explorer() {
 
   const plain = (values: readonly string[]) => values.map((value) => ({ value, label: value }))
   const menus: { key: ListKey; label: string; hint?: string; values: { value: string; label: string; icon?: React.ReactNode }[] }[] = [
-    { key: "accountTypes", label: "Account Type", values: ACCOUNT_TYPES },
-    { key: "drawdowns", label: "Drawdown Type", values: plain(DRAWDOWN_TYPES) },
-    { key: "platforms", label: "Platforms", hint: "Shows accounts that support any platform you pick.", values: plain(PLATFORMS) },
+    { key: "drawdowns", label: "Drawdown type", values: plain(DRAWDOWN_TYPES) },
+    { key: "platforms", label: "Platform", hint: "Shows accounts that support any platform you pick.", values: plain(PLATFORMS) },
+    { key: "accountTypes", label: "Account type", values: ACCOUNT_TYPES },
     { key: "rules", label: "Rules", hint: "Shows accounts that allow everything you pick.", values: plain(RULES) },
     {
       key: "tiers",
@@ -103,6 +123,8 @@ export function Explorer() {
       remove: () => toggle(menu.key, value),
     })),
   )
+  if (filters.noDailyLoss) chips.push({ id: "dll", label: "No daily loss limit", remove: () => set({ noDailyLoss: false }) })
+  if (filters.noConsistency) chips.push({ id: "consistency", label: "No consistency rule", remove: () => set({ noConsistency: false }) })
   if (filters.maxCost < MAX_COST) {
     chips.push({ id: "cost", label: `Up to $${filters.maxCost}`, remove: () => set({ maxCost: MAX_COST }) })
   }
@@ -112,32 +134,43 @@ export function Explorer() {
   }
 
   const visibleFields = FIELDS.filter((field) => field.key === "totalCost" || columns.includes(field.key))
+  const filterMenu = (menu: (typeof menus)[number]) => (
+    <FilterMenu
+      key={menu.key}
+      label={menu.label}
+      hint={menu.hint}
+      options={options(menu.key, menu.values)}
+      selected={filters[menu.key] as string[]}
+      onToggle={(value) => toggle(menu.key, value)}
+    />
+  )
 
   return (
     <div>
       <div className="flex flex-col gap-3">
-        <div className="flex flex-wrap gap-2">
-          <div className="relative min-w-0 grow basis-64">
-            <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
-            <Input
-              type="search"
-              value={filters.query}
-              onChange={(event) => set({ query: event.target.value })}
-              placeholder="Search firm, platform, code or price"
-              aria-label="Search accounts"
-              className="h-10 bg-card pl-9"
-            />
+        <div className="glass grid gap-4 rounded-2xl p-4 sm:p-5">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-[2fr_1fr_1fr]">
+            <label className="grid gap-1.5 text-[13px] font-semibold max-lg:col-span-2">
+              Search
+              <span className="relative">
+                <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+                <Input
+                  type="search"
+                  value={filters.query}
+                  onChange={(event) => set({ query: event.target.value })}
+                  placeholder="Firm, platform, code or price"
+                  className="h-11 rounded-lg border-foreground/25 bg-popover pl-9 font-normal dark:bg-popover"
+                />
+              </span>
+            </label>
+            {menus.slice(0, 2).map(filterMenu)}
           </div>
-          {menus.map((menu) => (
-            <FilterMenu
-              key={menu.key}
-              label={menu.label}
-              hint={menu.hint}
-              options={options(menu.key, menu.values)}
-              selected={filters[menu.key] as string[]}
-              onToggle={(value) => toggle(menu.key, value)}
-            />
-          ))}
+          <div className="grid grid-cols-3 gap-3">{menus.slice(2).map(filterMenu)}</div>
+          <div className="flex flex-wrap gap-2">
+            <Toggle label="No daily loss limit" on={filters.noDailyLoss} onToggle={() => set({ noDailyLoss: !filters.noDailyLoss })} />
+            <Toggle label="No consistency rule" on={filters.noConsistency} onToggle={() => set({ noConsistency: !filters.noConsistency })} />
+            <Toggle label="News trading allowed" on={filters.rules.includes("News")} onToggle={() => toggle("rules", "News")} />
+          </div>
         </div>
 
         <div className="flex min-h-9 flex-wrap items-center gap-2">
@@ -175,6 +208,8 @@ export function Explorer() {
                   <SelectItem key={field.key} value={field.key}>{field.label}, low to high</SelectItem>,
                   <SelectItem key={`${field.key}:desc`} value={`${field.key}:desc`}>{field.label}, high to low</SelectItem>,
                 ])}
+                <SelectItem value="news:desc">News trading allowed first</SelectItem>
+                <SelectItem value="news">News trading not allowed first</SelectItem>
               </SelectContent>
             </Select>
             {view === "table" && (

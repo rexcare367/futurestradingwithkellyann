@@ -23,7 +23,9 @@ There is no backend. Everything is a file, and every page is prerendered.
 | Expected moves | `src/data/expected-moves.json` |
 | Testimonials, terms | `src/data/testimonials.json`, `src/data/terms.json` |
 | Top deals, ranked picks, navigation, social and affiliate links | `src/lib/site.ts` |
-| Colors (from the original site), radius, shadows (light and dark) | `src/app/globals.css` |
+| Colors (from `reference/`), radius, shadows (light and dark) | `src/app/globals.css` |
+| Default columns of the Prop Rules table | `src/lib/fields.ts` |
+| Logo, portraits and banner; sister-site logos | `public/images/brand`, `public/images/partners` |
 | Background and border effects | `src/components/effects`, styled by the `fx-`, `magic` and `btn` classes in `src/app/globals.css` |
 
 ## Connecting a backend later

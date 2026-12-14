@@ -56,7 +56,7 @@ export function CompareView() {
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <AddAccount />
-          <Button asChild size="lg"><Link href="/#prop-table">Browse the prop table</Link></Button>
+          <Button asChild size="lg"><Link href="/prop-rules">Browse the prop table</Link></Button>
         </div>
       </div>
     )

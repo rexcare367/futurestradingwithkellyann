@@ -99,7 +99,7 @@ export function CostMap({ filters }: { filters: Filters }) {
         ref={plot}
         tabIndex={0}
         role="group"
-        aria-label={`${visible.length} matching accounts plotted by total cost. Use the arrow keys to move through them and Enter to open one. The prop table below lists the same accounts.`}
+        aria-label={`${visible.length} matching accounts plotted by total cost. Use the arrow keys to move through them and Enter to open one. The Prop Rules page lists the same accounts.`}
         onPointerMove={(event) => setActiveId(nearest(event)?.account.id ?? null)}
         onPointerLeave={() => setActiveId(null)}
         onBlur={() => setActiveId(null)}

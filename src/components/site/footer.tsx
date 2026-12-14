@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Backdrop } from "@/components/effects/backdrop"
+import { Logo } from "@/components/site/logo"
 import { NavAnchor } from "@/components/site/nav-anchor"
 import { ShareMenu } from "@/components/site/share-menu"
 import { SocialLinks } from "@/components/site/social-links"
@@ -9,16 +10,16 @@ import { FOOTER_GROUPS, LINKS } from "@/lib/site"
 
 export function Footer() {
   return (
-    <footer data-print="hide" className="relative isolate mt-auto text-[#cde4f0]">
+    <footer data-print="hide" className="relative isolate mt-auto text-[#d6e6ff]">
       <Backdrop tone="deep" />
       <div className="shell grid gap-12 py-14 lg:grid-cols-[1.1fr_2fr] lg:gap-20 lg:py-20">
         <div>
           <Link href="/" className="inline-block">
-            <Image src="/images/brand/logo-script.png" alt="Futures Trading with Kelly Ann" width={391} height={100} className="h-auto w-64" />
+            <Logo size="lg" />
           </Link>
           <SocialLinks className="mt-8" itemClassName="border-white/20 text-white" />
           <div className="mt-5">
-            <ShareMenu className="border-white/30 bg-white/10 bg-none text-white hover:border-[#0dcaf0] hover:bg-white/20" />
+            <ShareMenu className="border-white/30 bg-white/10 bg-none text-white hover:border-[#2ff3ff] hover:bg-white/20" />
           </div>
           <a
             href={LINKS.ninjatrader}
@@ -49,7 +50,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="shell py-12">
           <h2 className="text-lg font-semibold text-white">Disclaimer</h2>
-          <div className="mt-5 grid gap-8 text-sm leading-relaxed text-[#a9c6d5] lg:grid-cols-3">
+          <div className="mt-5 grid gap-8 text-sm leading-relaxed text-[#b3c7ea] lg:grid-cols-3">
             <p>
               Some of the links on{" "}
               <Link href="/" className="text-white underline underline-offset-4">Futurestradingwithkellyann.com</Link>{" "}
@@ -80,9 +81,9 @@ export function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="shell flex flex-col gap-5 py-7 text-sm text-[#a9c6d5] md:flex-row md:items-center md:justify-between">
+        <div className="shell flex flex-col gap-5 py-7 text-sm text-[#b3c7ea] md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4">
-            <Image src="/images/brand/badge.png" alt="" width={200} height={199} className="size-14" />
+            <Image src="/images/brand/logo.webp" alt="" width={400} height={400} sizes="56px" className="size-14" />
             <p>
               Futurestradingwithkellyann.com is owned and operated by Talente Group
               <br />

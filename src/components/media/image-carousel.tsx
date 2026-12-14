@@ -97,7 +97,7 @@ export function ImageCarousel({
             onClick={() => api?.scrollTo(i)}
             className="grid h-7 place-items-center px-1"
           >
-            <span className={cn("block h-2 rounded-full transition-all duration-300", i === index ? "w-6 bg-[#0dcaf0]" : "w-2 bg-white/60 hover:bg-white")} />
+            <span className={cn("block h-2 rounded-full transition-all duration-300", i === index ? "w-6 bg-[#2ff3ff]" : "w-2 bg-white/60 hover:bg-white")} />
           </button>
         ))}
       </div>

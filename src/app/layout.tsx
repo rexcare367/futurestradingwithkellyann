@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next"
-import { Bricolage_Grotesque, Geist } from "next/font/google"
+import { Bricolage_Grotesque, Geist, Kaushan_Script } from "next/font/google"
 import { ThemeProvider } from "next-themes"
 import { PointerGlow } from "@/components/effects/pointer-glow"
 import { AccountSheet } from "@/components/props/account-sheet"
@@ -14,6 +14,8 @@ import "./globals.css"
 
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"] })
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"] })
+/** Only for the "Kelly Ann" lettering in the logo. */
+const kaushan = Kaushan_Script({ variable: "--font-kaushan", subsets: ["latin"], weight: "400" })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -26,22 +28,22 @@ export const metadata: Metadata = {
     "futures prop firms", "best futures prop firms", "prop firm comparison", "prop firm rankings",
     "prop firm discounts", "funded trading accounts", "perpetual futures", "Kelly Ann", "ARMYNAVY", "FTKA",
   ],
-  icons: { icon: "/images/brand/kelly-ann.png", apple: "/images/brand/kelly-ann.png" },
+  icons: { icon: "/images/brand/icon.png", apple: "/images/brand/icon.png" },
   openGraph: {
     type: "website",
     siteName: SITE.name,
-    images: [{ url: "/images/brand/banner.jpg", width: 1920, height: 318, alt: SITE.name }],
+    images: [{ url: "/images/brand/banner-2027.jpg", width: 1920, height: 480, alt: SITE.name }],
   },
   twitter: { card: "summary_large_image", site: "@Kellyanntrades" },
 }
 
 export const viewport: Viewport = {
-  themeColor: "#0a2f43",
+  themeColor: "#020814",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${geist.variable} ${bricolage.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${geist.variable} ${bricolage.variable} ${kaushan.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           <TooltipProvider delayDuration={200}>

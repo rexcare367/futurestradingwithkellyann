@@ -20,7 +20,7 @@ export function GiveawaysTeaser() {
           <dl className="mt-8 grid grid-cols-2 gap-6">
             {[month.stats[0], month.stats[3]].map((stat) => (
               <div key={stat.label} className="flex flex-col-reverse">
-                <dt className="text-sm text-[#cde4f0]">{stat.label}, {month.label}</dt>
+                <dt className="text-sm text-[#d6e6ff]">{stat.label}, {month.label}</dt>
                 <dd className="font-display text-4xl font-bold tracking-tight">{stat.value}</dd>
               </div>
             ))}
@@ -35,7 +35,7 @@ export function GiveawaysTeaser() {
             {recent.map((row) => (
               <li key={row.winner + row.prize} className="flex items-baseline justify-between gap-4 py-3">
                 <span className="min-w-0 truncate font-medium">{row.winner}</span>
-                <span className="shrink-0 text-right text-sm text-[#cde4f0]">{row.prop} {row.prize}</span>
+                <span className="shrink-0 text-right text-sm text-[#d6e6ff]">{row.prop} {row.prize}</span>
               </li>
             ))}
           </ul>

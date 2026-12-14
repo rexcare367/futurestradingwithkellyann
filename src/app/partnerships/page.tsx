@@ -68,7 +68,7 @@ export default function PartnershipsPage() {
         <div className="shell grid gap-10 py-14 sm:py-20 lg:grid-cols-[1fr_1.6fr] lg:items-end">
           <div>
             <h2 className="text-3xl font-bold sm:text-4xl">Who You&apos;re Reaching</h2>
-            <p className="mt-4 leading-relaxed text-[#dcedf6]">
+            <p className="mt-4 leading-relaxed text-[#e6f0ff]">
               Kelly Ann&apos;s audience is serious about trading. The core demographic is decision-ready traders aged
               25–54 actively evaluating prop firm challenges.
             </p>
@@ -76,7 +76,7 @@ export default function PartnershipsPage() {
           <dl className="grid gap-8 sm:grid-cols-3">
             {STATS.map((stat) => (
               <div key={stat.label} className="flex flex-col-reverse">
-                <dt className="mt-1 text-sm text-[#cde4f0]">{stat.label}</dt>
+                <dt className="mt-1 text-sm text-[#d6e6ff]">{stat.label}</dt>
                 <dd className="font-display text-5xl font-extrabold tracking-tight xl:text-6xl"><span className="text-magic on-deep">{stat.value}</span></dd>
               </div>
             ))}

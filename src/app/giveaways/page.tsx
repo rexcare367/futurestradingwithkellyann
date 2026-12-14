@@ -85,7 +85,7 @@ export default function GiveawaysPage() {
           <Beam />
           <div>
             <h2 className="text-2xl font-bold sm:text-4xl">Want To Be In The Loop For The Next Giveaway?</h2>
-            <p className="mt-3 max-w-xl text-[#dcedf6]">
+            <p className="mt-3 max-w-xl text-[#e6f0ff]">
               Join our Discord community and keep an eye on our social channels for upcoming giveaway announcements.
             </p>
           </div>
