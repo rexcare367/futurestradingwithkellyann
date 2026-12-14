@@ -22,7 +22,7 @@ export function SocialLinks({ className, itemClassName }: { className?: string; 
             aria-label={label}
             title={label}
             className={cn(
-              "grid size-10 place-items-center rounded-full border transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-strong hover:bg-brand-strong hover:text-white",
+              "grid size-10 place-items-center rounded-[3px] border transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-strong hover:bg-brand-strong hover:text-white",
               itemClassName,
             )}
           >

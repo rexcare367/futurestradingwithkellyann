@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react"
 import Image from "next/image"
+import { Backdrop } from "@/components/effects/backdrop"
 import Link from "next/link"
 import { ArrowDownUp, MessageCircle, Play, Search, ThumbsUp } from "lucide-react"
 import { VideoDialog, type Playing } from "@/components/media/video-dialog"
@@ -120,7 +121,8 @@ export function VideoLibrary() {
         )}
       </section>
 
-      <section aria-labelledby="shorts" className="border-t bg-card">
+      <section aria-labelledby="shorts" className="relative isolate">
+        <Backdrop />
         <Carousel opts={{ align: "start", dragFree: true }} aria-label="Short videos" className="shell py-12 sm:py-16">
           <div className="mb-8 flex items-end justify-between gap-4">
             <h2 id="shorts" className="text-3xl font-bold sm:text-4xl">Short Videos</h2>

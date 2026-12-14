@@ -18,7 +18,7 @@ export function AccountCard({ account }: { account: PropAccount }) {
     ["Days to payout", account.daysToPayout],
   ]
   return (
-    <article className="group relative flex flex-col rounded-xl border bg-card p-5 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lift">
+    <article className="magic group flex flex-col rounded-xl border bg-card p-5 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lift">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="flex items-center gap-1.5 text-sm text-muted-foreground">

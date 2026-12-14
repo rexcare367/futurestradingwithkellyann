@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { FaDiscord, FaXTwitter, FaYoutube } from "react-icons/fa6"
+import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { PageHeader } from "@/components/site/page-header"
 import { WinnersBoard } from "@/components/site/winners-board"
 import { Button } from "@/components/ui/button"
@@ -64,7 +65,8 @@ export default function GiveawaysPage() {
         </div>
       </section>
 
-      <section aria-labelledby="winners" className="border-t">
+      <section aria-labelledby="winners" className="relative isolate">
+        <Backdrop />
         <div className="shell py-14 sm:py-20">
           <h2 id="winners" className="text-3xl font-bold sm:text-5xl">See Who Won</h2>
           <p className="mt-3 mb-8 text-lg text-muted-foreground">
@@ -77,15 +79,17 @@ export default function GiveawaysPage() {
         </div>
       </section>
 
-      <section className="shell pb-16 sm:pb-24">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-2xl bg-deep p-8 text-white sm:p-12 lg:flex-row lg:items-center">
+      <section className="shell py-16 sm:py-24">
+        <div className="relative isolate flex flex-col items-start justify-between gap-6 overflow-hidden rounded-2xl p-8 text-white shadow-lift sm:p-12 lg:flex-row lg:items-center">
+          <Backdrop tone="deep" market />
+          <Beam />
           <div>
             <h2 className="text-2xl font-bold sm:text-4xl">Want To Be In The Loop For The Next Giveaway?</h2>
             <p className="mt-3 max-w-xl text-[#dcedf6]">
               Join our Discord community and keep an eye on our social channels for upcoming giveaway announcements.
             </p>
           </div>
-          <Button asChild size="lg" className="bg-white text-deep hover:bg-[#0dcaf0]">
+          <Button asChild size="lg" variant="light">
             <a href={LINKS.discordCommunity} target="_blank" rel="noopener noreferrer"><FaDiscord /> Join us on Discord</a>
           </Button>
         </div>

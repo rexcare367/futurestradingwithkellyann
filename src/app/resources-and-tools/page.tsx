@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
 import { Lightbox } from "@/components/media/lightbox"
+import { Backdrop } from "@/components/effects/backdrop"
 import { PageHeader } from "@/components/site/page-header"
 import { embedUrl } from "@/lib/videos"
 
@@ -38,7 +39,7 @@ export default function ResourcesPage() {
 
       <section aria-label="Downloads" className="shell grid gap-5 py-12 sm:grid-cols-3 sm:py-16">
         {DOWNLOADS.map((item) => (
-          <a key={item.title} href={item.href} target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-xl border bg-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
+          <a key={item.title} href={item.href} target="_blank" rel="noopener noreferrer" className="magic group overflow-hidden rounded-xl border bg-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
             <div className="aspect-square overflow-hidden bg-[#fcf7f0]">
               <Image src={item.image} alt="" width={1024} height={1024} sizes="(min-width: 640px) 33vw, 100vw" className="size-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" />
             </div>
@@ -52,7 +53,8 @@ export default function ResourcesPage() {
         ))}
       </section>
 
-      <section aria-labelledby="install" className="relative isolate overflow-hidden bg-deep text-white">
+      <section aria-labelledby="install" className="relative isolate overflow-hidden text-white">
+        <Backdrop tone="deep" />
         <Image src="/images/charts/trader-desk.jpg" alt="" fill sizes="100vw" className="-z-10 object-cover opacity-20" />
         <div className="shell grid gap-8 py-14 sm:py-20 lg:grid-cols-[1fr_1.5fr] lg:items-center lg:gap-16">
           <h2 id="install" className="text-3xl leading-tight font-bold sm:text-5xl">How to Install NinjaTrader Indicators and Templates</h2>
@@ -67,7 +69,8 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      <section aria-label="Charting platforms" className="border-b bg-card">
+      <section aria-label="Charting platforms" className="relative isolate">
+        <Backdrop />
         <ul className="shell grid grid-cols-2 gap-4 py-10 sm:grid-cols-3 lg:grid-cols-5">
           {PLATFORMS.map((platform) => (
             <li key={platform.name} className="overflow-hidden rounded-xl border bg-white transition-transform duration-300 hover:-translate-y-1">

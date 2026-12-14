@@ -27,7 +27,7 @@ const tab = (active: boolean) =>
   cn(
     "relative inline-flex h-12 items-center rounded-none! bg-transparent px-2 text-[13px] font-medium whitespace-nowrap text-white/90 transition-colors xl:px-3.5 xl:text-sm",
     "hover:bg-white/12 hover:text-white focus:bg-white/12 focus:text-white data-[state=open]:bg-white/12 data-[state=open]:text-white data-[state=open]:hover:bg-white/12 data-[state=open]:focus:bg-white/12",
-    "after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:bg-[#0dcaf0] after:transition-transform after:duration-300 hover:after:scale-x-100",
+    "after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:bg-linear-to-r after:from-[#0dcaf0] after:to-white after:transition-transform after:duration-300 hover:after:scale-x-100",
     active && "bg-white/12 text-white after:scale-x-100",
   )
 
@@ -37,7 +37,7 @@ export function Header() {
   const isActive = (href: string) => (href === "/#prop-table" ? pathname === "/" : pathname.startsWith(href))
 
   return (
-    <header data-print="hide" className="sticky top-0 z-40 bg-header text-white shadow-md shadow-black/10">
+    <header data-print="hide" className="sticky top-0 z-40 bg-linear-to-r from-header via-[#1670a4] to-deep text-white dark:via-[#0d3e57] shadow-md shadow-black/10">
       <div className="shell flex h-16 items-center gap-4 sm:h-18">
         <Link href="/" className="shrink-0 transition-opacity hover:opacity-90">
           <Image
@@ -53,7 +53,7 @@ export function Header() {
           <SocialLinks className="hidden gap-1 xl:flex" itemClassName="size-9 border-transparent text-white/85" />
           <CommandMenu />
           <ThemeSwitch compact className="max-[359px]:hidden" />
-          <Button asChild className="hidden h-10 bg-white text-[#0d516e] hover:bg-[#0dcaf0] hover:text-[#04202e] lg:inline-flex">
+          <Button asChild variant="light" className="hidden h-10 lg:inline-flex">
             <a href={LINKS.discordServer} target="_blank" rel="noopener noreferrer">
               <FaDiscord /> Join My Discord
             </a>
@@ -64,7 +64,7 @@ export function Header() {
                 <Menu className="size-6" />
               </Button>
             </SheetTrigger>
-            <SheetContent className="w-full gap-0 overflow-y-auto border-0 bg-deep text-white sm:max-w-sm">
+            <SheetContent className="w-full gap-0 overflow-y-auto border-0 bg-deep bg-linear-to-br from-header to-deeper text-white sm:max-w-sm">
               <SheetHeader className="border-b border-white/15">
                 <SheetTitle className="font-display text-xl text-white">Menu</SheetTitle>
                 <SheetDescription className="sr-only">Site navigation</SheetDescription>
@@ -84,7 +84,7 @@ export function Header() {
                     </li>
                   ))}
                 </ul>
-                <Button asChild size="lg" className="w-full bg-white text-[#0d516e] hover:bg-[#0dcaf0]">
+                <Button asChild size="lg" variant="light" className="w-full">
                   <a href={LINKS.discordServer} target="_blank" rel="noopener noreferrer">
                     <FaDiscord /> Join My Discord
                   </a>
@@ -96,7 +96,7 @@ export function Header() {
         </div>
       </div>
 
-      <div className="hidden bg-deep lg:block">
+      <div className="relative hidden bg-linear-to-r from-deep to-deeper before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-[#0dcaf0]/70 before:to-transparent lg:block">
         <NavigationMenu viewport={false} className="shell block max-w-[84rem]">
           <NavigationMenuList className="-ml-2 justify-start gap-0 xl:-ml-3.5">
             {NAV.map((item) => (

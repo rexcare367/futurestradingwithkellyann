@@ -4,6 +4,7 @@ import { useMemo } from "react"
 import Image from "next/image"
 import { ArrowDown } from "lucide-react"
 import { motion } from "motion/react"
+import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { CostMap, costToUnit, unitToCost } from "@/components/home/cost-map"
 import { CopyCode } from "@/components/site/copy-code"
 import { Button } from "@/components/ui/button"
@@ -22,10 +23,10 @@ function Choice({ label, active, onClick }: { label: string; active: boolean; on
       aria-pressed={active}
       onClick={onClick}
       className={cn(
-        "h-9 rounded-full border px-3.5 text-sm font-medium transition-all duration-200 active:scale-95",
+        "btn h-9 border px-3.5 text-sm font-medium transition-all duration-200 active:translate-y-px",
         active
-          ? "border-primary bg-primary text-primary-foreground"
-          : "bg-background hover:border-primary/60 hover:bg-accent",
+          ? "border-primary bg-primary bg-linear-to-br from-(--solid-from) to-(--solid-to) text-primary-foreground"
+          : "border-input bg-linear-to-b from-card to-muted hover:border-primary/60 hover:to-accent",
       )}
     >
       {label}
@@ -39,25 +40,29 @@ export function Hero() {
   const unit = filters.maxCost >= MAX_COST ? 1 : costToUnit(filters.maxCost)
 
   return (
-    <section className="relative overflow-hidden bg-linear-to-br from-[#1670a4] to-[#0c4a64] text-white dark:from-[#0c4460] dark:to-[#06212e]">
+    <section className="relative isolate text-white">
+      <Backdrop tone="deep" market />
       <div className="shell grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_1.15fr] lg:gap-14 lg:py-20">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease }}>
           <div className="flex items-center gap-4">
-            <Image
-              src="/images/brand/kelly-ann.png"
-              alt="Illustration of Kelly Ann"
-              width={288}
-              height={288}
-              priority
-              className="size-20 rounded-full border-2 border-[#0dcaf0] object-cover sm:size-24"
-            />
+            <span className="relative shrink-0 rounded-full p-1 shadow-[0_0_28px_rgb(13_202_240/0.45)]">
+              <Image
+                src="/images/brand/kelly-ann.png"
+                alt="Illustration of Kelly Ann"
+                width={288}
+                height={288}
+                priority
+                className="size-20 rounded-full border-2 border-[#0dcaf0] object-cover sm:size-24"
+              />
+              <Beam />
+            </span>
             <p className="max-w-64 text-sm leading-relaxed text-[#cde4f0]">
               <strong className="block text-base font-semibold text-white">Hi, I&apos;m Kelly Ann.</strong>
               Grandma, mom of an ARMY and a NAVY vet, and a full-time NQ futures trader.
             </p>
           </div>
           <h1 className="mt-7 text-5xl leading-[0.98] font-extrabold sm:text-6xl xl:text-7xl">
-            Find the prop firm that fits your strategy
+            Find the prop firm that <span className="text-magic on-deep">fits your strategy</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#dcedf6]">
             Up-to-date pricing and rules for quality futures props: {ACCOUNTS.length} accounts from {FIRM_COUNT} firms.
@@ -74,8 +79,9 @@ export function Hero() {
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.12, ease }}
-          className="min-w-0 rounded-2xl bg-card p-4 text-card-foreground shadow-2xl shadow-black/30 sm:p-6"
+          className="relative min-w-0 rounded-2xl bg-card bg-linear-to-br from-card via-card to-brand-soft p-4 text-card-foreground shadow-[0_24px_70px_-16px_rgb(13_202_240/0.4)] sm:p-6"
         >
+          <Beam />
           <div className="flex items-baseline justify-between gap-4">
             <h2 className="text-xl font-bold">Every account by total cost</h2>
             <button

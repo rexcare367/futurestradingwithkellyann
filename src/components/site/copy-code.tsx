@@ -33,12 +33,12 @@ export function CopyCode({ code, size = "md", tone = "soft", className }: Props)
       onClick={copy}
       aria-label={`Copy promo code ${code}`}
       className={cn(
-        "group/code inline-flex items-center justify-center gap-1.5 rounded-md border border-dashed font-semibold tracking-wide transition-all duration-200 active:scale-[0.97]",
+        "group/code inline-flex items-center justify-center gap-1.5 rounded-[3px] border border-dashed font-semibold tracking-wide transition-all duration-200 active:scale-[0.97]",
         size === "sm" && "h-7 px-2 text-xs",
         size === "md" && "h-9 px-3 text-sm",
         size === "lg" && "h-11 px-4 text-base",
         tone === "soft" &&
-          "border-promo/45 bg-promo-soft text-promo hover:border-solid hover:border-promo-strong hover:bg-promo-strong hover:text-white",
+          "border-promo/45 bg-promo-soft bg-linear-to-br from-card to-promo-soft text-promo hover:border-solid hover:border-promo-strong hover:from-promo-strong hover:to-[#0d5222] hover:text-white",
         tone === "onDark" &&
           "border-white/40 bg-white/10 text-white hover:border-solid hover:border-white hover:bg-white hover:text-[#0d516e]",
         tone === "solid" && "border-2 border-white bg-white text-[#0c2532] hover:border-[#0dcaf0] hover:bg-[#0dcaf0]",

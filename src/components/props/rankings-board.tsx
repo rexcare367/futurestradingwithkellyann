@@ -11,10 +11,10 @@ import { LINKS } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 const HEAD: Record<Tier, string> = {
-  gold: "border-t-gold-mark bg-gold-soft",
-  silver: "border-t-silver-mark bg-silver-soft",
-  caution: "border-t-caution-mark bg-caution-soft",
-  warning: "border-t-danger-mark bg-danger-soft",
+  gold: "border-t-gold-mark from-gold-soft",
+  silver: "border-t-silver-mark from-silver-soft",
+  caution: "border-t-caution-mark from-caution-soft",
+  warning: "border-t-danger-mark from-danger-soft",
 }
 
 function Firm({ firm }: { firm: RankedFirm }) {
@@ -57,8 +57,8 @@ export function RankingsBoard() {
           const firms = pick(group.firms)
           if (q && firms.length === 0) return null
           return (
-            <section key={group.tier} aria-labelledby={`tier-${group.tier}`} className="overflow-hidden rounded-xl border bg-card">
-              <header className={cn("border-t-4 p-5 lg:min-h-52", HEAD[group.tier])}>
+            <section key={group.tier} aria-labelledby={`tier-${group.tier}`} className="magic overflow-hidden rounded-xl border bg-card transition-shadow duration-300 hover:shadow-lift">
+              <header className={cn("border-t-4 bg-linear-to-br to-card p-5 lg:min-h-52", HEAD[group.tier])}>
                 <h2 id={`tier-${group.tier}`} className="flex items-center gap-2 text-2xl font-bold">
                   <TierIcon tier={group.tier} className="size-6" /> {group.title}
                 </h2>
@@ -79,8 +79,8 @@ export function RankingsBoard() {
       </div>
 
       {(!q || pick(warning.firms).length > 0) && (
-        <section aria-labelledby="tier-warning" className="mt-5 overflow-hidden rounded-xl border bg-card">
-          <header className={cn("border-t-4 p-5 sm:p-6", HEAD.warning)}>
+        <section aria-labelledby="tier-warning" className="magic mt-5 overflow-hidden rounded-xl border bg-card">
+          <header className={cn("border-t-4 bg-linear-to-br to-card p-5 sm:p-6", HEAD.warning)}>
             <h2 id="tier-warning" className="flex items-center gap-2 text-2xl font-bold">
               <TierIcon tier="warning" className="size-6" /> {warning.title}
             </h2>
@@ -96,12 +96,12 @@ export function RankingsBoard() {
       )}
 
       {(!q || pick(RISE_ALTERNATIVES).length > 0) && (
-        <section aria-labelledby="rise" className="mt-5 rounded-xl border bg-card p-5 sm:p-6">
+        <section aria-labelledby="rise" className="magic mt-5 rounded-xl border bg-card p-5 sm:p-6">
           <h2 id="rise" className="text-2xl font-bold">Props with Rise Alternatives</h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {pick(RISE_ALTERNATIVES).map((firm) => (
               <li key={firm.name}>
-                <a href={firm.url ?? undefined} target="_blank" rel="noopener noreferrer" className="inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-sm font-medium transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground">
+                <a href={firm.url ?? undefined} target="_blank" rel="noopener noreferrer" className="btn inline-flex h-10 items-center gap-1.5 border border-input bg-linear-to-b from-card to-muted px-4 text-sm font-medium transition-colors hover:border-primary hover:from-(--solid-from) hover:to-(--solid-to) hover:text-primary-foreground">
                   {firm.name} <ArrowUpRight className="size-3.5" aria-hidden />
                 </a>
               </li>

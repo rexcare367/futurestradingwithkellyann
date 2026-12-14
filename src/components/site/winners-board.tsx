@@ -93,9 +93,9 @@ export function WinnersBoard() {
       {shown.length === 0 ? (
         <p className="mt-4 rounded-xl border border-dashed p-10 text-center text-muted-foreground">No winners match your search.</p>
       ) : (
-        <div className="mt-4 overflow-hidden rounded-xl border bg-card">
+        <div className="mt-4 overflow-hidden rounded-xl border bg-card shadow-lift">
           <table className="w-full text-sm">
-            <thead className="bg-muted text-left text-xs max-md:sr-only">
+            <thead className="bg-linear-to-b from-secondary to-muted text-left text-xs max-md:sr-only">
               <tr>{["Date", "Winner", "Prop", "Prize", "Platform"].map((h) => <th key={h} scope="col" className="px-4 py-3 font-semibold">{h}</th>)}</tr>
             </thead>
             <tbody className="divide-y">

@@ -91,7 +91,7 @@ export function CompareView() {
         </Button>
         <Button variant="ghost" size="lg" onClick={clear}>Clear all</Button>
       </div>
-      <div className="max-h-[85vh] overflow-auto rounded-xl border bg-card" tabIndex={0} role="region" aria-label="Account comparison">
+      <div className="max-h-[85vh] overflow-auto rounded-xl border border-primary/25 bg-card shadow-lift" tabIndex={0} role="region" aria-label="Account comparison">
         <table className="w-full border-separate border-spacing-0 text-sm">
           <thead>
             <tr>

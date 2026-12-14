@@ -20,7 +20,7 @@ export default function ExpectedMovesPage() {
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {MOVES.map((move) => (
             <li key={move.symbol}>
-              <Link href={`/expected-moves/${move.slug}`} className="group block h-full rounded-xl border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
+              <Link href={`/expected-moves/${move.slug}`} className="magic group block h-full rounded-xl border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
                 <div className="flex items-start justify-between">
                   <div>
                     <h2 className="text-2xl font-bold">{move.symbol} Expected Move</h2>

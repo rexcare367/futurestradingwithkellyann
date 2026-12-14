@@ -1,3 +1,4 @@
+import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { ImageCarousel, type Slide } from "@/components/media/image-carousel"
 import { LINKS } from "@/lib/site"
 
@@ -10,7 +11,8 @@ const CHARTS: Slide[] = [
 
 export function About() {
   return (
-    <section aria-labelledby="about" className="border-t bg-card">
+    <section aria-labelledby="about" className="relative isolate">
+      <Backdrop />
       <div className="shell grid gap-10 py-16 sm:py-24 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-16">
         <div>
           <h2 id="about" className="text-3xl font-bold sm:text-5xl">About Me</h2>
@@ -27,14 +29,15 @@ export function About() {
               easily search for and find the best props for your particular strategy.
             </p>
           </div>
-          <p className="mt-6 rounded-lg bg-danger-soft p-4 leading-relaxed text-danger">
+          <p className="mt-6 rounded-lg border border-danger/20 bg-linear-to-r from-danger-soft to-card p-4 leading-relaxed text-danger">
             <strong className="font-semibold">Please beware of frauds, impersonators and scammers!</strong> I will never
             send you any kind of message asking for your personal information or asking you to purchase or subscribe to
             any types of signal or other service.
           </p>
         </div>
-        <div className="min-w-0 overflow-hidden rounded-xl">
+        <div className="relative min-w-0 overflow-hidden rounded-xl shadow-lift">
           <ImageCarousel slides={CHARTS} label="Kelly Ann's charts" sizes="(min-width: 1024px) 50vw, 100vw" frameClassName="aspect-[16/10]" />
+          <Beam />
         </div>
       </div>
     </section>

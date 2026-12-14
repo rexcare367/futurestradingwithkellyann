@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { Backdrop } from "@/components/effects/backdrop"
 import { NavAnchor } from "@/components/site/nav-anchor"
 import { ShareMenu } from "@/components/site/share-menu"
 import { SocialLinks } from "@/components/site/social-links"
@@ -8,7 +9,8 @@ import { FOOTER_GROUPS, LINKS } from "@/lib/site"
 
 export function Footer() {
   return (
-    <footer data-print="hide" className="mt-auto bg-linear-to-b from-deep to-deeper text-[#cde4f0]">
+    <footer data-print="hide" className="relative isolate mt-auto text-[#cde4f0]">
+      <Backdrop tone="deep" />
       <div className="shell grid gap-12 py-14 lg:grid-cols-[1.1fr_2fr] lg:gap-20 lg:py-20">
         <div>
           <Link href="/" className="inline-block">
@@ -16,7 +18,7 @@ export function Footer() {
           </Link>
           <SocialLinks className="mt-8" itemClassName="border-white/20 text-white" />
           <div className="mt-5">
-            <ShareMenu className="border-white/20 bg-transparent text-white hover:bg-white/10 hover:text-white dark:border-white/20 dark:bg-transparent dark:hover:bg-white/10" />
+            <ShareMenu className="border-white/30 bg-white/10 bg-none text-white hover:border-[#0dcaf0] hover:bg-white/20" />
           </div>
           <a
             href={LINKS.ninjatrader}

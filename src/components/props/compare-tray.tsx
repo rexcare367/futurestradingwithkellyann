@@ -32,7 +32,7 @@ export function CompareTray() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 96, opacity: 0 }}
           transition={{ type: "spring", stiffness: 320, damping: 32 }}
-          className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-4xl items-center gap-3 rounded-xl border bg-popover p-3 text-popover-foreground shadow-lift sm:bottom-5"
+          className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-4xl items-center gap-3 rounded-xl border border-primary/40 bg-popover bg-linear-to-r from-popover to-brand-soft p-3 text-popover-foreground shadow-lift sm:bottom-5"
         >
           <ul className="no-scrollbar flex min-w-0 flex-1 gap-2 overflow-x-auto">
             {accounts.map((account) => (

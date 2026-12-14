@@ -4,8 +4,10 @@ import { GiveawaysTeaser } from "@/components/home/giveaways-teaser"
 import { Hero } from "@/components/home/hero"
 import { Picks } from "@/components/home/picks"
 import { TestimonialCarousel } from "@/components/home/testimonial-carousel"
+import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { ImageCarousel, type Slide } from "@/components/media/image-carousel"
 import { Explorer } from "@/components/props/explorer"
+import { Deals } from "@/components/site/deals"
 import { Reveal } from "@/components/site/reveal"
 import { Button } from "@/components/ui/button"
 import { LINKS } from "@/lib/site"
@@ -31,7 +33,7 @@ export default function HomePage() {
   return (
     <>
       <div className="shell py-5 sm:py-7">
-        <div className="overflow-hidden rounded-2xl shadow-lift">
+        <div className="relative overflow-hidden rounded-2xl shadow-lift">
           <ImageCarousel
             priority
             label="Featured images"
@@ -39,14 +41,16 @@ export default function HomePage() {
             sizes="(min-width: 1344px) 1280px, 100vw"
             frameClassName="aspect-[3/1] lg:aspect-[4/1]"
           />
+          <Beam />
         </div>
       </div>
       <Hero />
+      <Deals />
 
-      <section id="prop-table" aria-labelledby="prop-table-title" className="border-t">
+      <section id="prop-table" aria-labelledby="prop-table-title">
         <div className="shell py-14 sm:py-20">
           <h2 id="prop-table-title" className="max-w-3xl text-3xl leading-tight font-bold sm:text-5xl">
-            Props rules and current pricing searchable table
+            Props rules and current pricing <span className="text-magic">searchable table</span>
           </h2>
           <div className="mt-6 mb-10 grid gap-x-12 gap-y-4 leading-relaxed text-pretty text-muted-foreground lg:grid-cols-2">
             <p>
@@ -65,7 +69,7 @@ export default function HomePage() {
             </p>
           </div>
           <Explorer />
-          <p className="mt-8 rounded-lg bg-danger-soft p-4 font-medium text-danger">
+          <p className="mt-8 rounded-lg border border-danger/20 bg-linear-to-r from-danger-soft to-card p-4 font-medium text-danger">
             Please manage your risk at all prop firms. No payouts are guaranteed, and you can lose some or all of your money!
           </p>
         </div>
@@ -73,11 +77,12 @@ export default function HomePage() {
 
       <Picks />
 
-      <section aria-labelledby="advocate">
-        <div className="shell pt-16 sm:pt-24">
+      <section aria-labelledby="advocate" className="relative isolate">
+        <Backdrop market />
+        <div className="shell py-16 sm:py-24">
           <Reveal className="grid gap-8 border-b pb-14 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
             <h2 id="advocate" className="text-3xl leading-[1.08] font-bold sm:text-5xl">
-              I am most known because I advocate for traders when there are issues with prop payouts.
+              I am most known because I advocate for traders when there are issues with <span className="text-magic">prop payouts.</span>
             </h2>
             <div className="space-y-4 text-lg leading-relaxed text-pretty text-muted-foreground">
               <p>

@@ -30,7 +30,7 @@ function SortHeader({
     <th
       scope="col"
       aria-sort={active ? (sort.desc ? "descending" : "ascending") : "none"}
-      className={cn("sticky top-0 z-20 border-b bg-muted p-0 text-left align-bottom", className)}
+      className={cn("sticky top-0 z-20 border-b bg-muted bg-linear-to-b from-secondary to-muted p-0 text-left align-bottom", className)}
     >
       <Tooltip>
         <TooltipTrigger asChild>
@@ -62,24 +62,24 @@ export function AccountTable({
   const [costField, ...otherFields] = fields
 
   return (
-    <div className="relative max-h-[80vh] overflow-auto rounded-xl border bg-card" tabIndex={0} role="region" aria-label="Prop account table">
+    <div className="relative max-h-[80vh] overflow-auto rounded-xl border border-primary/25 bg-card shadow-lift" tabIndex={0} role="region" aria-label="Prop account table">
       <table className="w-full border-separate border-spacing-0 text-sm">
         <thead>
           <tr>
             <SortHeader label="Prop Name" hint="Opens the full rules and Kelly Ann's notes." column="name" sort={sort} onSort={onSort} className="left-0 z-30 min-w-60" />
             {costField && <SortHeader label={costField.label} hint={costField.hint} column={costField.key} sort={sort} onSort={onSort} />}
-            <th scope="col" className="sticky top-0 z-20 border-b bg-muted px-3 py-3 text-left align-bottom text-xs font-semibold">
+            <th scope="col" className="sticky top-0 z-20 border-b bg-muted bg-linear-to-b from-secondary to-muted px-3 py-3 text-left align-bottom text-xs font-semibold">
               Promo Code
             </th>
             {otherFields.map((field) => (
               <SortHeader key={field.key} label={field.label} hint={field.hint} column={field.key} sort={sort} onSort={onSort} />
             ))}
             {showRules && (
-              <th scope="col" className="sticky top-0 z-20 min-w-72 border-b bg-muted px-3 py-3 text-left align-bottom text-xs font-semibold">
+              <th scope="col" className="sticky top-0 z-20 min-w-72 border-b bg-muted bg-linear-to-b from-secondary to-muted px-3 py-3 text-left align-bottom text-xs font-semibold">
                 Rules
               </th>
             )}
-            <th scope="col" className="sticky top-0 right-0 z-30 border-b bg-muted px-3 py-3">
+            <th scope="col" className="sticky top-0 right-0 z-30 border-b bg-muted bg-linear-to-b from-secondary to-muted px-3 py-3">
               <span className="sr-only">Actions</span>
             </th>
           </tr>

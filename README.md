@@ -24,6 +24,7 @@ There is no backend. Everything is a file, and every page is prerendered.
 | Testimonials, terms | `src/data/testimonials.json`, `src/data/terms.json` |
 | Top deals, ranked picks, navigation, social and affiliate links | `src/lib/site.ts` |
 | Colors (from the original site), radius, shadows (light and dark) | `src/app/globals.css` |
+| Background and border effects | `src/components/effects`, styled by the `fx-`, `magic` and `btn` classes in `src/app/globals.css` |
 
 ## Connecting a backend later
 

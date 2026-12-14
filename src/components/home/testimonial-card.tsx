@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils"
 
 export function TestimonialCard({ item, clamp = false, className }: { item: Testimonial; clamp?: boolean; className?: string }) {
   return (
-    <figure className={cn("flex flex-col rounded-xl border bg-card p-6 transition-all duration-300 hover:border-brand/40 hover:shadow-lift", className)}>
+    <figure className={cn("magic flex flex-col rounded-xl border bg-card p-6 transition-all duration-300 hover:border-brand/40 hover:shadow-lift", className)}>
       <div className="flex gap-0.5" role="img" aria-label="5 out of 5 stars">
         {Array.from({ length: 5 }, (_, i) => <Star key={i} className="size-4 fill-gold-mark text-gold-mark" aria-hidden />)}
       </div>

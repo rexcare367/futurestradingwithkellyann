@@ -3,6 +3,7 @@ import { ArrowUpRight, BookOpen, Download, MonitorPlay } from "lucide-react"
 import { FaDiscord } from "react-icons/fa6"
 import { Lightbox } from "@/components/media/lightbox"
 import { VideoGrid } from "@/components/media/video-grid"
+import { Backdrop } from "@/components/effects/backdrop"
 import { PageHeader } from "@/components/site/page-header"
 import { Button } from "@/components/ui/button"
 import { LINKS } from "@/lib/site"
@@ -67,7 +68,8 @@ export default function LivewirePage() {
         <Lightbox src="/images/charts/workspace.jpg" alt="A full Livewire workspace on NinjaTrader" width={1920} height={787} className="self-center" />
       </section>
 
-      <section aria-label="Livewire on live charts" className="bg-black">
+      <section aria-label="Livewire on live charts" className="relative isolate">
+        <Backdrop tone="deep" market />
         <ul className="shell grid gap-4 py-10 sm:grid-cols-2 sm:py-14">
           {SHOTS.map((shot) => (
             <li key={shot.n}><Lightbox src={`/images/livewire/screenshot-${shot.n}.png`} alt={shot.alt} width={600} height={337} className="border-white/15" /></li>
@@ -97,7 +99,8 @@ export default function LivewirePage() {
         </ul>
       </section>
 
-      <section aria-labelledby="action" className="border-t bg-card">
+      <section aria-labelledby="action" className="relative isolate">
+        <Backdrop />
         <div className="shell py-14 sm:py-20">
           <h2 id="action" className="text-3xl font-bold sm:text-4xl">See Livewire In Action</h2>
           <p className="mt-3 text-lg font-semibold">Real Traders. Real Results. Real Livewire.</p>

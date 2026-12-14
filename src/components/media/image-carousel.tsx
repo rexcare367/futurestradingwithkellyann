@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils"
 
 export type Slide = { src: string; alt: string; width: number; height: number; caption?: string; imageClassName?: string }
 
-const ROUND = "border-0 bg-black/55 text-white backdrop-blur-sm hover:bg-black/80 hover:text-white dark:bg-black/55 dark:hover:bg-black/80"
+const ROUND = "border-0 bg-black/55 bg-none text-white backdrop-blur-sm hover:bg-black/80 hover:text-white dark:bg-black/55 dark:hover:bg-black/80"
 
 /** Auto-playing image carousel. Slides with a caption open full size when clicked. */
 export function ImageCarousel({
@@ -75,7 +75,7 @@ export function ImageCarousel({
       </CarouselContent>
       <CarouselPrevious className={cn("left-5 size-11 max-sm:hidden", ROUND)} />
       <CarouselNext className={cn("right-5 size-11 max-sm:hidden", ROUND)} />
-      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center rounded-full bg-black/55 px-1 backdrop-blur-sm max-sm:right-3 max-sm:left-auto max-sm:translate-x-0">
+      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center rounded-[3px] bg-black/55 px-1 backdrop-blur-sm max-sm:right-3 max-sm:left-auto max-sm:translate-x-0">
         <button
           type="button"
           aria-label={playing ? "Pause slideshow" : "Play slideshow"}

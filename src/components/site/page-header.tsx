@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { ChevronRight } from "lucide-react"
+import { Backdrop } from "@/components/effects/backdrop"
 import { ShareMenu } from "@/components/site/share-menu"
 
 type Crumb = { label: string; href: string }
@@ -19,7 +20,8 @@ export function PageHeader({
   children?: React.ReactNode
 }) {
   return (
-    <header className="border-b bg-linear-to-b from-brand-soft to-card">
+    <header className="relative isolate">
+      <Backdrop market />
       <div className="shell py-10 sm:py-14">
         <div className="flex items-start justify-between gap-4">
           <nav aria-label="Breadcrumb">
@@ -39,7 +41,7 @@ export function PageHeader({
           </nav>
           <ShareMenu />
         </div>
-        <h1 className="mt-5 max-w-4xl text-4xl leading-[1.05] font-bold sm:text-5xl lg:text-6xl">{title}</h1>
+        <h1 className="mt-5 max-w-4xl text-4xl leading-[1.05] font-bold sm:text-5xl lg:text-6xl"><span className="text-magic">{title}</span></h1>
         {lead && <div className="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground">{lead}</div>}
         {children && <div className="mt-7 flex flex-wrap items-center gap-3">{children}</div>}
       </div>

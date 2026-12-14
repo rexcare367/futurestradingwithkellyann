@@ -38,8 +38,8 @@ export default async function ExpectedMovePage({ params }: Params) {
               href={`/expected-moves/${item.slug}`}
               aria-current={item === move ? "page" : undefined}
               className={cn(
-                "inline-flex h-10 items-center rounded-full border px-5 text-sm font-semibold transition-colors",
-                item === move ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:border-primary/60 hover:bg-accent",
+                "btn inline-flex h-10 items-center border px-5 text-sm font-semibold transition-colors",
+                item === move ? "border-primary bg-linear-to-br from-(--solid-from) to-(--solid-to) text-primary-foreground" : "border-input bg-linear-to-b from-card to-muted hover:border-primary/60 hover:to-accent",
               )}
             >
               {item.symbol}
@@ -47,11 +47,11 @@ export default async function ExpectedMovePage({ params }: Params) {
           ))}
         </nav>
         <div className="mt-8 grid gap-6 lg:grid-cols-[1.5fr_1fr]">
-          <section aria-labelledby="ranges" className="rounded-xl border bg-card p-6 sm:p-8">
+          <section aria-labelledby="ranges" className="magic rounded-xl border bg-card p-6 sm:p-8">
             <h2 id="ranges" className="mb-8 text-2xl font-bold">Price ranges</h2>
             <RangeChart move={move} />
           </section>
-          <section aria-labelledby="levels" className="rounded-xl border bg-card p-6 sm:p-8">
+          <section aria-labelledby="levels" className="magic rounded-xl border bg-card p-6 sm:p-8">
             <h2 id="levels" className="text-2xl font-bold">{move.symbol} Expected Moves</h2>
             <table className="mt-5 w-full text-sm">
               <tbody className="divide-y">

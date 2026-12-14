@@ -39,7 +39,7 @@ export default function PropsaverPage() {
         </div>
         <ul className="mt-10 grid gap-5 lg:grid-cols-3">
           {EXTENSIONS.map(({ name, body, Icon, href }) => (
-            <li key={name} className="group flex flex-col rounded-xl border bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
+            <li key={name} className="magic group flex flex-col rounded-xl border bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
               <Icon className="size-11 text-primary transition-all duration-500 group-hover:rotate-12 group-hover:text-brand-strong" aria-hidden />
               <h3 className="mt-6 text-2xl font-bold">{name}</h3>
               <p className="mt-2 mb-7 leading-relaxed text-muted-foreground">{body}</p>

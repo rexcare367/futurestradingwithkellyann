@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { ArrowUpRight, Mail } from "lucide-react"
+import { Backdrop, Beam } from "@/components/effects/backdrop"
 import { PageHeader } from "@/components/site/page-header"
 import { Button } from "@/components/ui/button"
 import { SITE } from "@/lib/site"
@@ -62,7 +63,8 @@ export default function PartnershipsPage() {
         <Button asChild size="lg"><a href={CONTACT}><Mail /> Contact Kelly Ann</a></Button>
       </PageHeader>
 
-      <section className="bg-deep text-white">
+      <section className="relative isolate text-white">
+        <Backdrop tone="deep" market />
         <div className="shell grid gap-10 py-14 sm:py-20 lg:grid-cols-[1fr_1.6fr] lg:items-end">
           <div>
             <h2 className="text-3xl font-bold sm:text-4xl">Who You&apos;re Reaching</h2>
@@ -75,7 +77,7 @@ export default function PartnershipsPage() {
             {STATS.map((stat) => (
               <div key={stat.label} className="flex flex-col-reverse">
                 <dt className="mt-1 text-sm text-[#cde4f0]">{stat.label}</dt>
-                <dd className="font-display text-5xl font-extrabold tracking-tight xl:text-6xl">{stat.value}</dd>
+                <dd className="font-display text-5xl font-extrabold tracking-tight xl:text-6xl"><span className="text-magic on-deep">{stat.value}</span></dd>
               </div>
             ))}
           </dl>
@@ -94,7 +96,8 @@ export default function PartnershipsPage() {
         </dl>
       </section>
 
-      <section className="border-y bg-card">
+      <section className="relative isolate">
+        <Backdrop />
         <div className="shell py-14 sm:py-20">
           <h2 className="text-3xl font-bold sm:text-4xl">Three Platforms. One Engaged Community</h2>
           <p className="mt-3 max-w-2xl text-lg text-muted-foreground">
@@ -102,7 +105,7 @@ export default function PartnershipsPage() {
           </p>
           <div className="mt-9 grid gap-5 lg:grid-cols-3">
             {PLATFORMS.map((platform) => (
-              <a key={platform.name} href={platform.url} target="_blank" rel="noopener noreferrer" className="group rounded-xl border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
+              <a key={platform.name} href={platform.url} target="_blank" rel="noopener noreferrer" className="magic group rounded-xl border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift">
                 <h3 className="flex items-start justify-between gap-3 text-xl font-bold break-all">
                   {platform.name}
                   <ArrowUpRight className="mt-1 size-5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand" aria-hidden />
@@ -131,12 +134,14 @@ export default function PartnershipsPage() {
       </section>
 
       <section className="shell pb-16 sm:pb-24">
-        <div className="rounded-2xl bg-brand-soft p-8 sm:p-14">
+        <div className="relative isolate overflow-hidden rounded-2xl p-8 text-white shadow-lift sm:p-14">
+          <Backdrop tone="deep" market />
+          <Beam />
           <h2 className="text-3xl font-bold sm:text-5xl">Ready to Reach Serious Traders?</h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed">
             Get in touch to discuss custom packages, availability, and current pricing across all three platforms.
           </p>
-          <Button asChild size="lg" className="mt-7"><a href={CONTACT}><Mail /> Contact Kelly Ann</a></Button>
+          <Button asChild size="lg" variant="light" className="mt-7"><a href={CONTACT}><Mail /> Contact Kelly Ann</a></Button>
         </div>
       </section>
     </>

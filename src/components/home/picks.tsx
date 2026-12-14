@@ -2,6 +2,7 @@
 
 import { ArrowUpRight, Trophy } from "lucide-react"
 import { FaDiscord } from "react-icons/fa6"
+import { Backdrop } from "@/components/effects/backdrop"
 import { TierIcon } from "@/components/props/tier"
 import { CopyCode } from "@/components/site/copy-code"
 import { Button } from "@/components/ui/button"
@@ -18,10 +19,11 @@ export function Picks() {
   }
 
   return (
-    <section aria-labelledby="picks" className="border-y bg-card">
+    <section aria-labelledby="picks" className="relative isolate">
+      <Backdrop />
       <div className="shell grid gap-10 py-16 sm:py-24 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <h2 id="picks" className="text-3xl leading-tight font-bold sm:text-5xl">My picks for the best prop firms</h2>
+          <h2 id="picks" className="text-3xl leading-tight font-bold sm:text-5xl">My picks for the <span className="text-magic">best prop firms</span></h2>
           <p className="mt-4 text-lg text-muted-foreground">These are the only props I currently partner with.</p>
           <h3 className="mt-8 font-sans font-semibold tracking-normal">My color-coded ranking is based on the following:</h3>
           <ul className="mt-3 space-y-2 text-muted-foreground">
@@ -44,7 +46,7 @@ export function Picks() {
         <ol className="divide-y border-y">
           {PICK_STATS.map((pick) => (
             <li key={pick.name} className="group relative grid grid-cols-[3rem_1fr] items-center gap-x-3 gap-y-3 py-4 sm:grid-cols-[4rem_1fr_auto] sm:gap-x-5">
-              <span className="pointer-events-none absolute inset-y-0 -inset-x-4 -z-0 scale-x-95 rounded-lg bg-accent opacity-0 transition-all duration-200 group-hover:scale-x-100 group-hover:opacity-100" aria-hidden />
+              <span className="pointer-events-none absolute inset-y-0 -inset-x-4 -z-0 scale-x-95 rounded-lg bg-linear-to-r from-accent via-brand-soft to-transparent opacity-0 transition-all duration-200 group-hover:scale-x-100 group-hover:opacity-100" aria-hidden />
               <span className="relative font-display text-3xl font-bold text-muted-foreground/70 tabular-nums transition-colors group-hover:text-brand">
                 {pick.rank}
               </span>

@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next"
 import { Bricolage_Grotesque, Geist } from "next/font/google"
 import { ThemeProvider } from "next-themes"
+import { PointerGlow } from "@/components/effects/pointer-glow"
 import { AccountSheet } from "@/components/props/account-sheet"
 import { CompareTray } from "@/components/props/compare-tray"
-import { DealBar } from "@/components/site/deal-bar"
+import { ClosingDeals } from "@/components/site/deals"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
 import { Toaster } from "@/components/ui/sonner"
@@ -53,10 +54,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Skip to content
             </a>
-            <DealBar />
             <Header />
             <main id="main">{children}</main>
+            <ClosingDeals />
             <Footer />
+            <PointerGlow />
             <AccountSheet />
             <CompareTray />
             <Toaster position="top-center" offset={{ top: 80 }} mobileOffset={{ top: 80 }} />

@@ -42,7 +42,7 @@ export default function DisclosuresPage() {
     <>
       <PageHeader title="Disclosures" lead="How this site is funded, what trading can cost you, and how to spot an impostor." />
       <div className="shell py-12 sm:py-16">
-        <aside className="flex flex-col gap-5 rounded-2xl bg-danger-soft p-6 sm:flex-row sm:p-8">
+        <aside className="flex flex-col gap-5 rounded-2xl border border-danger/20 bg-linear-to-br from-danger-soft to-card p-6 sm:flex-row sm:p-8">
           <ShieldAlert className="size-9 shrink-0 text-danger" aria-hidden />
           <div>
             <h2 className="text-2xl font-bold">Beware of impostors</h2>
