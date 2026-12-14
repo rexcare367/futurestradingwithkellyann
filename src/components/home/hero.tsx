@@ -40,7 +40,7 @@ export function Hero() {
   const unit = filters.maxCost >= MAX_COST ? 1 : costToUnit(filters.maxCost)
 
   return (
-    <section className="relative isolate text-white">
+    <section className="relative isolate overflow-hidden text-white">
       <Backdrop tone="deep" market />
       <div className="shell grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_1.15fr] lg:gap-14 lg:py-20">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease }}>

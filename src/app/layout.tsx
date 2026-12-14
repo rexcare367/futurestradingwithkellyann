@@ -4,7 +4,7 @@ import { ThemeProvider } from "next-themes"
 import { PointerGlow } from "@/components/effects/pointer-glow"
 import { AccountSheet } from "@/components/props/account-sheet"
 import { CompareTray } from "@/components/props/compare-tray"
-import { ClosingDeals } from "@/components/site/deals"
+import { ClosingDeals, DealsAlert } from "@/components/site/deals"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
 import { Toaster } from "@/components/ui/sonner"
@@ -36,17 +36,14 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#10618f" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a2f43" },
-  ],
+  themeColor: "#0a2f43",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning className={`${geist.variable} ${bricolage.variable}`}>
       <body className="flex min-h-dvh flex-col">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           <TooltipProvider delayDuration={200}>
             <a
               href="#main"
@@ -54,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Skip to content
             </a>
+            <DealsAlert />
             <Header />
             <main id="main">{children}</main>
             <ClosingDeals />

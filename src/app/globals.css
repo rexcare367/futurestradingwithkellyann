@@ -302,6 +302,11 @@
     opacity: 1;
   }
 
+  /* Set when a visitor dismisses the deal alert. */
+  [data-deals="closed"] .deals-alert {
+    display: none;
+  }
+
   .text-magic {
     padding-bottom: 0.12em;
     background: linear-gradient(100deg, var(--text-from), var(--text-mid) 35%, var(--text-to) 55%, var(--text-mid) 75%, var(--text-from)) 0 0 / 220% 100%;
