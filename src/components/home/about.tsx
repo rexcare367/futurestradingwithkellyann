@@ -1,13 +1,6 @@
+import Image from "next/image"
 import { Backdrop, Beam } from "@/components/effects/backdrop"
-import { ImageCarousel, type Slide } from "@/components/media/image-carousel"
 import { LINKS } from "@/lib/site"
-
-const CHARTS: Slide[] = [
-  { src: "/images/charts/long-swing-entry.jpg", alt: "NQ chart with a Livewire long swing entry", caption: "Long swing entry", width: 2400, height: 1085 },
-  { src: "/images/charts/swing-entry.jpg", alt: "NQ chart with a Livewire swing entry", caption: "Swing entry", width: 2400, height: 1091 },
-  { src: "/images/charts/volume-profile-vwap.png", alt: "Livewire volume profile and VWAP", caption: "Volume profile and VWAP", width: 640, height: 323 },
-  { src: "/images/charts/waddah.png", alt: "Livewire Waddah indicator", caption: "Waddah", width: 640, height: 337 },
-]
 
 export function About() {
   return (
@@ -35,8 +28,14 @@ export function About() {
             any types of signal or other service.
           </p>
         </div>
-        <div className="relative min-w-0 overflow-hidden rounded-xl shadow-lift">
-          <ImageCarousel slides={CHARTS} label="Kelly Ann's charts" sizes="(min-width: 1024px) 50vw, 100vw" frameClassName="aspect-[16/10]" />
+        <div className="relative mx-auto w-full max-w-sm overflow-hidden rounded-xl shadow-lift">
+          <Image
+            src="/images/brand/kelly-ann.png"
+            alt="Illustration of Kelly Ann"
+            width={288}
+            height={288}
+            className="aspect-square w-full object-cover"
+          />
           <Beam />
         </div>
       </div>
