@@ -44,4 +44,3 @@ Partner cards and the top promo bar take their code, lowest price and highlights
 
 - **Forms:** the contact form and newsletter open the visitor's email app. Replace `openEmail` in `src/lib/email.ts` with a request to the email service.
 - **Partner logos:** add a file to `public/images/partners` and set `logo` in `src/lib/partners.ts`. Cards show initials until then.
-- **Sonny's photo:** set `cutout` and `avatar` in `src/lib/hosts.ts`.

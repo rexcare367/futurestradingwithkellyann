@@ -22,6 +22,8 @@ export const HOSTS: Host[] = [
     session: "NY Open",
     time: "9:15AM – 11:45AM",
     bio: "Sonny has been trading since 2020, starting out in options and Forex while studying Psychology and Computer Science in college. Now he hosts the New York open live. Off the charts, you’ll find him hiking, reading or spending time with his church community. He’s here to share knowledge, hold each other accountable and enjoy some laughs along the way — let’s conquer this journey together!",
+    cutout: { src: "/images/hosts/sonny-cutout.webp", width: 215, height: 254 },
+    avatar: "/images/hosts/sonny-face.webp",
   },
   {
     name: "Kelly Ann",
