@@ -1,72 +1,56 @@
-"use client"
-
-import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight } from "lucide-react"
-import { motion } from "motion/react"
-import { FaDiscord } from "react-icons/fa6"
-import { Backdrop } from "@/components/effects/backdrop"
-import { CopyCode } from "@/components/site/copy-code"
-import { Button } from "@/components/ui/button"
-import { ACCOUNTS, FIRM_COUNT } from "@/lib/props"
-import { CODES, LINKS } from "@/lib/site"
+import { Candles } from "@/components/effects/candles"
+import { HeroPortrait } from "@/components/home/hero-portrait"
+import { LINKS, OUT } from "@/lib/site"
 
-const ease = [0.22, 1, 0.36, 1] as const
+const inline = "font-bold text-aqua hover:underline"
+const order = (i: number) => ({ "--i": i }) as React.CSSProperties
 
 export function Hero() {
   return (
-    <section className="relative isolate overflow-hidden text-white">
-      <Backdrop tone="deep" market />
-      <div className="shell grid items-center gap-x-14 gap-y-8 pt-10 sm:pt-14 lg:grid-cols-[1.15fr_1fr]">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease }}
-          className="lg:pb-16"
-        >
-          <p className="max-w-md text-base leading-relaxed text-[#d6e6ff]">
-            <strong className="block text-lg font-semibold text-white">Hi, I&apos;m Kelly Ann.</strong>
-            Grandma, mom of an ARMY and a NAVY vet, and a full-time NQ futures trader.
-          </p>
-          <h1 className="mt-6 text-5xl leading-[0.98] font-extrabold sm:text-6xl xl:text-7xl">
-            Find the prop firm that <span className="text-magic on-deep">fits your strategy</span>
+    <section className="grid-bg relative overflow-clip">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_78%_35%,#1b5fd666,transparent_60%)]" />
+      <Candles className="inset-x-0 bottom-0 h-[14%] w-full lg:h-[32%] mask-[linear-gradient(transparent,#000_40%,#000_75%,transparent)] opacity-50" />
+      <div className="wrap relative grid items-center gap-10 pt-12 pb-12 sm:pt-16 sm:pb-14 lg:grid-cols-[1.15fr_1fr]">
+        <div className="order-2 lg:order-1">
+          <div className="enter flex flex-wrap items-center gap-3" style={order(0)}>
+            <span className="inline-flex items-center gap-2 rounded-full bg-red-600 px-3.5 py-1.5 text-[14px] font-bold">
+              <span className="relative size-2.5 rounded-full bg-white">
+                <span className="pulse-ring absolute inset-0 rounded-full bg-white" />
+              </span>
+              Live Trading
+            </span>
+            <span className="text-[15px] font-semibold">Power Hour daily 3 PM EST</span>
+          </div>
+          <h1 className="display enter mt-6 text-[36px] leading-[1.08] font-black sm:text-[52px]" style={order(1)}>
+            Helping Traders <span className="grad-text">Save &amp; Succeed</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#e6f0ff]">
-            Up-to-date pricing and rules for quality futures props: {ACCOUNTS.length} accounts from {FIRM_COUNT} firms.
-            Use either code at my partner firms for the best current discounts.
-          </p>
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <CopyCode code={CODES.primary} size="lg" tone="mint" />
-            <span className="text-sm text-[#d6e6ff]">or</span>
-            <CopyCode code={CODES.alternate} size="lg" tone="mint" />
+          <div className="mt-5 max-w-xl space-y-3 text-[17px] leading-[1.65] font-medium">
+            <p className="enter" style={order(2)}>
+              Kelly Ann is a trader and advocate who’s all about empowering and lifting the trading community. Through her
+              websites, <a href={LINKS.propsaver} {...OUT} className={inline}>PropSaver.com</a> and{" "}
+              <a href={LINKS.livewire} {...OUT} className={inline}>LivewireIndicators.com</a>, as well as her YouTube
+              channel, she shares up-to-date prop firm warnings and information, professional-level trading tools, insights,
+              and strategies that traders can actually use.
+            </p>
+            <p className="enter" style={order(3)}>
+              After years as a futures trader, Kelly Ann and her development team set out to fix a problem she faced herself
+              — prop trading had become too expensive and complicated, and traders had no power when faced with payout
+              denials. Kelly uses her voice and platform to fight for fairness for the trading community. She has helped many
+              traders get payouts approved and advocated directly with prop firms for rule changes and better pricing.
+            </p>
           </div>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild size="lg" variant="light">
-              <Link href="/prop-rules">Compare all prop rules <ArrowRight /></Link>
-            </Button>
-            <Button asChild size="lg" variant="ghost" className="border border-white/35 text-white hover:border-white/70 hover:bg-white/10 hover:text-white dark:hover:bg-white/10">
-              <a href={LINKS.discordServer} target="_blank" rel="noopener noreferrer"><FaDiscord /> Join My Discord</a>
-            </Button>
+          <div className="enter mt-8 flex flex-wrap gap-3" style={order(4)}>
+            <Link href="/prop-rules" className="btn btn-aqua min-h-[50px] px-6">Compare All Prop Rules</Link>
+            <Link href="/live-streamers" className="btn min-h-[50px] border border-emerald bg-emerald/15 px-6 hover:bg-emerald/25">
+              <span className="relative size-2.5 rounded-full bg-red-500">
+                <span className="pulse-ring absolute inset-0 rounded-full bg-red-500" />
+              </span>
+              Watch Live Streams
+            </Link>
           </div>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 32 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.12, ease }}
-          className="relative mx-auto w-full max-w-72 self-end sm:max-w-sm lg:max-w-md"
-        >
-          <div aria-hidden className="absolute inset-x-[-12%] top-[4%] bottom-0 rounded-full bg-[radial-gradient(closest-side,rgb(47_243_255/0.4),rgb(124_58_237/0.32)_55%,transparent)] blur-2xl" />
-          <Image
-            src="/images/brand/kelly-hero.webp"
-            alt="Illustration of Kelly Ann"
-            width={620}
-            height={770}
-            priority
-            sizes="(min-width: 1024px) 448px, (min-width: 640px) 384px, 288px"
-            className="relative block h-auto w-full"
-          />
-        </motion.div>
+        </div>
+        <HeroPortrait />
       </div>
     </section>
   )

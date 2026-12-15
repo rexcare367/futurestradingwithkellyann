@@ -1,30 +1,45 @@
 import type { NextConfig } from "next";
 
-/** The live site uses `.html` URLs. Keep every one of them working. */
-const legacy: Record<string, string> = {
+const WINNERS = "https://propsaver.com/Winners-Circle.html";
+
+/**
+ * Pages of the earlier site, sent to the closest page of this one. They are
+ * temporary redirects, so a page can come back at its old address.
+ */
+const moved: Record<string, string> = {
   "/index.html": "/",
-  "/Giveaways.html": "/giveaways",
-  "/Save-With-Propsaver.html": "/save-with-propsaver",
-  "/Learn-About-Livewire-Indicators.html": "/livewire-indicators",
-  "/Resources-and-Tools.html": "/resources-and-tools",
-  "/Color-Coded-Props-Table.html": "/color-coded-props-table",
-  "/Compare-Firms.html": "/compare",
-  "/Disclosures.html": "/disclosures",
   "/contact.html": "/contact",
-  "/Terms---Conditions.html": "/terms",
-  "/YouTubeVideos.html": "/videos",
-  "/YouTubeVideo/:id.html": "/videos/:id",
-  "/VideoPrint/:id.html": "/videos/:id",
-  "/Testimonials.html": "/testimonials",
-  "/SubmitTestimonial.html": "/submit-testimonial",
-  "/Partnerships.html": "/partnerships",
-  "/Blog.html": "/blog",
-  "/Expected-Moves.html": "/expected-moves",
-  "/NQ.html": "/expected-moves/nq",
-  "/ES.html": "/expected-moves/es",
-  "/CL.html": "/expected-moves/cl",
-  "/GC.html": "/expected-moves/gc",
-  "/RTY.html": "/expected-moves/rty",
+  "/Partnerships.html": "/contact",
+  "/partnerships": "/contact",
+  "/Color-Coded-Props-Table.html": "/prop-rules",
+  "/color-coded-props-table": "/prop-rules",
+  "/Compare-Firms.html": "/prop-rules",
+  "/compare": "/prop-rules",
+  "/YouTubeVideos.html": "/live-streamers",
+  "/YouTubeVideo/:id.html": "/live-streamers",
+  "/VideoPrint/:id.html": "/live-streamers",
+  "/videos/:id*": "/live-streamers",
+  "/Giveaways.html": WINNERS,
+  "/giveaways": WINNERS,
+  "/Save-With-Propsaver.html": "https://propsaver.com",
+  "/save-with-propsaver": "https://propsaver.com",
+  "/Learn-About-Livewire-Indicators.html": "https://livewireindicators.com/",
+  "/livewire-indicators": "https://livewireindicators.com/",
+  "/Disclosures.html": "/#disclaimer",
+  "/disclosures": "/#disclaimer",
+  "/Terms---Conditions.html": "/#disclaimer",
+  "/terms": "/#disclaimer",
+  "/Testimonials.html": "/#community",
+  "/testimonials": "/#community",
+  "/SubmitTestimonial.html": "/contact",
+  "/submit-testimonial": "/contact",
+  "/Resources-and-Tools.html": "/",
+  "/resources-and-tools": "/",
+  "/Blog.html": "/",
+  "/blog": "/",
+  "/Expected-Moves.html": "/",
+  "/expected-moves/:symbol*": "/",
+  "/:symbol(NQ|ES|CL|GC|RTY).html": "/",
 };
 
 const nextConfig: NextConfig = {
@@ -40,11 +55,7 @@ const nextConfig: NextConfig = {
     },
   },
   async redirects() {
-    return Object.entries(legacy).map(([source, destination]) => ({
-      source,
-      destination,
-      permanent: true,
-    }));
+    return Object.entries(moved).map(([source, destination]) => ({ source, destination, permanent: false }));
   },
 };
 

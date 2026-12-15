@@ -1,60 +1,66 @@
 import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
-import { LINKS } from "@/lib/site"
+import { SectionTitle } from "@/components/ui/section-title"
+import { LINKS, OUT } from "@/lib/site"
 
-/** Each logo file has its own background colour, so the plate behind it matches. */
 const SITES = [
   {
-    name: "PropSaver",
+    name: "PropSaver.com",
+    text: "Every live prop firm deal and coupon in one place — compare firms, find codes and stay on top of rule changes.",
     href: LINKS.propsaver,
-    body: "Prop firm deals and coupon codes in one place, with tools to compare firms.",
+    background: "#00021c",
     logo: { src: "/images/partners/logo-propsaver.png", width: 264, height: 69 },
-    plate: "#00021c",
   },
   {
     name: "RankProps",
-    href: LINKS.rankProps,
-    body: "See how traders themselves rank the prop firms.",
+    text: "Free, non-affiliate prop firm reviews from verified traders, so you can see how firms really treat people.",
+    href: LINKS.rankprops,
+    background: "#000a05",
     logo: { src: "/images/partners/logo-rankprops.png", width: 437, height: 101 },
-    plate: "#000a05",
   },
   {
-    name: "Livewire Indicators",
+    name: "LiveWire Indicators",
+    text: "The tools I use on stream for NinjaTrader and TradingView, built for real trading.",
     href: LINKS.livewire,
-    body: "My custom indicator tools, the ones I trade NQ futures with.",
+    background: "linear-gradient(135deg,#530d79,#411f84)",
     logo: { src: "/images/partners/logo-livewire.png", width: 236, height: 135 },
-    plate: "linear-gradient(135deg, #530d79, #411f84)",
   },
 ]
 
 export function Ecosystem() {
   return (
-    <section aria-labelledby="ecosystem" className="shell py-16 sm:py-24">
-      <h2 id="ecosystem" className="text-3xl leading-tight font-bold sm:text-5xl">
-        More tools <span className="text-magic">for traders</span>
-      </h2>
-      <ul className="mt-8 grid gap-5 md:grid-cols-3">
-        {SITES.map((site) => (
-          <li key={site.name} className="magic group relative flex flex-col overflow-hidden rounded-xl border bg-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
-            <div className="grid h-40 place-items-center sm:h-48" style={{ background: site.plate }}>
-              <Image
-                {...site.logo}
-                alt=""
-                className="h-auto max-h-28 w-auto max-w-[78%] object-contain mask-[radial-gradient(ellipse_at_center,#000_62%,transparent_100%)]"
-              />
-            </div>
-            <div className="p-5 sm:p-6">
-              <h3 className="text-xl font-bold">
-                <a href={site.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 after:absolute after:inset-0 after:z-10">
-                  {site.name} <ArrowUpRight className="size-4 text-primary transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
-              </h3>
-              <p className="mt-2 leading-relaxed text-muted-foreground">{site.body}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
+    <section className="py-16">
+      <div className="wrap">
+        <SectionTitle sub="One trusted ecosystem built around traders.">The FTWKA Ecosystem</SectionTitle>
+        <ul className="grid gap-5 md:grid-cols-3">
+          {SITES.map((site, i) => (
+            <li key={site.name} className="reveal" style={{ "--i": i } as React.CSSProperties}>
+              <a
+                href={site.href}
+                {...OUT}
+                data-fx="tilt"
+                className="beam beam-hover group block h-full overflow-hidden rounded-2xl border bg-panel shadow-lg shadow-black/30"
+              >
+                <div className="relative grid h-44 place-items-center sm:h-52" style={{ background: site.background }}>
+                  <ArrowUpRight className="absolute top-4 right-4 size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <Image
+                    {...site.logo}
+                    alt=""
+                    className="h-auto max-h-[62%] w-auto max-w-[82%] mask-[radial-gradient(ellipse_at_center,#000_62%,transparent)] object-contain transition-transform duration-500 group-hover:scale-108"
+                  />
+                </div>
+                <div className="p-6 sm:p-7">
+                  <h3 className="display text-[24px] font-bold">{site.name}</h3>
+                  <p className="mt-2 text-[16px] font-medium text-white/95">{site.text}</p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-ice">
+                    Visit site <ArrowUpRight className="size-3.5" />
+                  </span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   )
 }

@@ -1,33 +1,27 @@
 import type { Metadata, Viewport } from "next"
-import { Bricolage_Grotesque, Geist, Kaushan_Script } from "next/font/google"
-import { ThemeProvider } from "next-themes"
-import { PointerGlow } from "@/components/effects/pointer-glow"
-import { AccountSheet } from "@/components/props/account-sheet"
-import { CompareTray } from "@/components/props/compare-tray"
-import { ClosingDeals, DealsAlert } from "@/components/site/deals"
-import { Footer } from "@/components/site/footer"
-import { Header } from "@/components/site/header"
-import { Toaster } from "@/components/ui/sonner"
-import { TooltipProvider } from "@/components/ui/tooltip"
+import { Kaushan_Script, Playfair_Display, Raleway } from "next/font/google"
+import { MotionConfig } from "motion/react"
+import { PointerFx } from "@/components/effects/pointer-fx"
+import { Footer } from "@/components/layout/footer"
+import { Header } from "@/components/layout/header"
+import { PromoBar, type Promo } from "@/components/layout/promo-bar"
+import { CopyToast } from "@/components/ui/copy-code"
+import { PARTNERS } from "@/lib/partners"
 import { SITE } from "@/lib/site"
 import "./globals.css"
 
-const geist = Geist({ variable: "--font-geist", subsets: ["latin"] })
-const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"] })
-/** Only for the "Kelly Ann" lettering in the logo. */
+const playfair = Playfair_Display({ variable: "--font-playfair", subsets: ["latin"] })
+const raleway = Raleway({ variable: "--font-raleway", subsets: ["latin"] })
+/** Only for the "Kelly Ann" lettering. */
 const kaushan = Kaushan_Script({ variable: "--font-kaushan", subsets: ["latin"], weight: "400" })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Futures Trading with Kelly Ann | Futures Prop Firm Rankings, Rules, Pricing & Promo Codes",
+    default: "Futures Trading with Kelly Ann | Prop Firm Rules, Deals & Live Trading",
     template: "%s | Futures Trading with Kelly Ann",
   },
   description: SITE.description,
-  keywords: [
-    "futures prop firms", "best futures prop firms", "prop firm comparison", "prop firm rankings",
-    "prop firm discounts", "funded trading accounts", "perpetual futures", "Kelly Ann", "ARMYNAVY", "FTKA",
-  ],
   icons: { icon: "/images/brand/icon.png", apple: "/images/brand/icon.png" },
   openGraph: {
     type: "website",
@@ -37,33 +31,32 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", site: "@Kellyanntrades" },
 }
 
-export const viewport: Viewport = {
-  themeColor: "#020814",
-}
+export const viewport: Viewport = { themeColor: "#020814" }
+
+const vest = PARTNERS.find((partner) => partner.name === "Vest Markets")!
+const PROMOS: Promo[] = [
+  { name: `PERPS are here! Click here to check out VEST and use code ${vest.code}`, code: vest.code, url: vest.url },
+  ...PARTNERS.map(({ name, tag, code, url }) => ({ name, tag, code, url })),
+]
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${geist.variable} ${bricolage.variable} ${kaushan.variable}`}>
-      <body className="flex min-h-dvh flex-col">
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
-          <TooltipProvider delayDuration={200}>
-            <a
-              href="#main"
-              className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
-            >
-              Skip to content
-            </a>
-            <DealsAlert />
-            <Header />
-            <main id="main">{children}</main>
-            <ClosingDeals />
-            <Footer />
-            <PointerGlow />
-            <AccountSheet />
-            <CompareTray />
-            <Toaster position="top-center" offset={{ top: 80 }} mobileOffset={{ top: 80 }} />
-          </TooltipProvider>
-        </ThemeProvider>
+    <html lang="en" className={`${playfair.variable} ${raleway.variable} ${kaushan.variable}`}>
+      <body className="flex min-h-dvh flex-col font-sans antialiased">
+        <MotionConfig reducedMotion="user">
+          <a
+            href="#main"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-aqua focus:px-4 focus:py-2 focus:font-bold focus:text-ink"
+          >
+            Skip to content
+          </a>
+          <PromoBar promos={PROMOS} />
+          <Header />
+          <main id="main" className="flex-1">{children}</main>
+          <Footer />
+          <CopyToast />
+          <PointerFx />
+        </MotionConfig>
       </body>
     </html>
   )

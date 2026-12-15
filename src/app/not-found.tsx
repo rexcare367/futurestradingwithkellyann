@@ -1,19 +1,17 @@
 import Link from "next/link"
-import { Backdrop } from "@/components/effects/backdrop"
-import { Button } from "@/components/ui/button"
 
 export default function NotFound() {
   return (
-    <div className="relative isolate">
-      <Backdrop market />
-      <div className="shell py-24 sm:py-36">
-      <h1 className="max-w-2xl text-4xl font-bold sm:text-6xl">This page isn&apos;t here</h1>
-      <p className="mt-4 max-w-xl text-lg text-muted-foreground">The link may be old, or the page may have moved.</p>
-      <div className="mt-8 flex flex-wrap gap-3">
-        <Button asChild size="lg"><Link href="/prop-rules">Search the prop table</Link></Button>
-        <Button asChild size="lg" variant="outline"><Link href="/">Go to the homepage</Link></Button>
+    <section className="grid-bg relative overflow-clip">
+      <div className="glow top-0 left-1/3 size-[520px] bg-[#1b5fd6]/40" />
+      <div className="wrap relative py-28 text-center">
+        <h1 className="display text-[36px] leading-[1.1] font-black sm:text-[52px]">This page isn’t <span className="grad-magic">here anymore</span></h1>
+        <p className="mx-auto mt-4 max-w-lg text-[17px] font-medium">The address may be old or mistyped. These are the two places most people are looking for.</p>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <Link href="/" className="btn btn-aqua min-h-[50px] px-6">Go to Home</Link>
+          <Link href="/prop-rules" className="btn min-h-[50px] border border-frost/60 bg-white/5 px-6">Compare All Prop Rules</Link>
+        </div>
       </div>
-      </div>
-    </div>
+    </section>
   )
 }

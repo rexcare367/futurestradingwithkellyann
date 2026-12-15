@@ -1,6 +1,6 @@
 # Futures Trading with Kelly Ann
 
-Redesign of futurestradingwithkellyann.com. Next.js (App Router), Tailwind CSS v4, shadcn/ui, Motion, Zustand.
+The FTWKA website, built from the approved prototype in `reference/`. Next.js (App Router), Tailwind CSS v4, Motion.
 
 ```bash
 npm install
@@ -9,27 +9,39 @@ npm run build && npm start
 npm run lint
 ```
 
+## Pages
+
+| Page | Route |
+| --- | --- |
+| Home | `/` |
+| Prop Rules | `/prop-rules` |
+| Live Streamers | `/live-streamers` |
+| Contact Me | `/contact` |
+
+Giveaway Winners and LiveWire Indicators in the menu open their own sites. Addresses from the earlier site redirect to the closest page (`next.config.ts`).
+
 ## Where the content lives
 
 There is no backend. Everything is a file, and every page is prerendered.
 
 | To change | Edit |
 | --- | --- |
-| Prop accounts: prices, rules, codes, ratings | `src/data/props.json` |
-| Kelly Ann's notes per account (keyed by account id) | `src/data/notes.json` |
-| Color-coded ranking of all firms | `src/data/rankings.json` |
-| Giveaway winners by month | `src/data/winners.json` |
-| Videos and shorts, and their descriptions | `src/data/videos.json`, `src/data/video-descriptions.json` |
-| Expected moves | `src/data/expected-moves.json` |
-| Testimonials, terms | `src/data/testimonials.json`, `src/data/terms.json` |
-| Top deals, ranked picks, navigation, social and affiliate links | `src/lib/site.ts` |
-| Colors (from `reference/`), radius, shadows (light and dark) | `src/app/globals.css` |
-| Default columns of the Prop Rules table | `src/lib/fields.ts` |
-| Logo, portraits and banner; sister-site logos | `public/images/brand`, `public/images/partners` |
-| Background and border effects | `src/components/effects`, styled by the `fx-`, `magic` and `btn` classes in `src/app/globals.css` |
+| Prop accounts: prices, rules, codes, partner links | `src/data/props.json` |
+| Partner order, promo tags, review videos, logos | `src/lib/partners.ts` |
+| Videos, newest first | `src/data/videos.json` |
+| Testimonials (real quotes, keep them word for word) | `src/lib/testimonials.ts` |
+| Live schedule and host bios | `src/lib/hosts.ts` |
+| Menu, social and outside links | `src/lib/site.ts` |
+| Colors, buttons and effect styles | `src/app/globals.css` |
 
-## Connecting a backend later
+Partner cards and the top promo bar take their code, lowest price and highlights from `props.json`, so they always match the table.
 
-- **Forms:** `src/components/site/mail-form.tsx` opens the visitor's email app. Replace `openDraft` with a request, and add a bot check such as Turnstile.
-- **Data:** each JSON file is read through one module in `src/lib`. Swap the import for a fetch there.
-- **Old URLs:** `next.config.ts` redirects every `.html` address from the previous site.
+## Effects
+
+`src/components/effects` holds the hero candles, the drifting sparks, the sparks on copied codes and the pointer glow. To reuse them in a new section: `className="reveal"` fades a block in on scroll, `data-fx="tilt"` or `data-fx="glow"` makes a card react to the pointer, and `className="beam"` runs a light around a border. All of them switch off for visitors who ask for reduced motion.
+
+## Before launch
+
+- **Forms:** the contact form and newsletter open the visitor's email app. Replace `openEmail` in `src/lib/email.ts` with a request to the email service.
+- **Partner logos:** add a file to `public/images/partners` and set `logo` in `src/lib/partners.ts`. Cards show initials until then.
+- **Sonny's photo:** set `cutout` and `avatar` in `src/lib/hosts.ts`.

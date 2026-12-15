@@ -1,522 +1,435 @@
 @import "tailwindcss";
-@import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
-
-/*
-  Palette from reference/: near-black navy #020814 with royal #2f6fd6 and purple
-  #7c3aed glows, aqua #2ff3ff / #6ff4ff accents, mint promo codes and gold prices.
-  Dark is the reference itself. Light uses the same hues on a pale ground.
-*/
-:root {
-  --radius: 0.375rem;
-  --background: #f3f7ff;
-  --foreground: #061233;
-  --card: #ffffff;
-  --card-foreground: #061233;
-  --popover: #ffffff;
-  --popover-foreground: #061233;
-  --primary: #1f55b5;
-  --primary-foreground: #ffffff;
-  --secondary: #e4edff;
-  --secondary-foreground: #14336f;
-  --muted: #eaf0fc;
-  --muted-foreground: #475878;
-  --accent: #dbe7ff;
-  --accent-foreground: #061233;
-  --destructive: #c8102e;
-  --border: #cddaf1;
-  --input: #b3c5e7;
-  --ring: #2f6fd6;
-  --brand: #0a6c8c;
-  --brand-strong: #2f6fd6;
-  --brand-soft: #e3e4ff;
-  --promo: #0a655d;
-  --promo-strong: #0f766e;
-  --promo-soft: #d9f8f4;
-  --gold: #8a5a00;
-  --gold-mark: #f5a524;
-  --gold-soft: #fff0cf;
-  --silver: #4a5a78;
-  --silver-mark: #7c8fb5;
-  --silver-soft: #e6ecf7;
-  --caution: #736000;
-  --caution-mark: #dcc000;
-  --caution-soft: #fbf5cc;
-  --danger: #b00d28;
-  --danger-mark: #ff2a3a;
-  --danger-soft: #ffe6ea;
-  --positive: #0b6b42;
-  --positive-soft: #d8f8e8;
-  --violet: #6a2bc0;
-  --violet-soft: #efe3ff;
-  --header: #020814;
-  --deep: #0b2f6b;
-  --deeper: #020814;
-  --shadow-lift: 0 1px 2px rgb(6 18 51 / 0.06), 0 14px 34px -12px rgb(27 79 174 / 0.26);
-  /* Effects. Every gradient mixes the royal, aqua and purple above. */
-  --solid-from: #2f6fd6;
-  --solid-to: #4a24b0;
-  --solid-edge: #1b2f78;
-  --glow: #2cc3e6;
-  --aurora-a: rgb(44 195 230 / 0.18);
-  --aurora-b: rgb(124 58 237 / 0.12);
-  --grid-line: rgb(47 111 214 / 0.09);
-  --text-from: #14539a;
-  --text-mid: #2f6fd6;
-  --text-to: #7c3aed;
-  /* The filter panel, table and cards of the Prop Rules page. */
-  --glass: linear-gradient(140deg, #dce9ff, #e3e8ff 55%, #e9dfff);
-  --glass-edge: #9dbcf0;
-  --table-head: #1d3f8f;
-  --row-a: #ffffff;
-  --row-b: #f1f6ff;
-  --row-hover: #dbe7ff;
+/* Theme from reference/: near-black navy, blue and purple glows, aqua accents. Dark only. */
+@theme {
+  --color-ink: #020814;
+  --color-slate1: #03111d;
+  --color-panel: #04161f;
+  --color-line: #0f2d3a;
+  --color-deep: #061233;
+  --color-field: #0b1f45;
+  --color-royal: #2f6fd6;
+  --color-sky: #2cc3e6;
+  --color-emerald: #2aa59a;
+  --color-mint: #3fd0c0;
+  --color-aqua: #2ff3ff;
+  --color-ice: #6ff4ff;
+  --color-frost: #6fe9ff;
+  --color-navy: #03173a;
+  --color-violet: #7c3aed;
 }
 
-.dark {
-  --background: #020814;
-  --foreground: #ffffff;
-  --card: #0a1c3c;
-  --card-foreground: #ffffff;
-  --popover: #0b1f45;
-  --popover-foreground: #ffffff;
-  --primary: #6ff4ff;
-  --primary-foreground: #03173a;
-  --secondary: #12305f;
-  --secondary-foreground: #d6e6ff;
-  --muted: #0d2348;
-  --muted-foreground: #b3c7ea;
-  --accent: #17407f;
-  --accent-foreground: #ffffff;
-  --destructive: #ff7a8a;
-  --border: #1d3a6b;
-  --input: #34548c;
-  --ring: #3bb4ff;
-  --brand: #2ff3ff;
-  --brand-strong: #2f6fd6;
-  --brand-soft: #1e2468;
-  --promo: #7dfbe9;
-  --promo-strong: #7dfbe9;
-  --promo-soft: #063642;
-  --gold: #ffc24a;
-  --gold-mark: #f5a524;
-  --gold-soft: #3a2a0c;
-  --silver: #b9cbe8;
-  --silver-mark: #8ba3cc;
-  --silver-soft: #1d2f52;
-  --caution: #ffe066;
-  --caution-mark: #e8cf2e;
-  --caution-soft: #33300f;
-  --danger: #ff9aa6;
-  --danger-mark: #ff4d5a;
-  --danger-soft: #3a1530;
-  --positive: #6ffbb8;
-  --positive-soft: #0f3f4b;
-  --violet: #d6a0ff;
-  --violet-soft: #33246b;
-  --header: #020814;
-  --deep: #0b2f6b;
-  --deeper: #020814;
-  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -16px rgb(0 0 0 / 0.7);
-  --solid-from: #6ff4ff;
-  --solid-to: #7aa8ff;
-  --solid-edge: #2f6fd6;
-  --glow: #2ff3ff;
-  --aurora-a: rgb(27 95 214 / 0.34);
-  --aurora-b: rgb(124 58 237 / 0.24);
-  --grid-line: rgb(31 43 68 / 0.5);
-  --text-from: #6ff4ff;
-  --text-mid: #8fb8ff;
-  --text-to: #a77bff;
-  --glass: linear-gradient(140deg, #1f4a9e, #22387a 55%, #3f22a0);
-  --glass-edge: rgb(111 233 255 / 0.4);
-  --table-head: #1d3f8f;
-  --row-a: #0a1c3c;
-  --row-b: #0d2348;
-  --row-hover: #12366f;
+@theme inline {
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-raleway), system-ui, sans-serif;
+  --font-script: var(--font-kaushan), cursive;
 }
 
-@property --beam {
+@property --angle {
   syntax: "<angle>";
   inherits: false;
   initial-value: 0deg;
 }
 
-@theme inline {
-  --font-sans: var(--font-geist);
-  --font-display: var(--font-bricolage);
-  --font-script: var(--font-kaushan);
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-brand: var(--brand);
-  --color-brand-strong: var(--brand-strong);
-  --color-brand-soft: var(--brand-soft);
-  --color-promo: var(--promo);
-  --color-promo-strong: var(--promo-strong);
-  --color-promo-soft: var(--promo-soft);
-  --color-gold: var(--gold);
-  --color-gold-mark: var(--gold-mark);
-  --color-gold-soft: var(--gold-soft);
-  --color-silver: var(--silver);
-  --color-silver-mark: var(--silver-mark);
-  --color-silver-soft: var(--silver-soft);
-  --color-caution: var(--caution);
-  --color-caution-mark: var(--caution-mark);
-  --color-caution-soft: var(--caution-soft);
-  --color-danger: var(--danger);
-  --color-danger-mark: var(--danger-mark);
-  --color-danger-soft: var(--danger-soft);
-  --color-positive: var(--positive);
-  --color-positive-soft: var(--positive-soft);
-  --color-violet: var(--violet);
-  --color-violet-soft: var(--violet-soft);
-  --color-table-head: var(--table-head);
-  --color-header: var(--header);
-  --color-deep: var(--deep);
-  --color-deeper: var(--deeper);
-  --shadow-lift: var(--shadow-lift);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-}
-
 @layer base {
-  [data-sonner-toaster] {
-    font-family: inherit !important;
-  }
-  * {
-    @apply border-border outline-ring/50;
+  :root {
+    color-scheme: dark;
   }
   html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 8.5rem;
+    scroll-padding-top: 88px;
+    background: var(--color-ink);
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    color: #fff;
+    overflow-x: clip;
+    /* Raleway and Playfair default to old-style figures, which wobble in prices. */
+    font-variant-numeric: lining-nums;
   }
-  /* The page's own light, behind every section that has no backdrop. */
   body::before {
     content: "";
     position: fixed;
     inset: 0;
     z-index: -1;
-    pointer-events: none;
-    background:
-      radial-gradient(60rem 36rem at 100% 0%, var(--aurora-a), transparent 70%),
-      radial-gradient(56rem 40rem at 0% 100%, var(--aurora-b), transparent 70%);
+    background: radial-gradient(ellipse 120% 60% at 50% 100%, #06285a 0%, transparent 70%);
   }
-  .dark body::before {
-    background: radial-gradient(ellipse 120% 60% at 50% 100%, #06285a, transparent 70%);
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-line);
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid #3bb4ff;
+    outline-offset: 2px;
   }
   h1,
   h2,
   h3 {
-    @apply font-display text-balance;
-    letter-spacing: -0.022em;
-  }
-  button:not(:disabled),
-  [role="button"]:not(:disabled) {
-    cursor: pointer;
+    text-wrap: balance;
   }
   ::selection {
-    background: var(--brand-soft);
-    color: var(--foreground);
+    background: var(--color-aqua);
+    color: var(--color-ink);
   }
 }
 
 @layer components {
-  /* The blue-to-purple glass of the reference, for cards and panels. */
-  .glass {
-    border: 1px solid var(--glass-edge);
-    background-image: var(--glass);
-    box-shadow: 0 0 28px -8px rgb(111 233 255 / 0.35);
+  .wrap {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 1240px;
+    padding-inline: 1rem;
   }
-  .glass-deep {
-    --glass: linear-gradient(150deg, #2f63b8, #2a4590 50%, #4a24b0);
-    --glass-edge: rgb(255 255 255 / 0.2);
-  }
-
-  /* Buttons: hard edges, with two corners cut where the browser can draw it. */
-  .btn {
-    --cut: 8px;
-    position: relative;
-    border-radius: 3px;
-  }
-  .btn[data-size="lg"],
-  .btn[data-size="icon-lg"] {
-    --cut: 10px;
-  }
-  .btn[data-size="xs"],
-  .btn[data-size="sm"],
-  .btn[data-size="icon-xs"],
-  .btn[data-size="icon-sm"] {
-    --cut: 6px;
-  }
-  @supports (corner-shape: bevel) {
-    .btn {
-      corner-shape: bevel;
-      border-radius: 0 var(--cut) 0 var(--cut);
+  @media (width >= 640px) {
+    .wrap {
+      padding-inline: 1.5rem;
     }
   }
-  .btn-solid {
+
+  .display {
+    font-family: var(--font-display);
+    letter-spacing: -0.005em;
+  }
+  .script {
+    font-family: var(--font-script);
+    font-weight: 400;
+  }
+
+  /* Text gradients drift slowly from end to end. */
+  .grad-text,
+  .grad-magic {
+    background-size: 200% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: text-drift 7s linear infinite;
+  }
+  .grad-text {
+    background-image: linear-gradient(90deg, #3ff0dc, #5b9dff 25%, #3ff0dc 50%, #5b9dff 75%, #3ff0dc);
+  }
+  .grad-magic {
+    background-image: linear-gradient(90deg, #6ff4ff, #8fb8ff 17%, #a77bff 33%, #8fb8ff 50%, #6ff4ff 66%, #6ff4ff);
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+  }
+
+  /* Pills. A band of light crosses them on hover. */
+  .btn {
+    position: relative;
     isolation: isolate;
     overflow: hidden;
-    background-image: linear-gradient(135deg, var(--btn-from), var(--btn-to));
-    box-shadow:
-      inset 0 1px 0 rgb(255 255 255 / 0.28),
-      inset 0 -2px 0 var(--btn-edge),
-      0 6px 16px -8px var(--btn-edge);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition:
+      filter 0.15s,
+      translate 0.15s,
+      background-color 0.15s;
   }
-  .btn-solid::before {
+  .btn::after {
     content: "";
     position: absolute;
-    inset: 0 auto 0 0;
-    z-index: -1;
-    width: 45%;
-    transform: translateX(-160%) skewX(-22deg);
-    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.42), transparent);
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+    translate: -110% 0;
     pointer-events: none;
   }
-  .btn-solid:hover::before,
-  .btn-solid:focus-visible::before {
-    transform: translateX(320%) skewX(-22deg);
-    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  .btn:active {
+    scale: 0.98;
   }
-  .btn-solid:hover {
-    box-shadow:
-      inset 0 1px 0 rgb(255 255 255 / 0.4),
-      inset 0 -2px 0 var(--btn-edge),
-      0 8px 26px -6px var(--btn-glow);
+  @media (hover: hover) {
+    .btn:hover {
+      filter: brightness(1.08);
+      translate: 0 -1px;
+    }
+    .btn:hover::after {
+      translate: 110% 0;
+      transition: translate 0.6s ease-out;
+    }
+  }
+  .btn-aqua {
+    background: linear-gradient(90deg, #6ff4ff, #7aa8ff);
+    color: var(--color-navy);
+    box-shadow: 0 10px 30px -8px rgb(44 195 230 / 0.55);
+  }
+  .btn-teal {
+    background: linear-gradient(90deg, #7dfbe9, #6fe9ff);
+    color: #021a26;
+    box-shadow: 0 10px 30px -6px rgb(111 233 255 / 0.6);
+  }
+  .btn-red {
+    background: linear-gradient(90deg, #e8313f, #cf0c26);
+    color: #fff;
+    box-shadow: 0 10px 30px -8px rgb(255 42 58 / 0.7);
   }
 
-  /* Surfaces that light up around the pointer. PointerGlow sets --mx and --my. */
-  .magic {
+  .glass {
+    background: linear-gradient(150deg, #2f63b8 0%, #2a4590 50%, #4a24b0 100%);
+  }
+  .glass-deep {
+    background: linear-gradient(140deg, #1f4a9e 0%, #22387a 55%, #3f22a0 100%);
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(#1f2b4455 1px, transparent 1px), linear-gradient(90deg, #1f2b4455 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .field {
+    width: 100%;
+    min-height: 48px;
+    border-radius: 0.75rem;
+    border: 1px solid rgb(255 255 255 / 0.25);
+    background-color: var(--color-field);
+    padding-inline: 1rem;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .field::placeholder {
+    color: rgb(255 255 255 / 0.65);
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--color-aqua);
+    box-shadow: 0 0 0 3px rgb(47 243 255 / 0.25);
+  }
+}
+
+/* ---------- Effects ---------- */
+@layer components {
+  /* Cards that lean toward the pointer and light up under it. PointerFx sets the variables. */
+  [data-fx] {
+    position: relative;
+    transition: transform 0.3s ease-out;
+  }
+  [data-fx]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgb(111 244 255 / 0.24), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    [data-fx]:hover::after {
+      opacity: 1;
+    }
+    [data-fx="tilt"]:hover {
+      transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
+      transition-duration: 0.12s;
+    }
+  }
+
+  /* A light that travels around the border. */
+  .beam {
     position: relative;
   }
-  .magic:not(.magic-dark) {
-    background-image: linear-gradient(155deg, var(--card) 40%, color-mix(in oklab, var(--card), var(--brand-soft) 75%));
-  }
-  .magic::before,
-  .magic::after {
+  .beam::before {
     content: "";
     position: absolute;
     inset: 0;
+    z-index: 2;
     border-radius: inherit;
+    padding: 2px;
+    background: conic-gradient(from var(--angle), transparent 55%, #2ff3ff 78%, #fff 86%, #a77bff 94%, transparent);
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
     pointer-events: none;
+    animation: orbit 6s linear infinite;
+  }
+  .beam-hover::before {
     opacity: 0;
-    transition: opacity 0.35s;
+    animation-play-state: paused;
+    transition: opacity 0.3s;
   }
-  .magic::before {
-    padding: 1.5px;
-    background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 0%), var(--glow), var(--primary) 45%, transparent 80%);
-    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-  }
-  .magic::after {
-    background: radial-gradient(20rem circle at var(--mx, 50%) var(--my, 0%), color-mix(in srgb, var(--glow) 13%, transparent), transparent 75%);
-  }
-  .magic-dark::after {
-    background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 0%), rgb(255 255 255 / 0.16), transparent 75%);
-  }
-  .magic-dark::before {
-    background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 0%), #fff, transparent 75%);
-  }
-  .magic:hover::before,
-  .magic:hover::after,
-  .magic:focus-within::before {
+  .beam-hover:is(:hover, :focus-within)::before {
     opacity: 1;
+    animation-play-state: running;
   }
 
-  /* Set when a visitor dismisses the deal alert. */
-  [data-deals="closed"] .deals-alert {
-    display: none;
-  }
-
-  .text-magic {
-    padding-bottom: 0.12em;
-    background: linear-gradient(100deg, var(--text-from), var(--text-mid) 35%, var(--text-to) 55%, var(--text-mid) 75%, var(--text-from)) 0 0 / 220% 100%;
-    background-clip: text;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-    color: transparent;
-    animation: fx-shimmer 9s ease-in-out infinite alternate;
-  }
-  .on-deep {
-    --text-from: #ffffff;
-    --text-mid: #6ff4ff;
-    --text-to: #a7b4ff;
-  }
-
-  .fx-beam {
+  /* Blurred lights that wander behind a section. */
+  .glow {
     position: absolute;
-    inset: 0;
-    padding: 1.5px;
-    border-radius: inherit;
+    border-radius: 999px;
+    filter: blur(120px);
     pointer-events: none;
-    background: conic-gradient(from var(--beam), transparent 0 68%, var(--glow) 88%, #fff 95%, transparent);
-    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-    animation: fx-beam 7s linear infinite;
+    animation: wander 18s ease-in-out infinite alternate;
   }
 
-  .fx-backdrop {
-    position: absolute;
-    inset: 0;
-    z-index: -10;
+  /* Scroll reveals. Browsers without view timelines simply show the content. */
+  @supports (animation-timeline: view()) {
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .reveal {
+        animation: reveal linear both;
+        animation-timeline: view();
+        animation-range: entry calc(var(--i, 0) * 5%) entry calc(45% + var(--i, 0) * 6%);
+      }
+    }
+  }
+
+  /* Entrance of the first screen, in order of --i. */
+  .enter {
+    animation: enter 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 90ms);
+  }
+  .write {
+    animation: write 1.3s cubic-bezier(0.6, 0.1, 0.3, 1) 0.35s both;
+  }
+
+  .marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 160s linear infinite;
+  }
+  .marquee-wrap {
     overflow: hidden;
-    pointer-events: none;
-    background: linear-gradient(180deg, var(--card), color-mix(in oklab, var(--background), var(--brand-soft) 45%));
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   }
-  .fx-backdrop[data-tone="deep"] {
-    --glow: #2ff3ff;
-    --aurora-a: rgb(47 243 255 / 0.16);
-    --aurora-b: rgb(124 58 237 / 0.34);
-    --grid-line: rgb(255 255 255 / 0.05);
-    background: linear-gradient(135deg, #04163a, #0b2f6b 45%, #1a1450 80%, #020814);
+  .marquee-wrap:is(:hover, :focus-within) .marquee,
+  .marquee[data-paused="true"] {
+    animation-play-state: paused;
   }
-  .dark .fx-backdrop:not([data-tone="deep"]) {
-    background: linear-gradient(180deg, #061233, #030b1f);
-  }
-  /* The hairline of light where one section meets the next. */
-  .fx-backdrop::after {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--glow) 70%, transparent) 50%, transparent);
-  }
-  .fx-aurora {
-    position: absolute;
-    inset: -25%;
-    background:
-      radial-gradient(38% 46% at 78% 26%, var(--aurora-a), transparent 70%),
-      radial-gradient(42% 50% at 20% 74%, var(--aurora-b), transparent 70%);
-    animation: fx-drift 22s ease-in-out infinite alternate;
-  }
-  .fx-grid {
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--grid-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: radial-gradient(75% 85% at 65% 0%, #000, transparent);
-  }
-  .fx-market {
-    position: absolute;
-    inset: auto 0 0;
-    width: 100%;
-    height: min(100%, 26rem);
-    opacity: 0.22;
-    /* Keeps the chart clear of the headings, which sit on the left. */
-    mask-image: linear-gradient(90deg, transparent 45%, #000 75%);
-  }
-  [data-tone="deep"] .fx-market {
-    opacity: 0.24;
-    mask-image: linear-gradient(90deg, transparent, #000 35%);
-  }
-  .fx-up {
-    fill: var(--glow);
-    stroke: var(--glow);
-  }
-  .fx-down {
-    fill: none;
-    stroke: var(--ring);
-  }
-  .fx-pulse {
-    fill: none;
-    stroke: var(--brand);
-    stroke-width: 3;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-dasharray: 9 91;
-    animation: fx-pulse 8s linear infinite;
-  }
-  [data-tone="deep"] .fx-pulse {
-    stroke: #fff;
-  }
-  .fx-spark {
-    position: absolute;
-    bottom: 0;
-    border-radius: 50%;
-    background: var(--glow);
-    box-shadow: 0 0 10px 1px var(--glow);
-    opacity: 0;
-    animation: fx-rise linear infinite;
-  }
-}
 
-@keyframes fx-shimmer {
-  to { background-position: 100% 0; }
-}
-@keyframes fx-beam {
-  to { --beam: 360deg; }
-}
-@keyframes fx-drift {
-  from { transform: translate3d(-4%, -3%, 0); }
-  to { transform: translate3d(5%, 4%, 0) scale(1.08); }
-}
-@keyframes fx-pulse {
-  from { stroke-dashoffset: 100; }
-  to { stroke-dashoffset: 0; }
-}
-@keyframes fx-rise {
-  0% { transform: translateY(0); opacity: 0; }
-  15% { opacity: 0.75; }
-  100% { transform: translateY(-30rem); opacity: 0; }
-}
+  .candle {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: candle 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+  .price-line {
+    stroke-dasharray: 1;
+    animation: draw 2.6s ease-out 0.5s both;
+  }
 
-@layer utilities {
-  .shell {
-    @apply mx-auto w-full max-w-[84rem] px-4 sm:px-6 lg:px-8;
+  .halo {
+    background: conic-gradient(from var(--angle), #2ff3ff00, #2ff3ff, #7c3aed, #2ff3ff00 60%);
+    mask: radial-gradient(closest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+    animation: orbit 9s linear infinite;
   }
-  .link {
-    @apply font-medium text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:decoration-primary;
+
+  .bob {
+    animation: bob 5s ease-in-out infinite alternate;
   }
-  .no-scrollbar {
+  .pulse-ring {
+    animation: pulse-ring 2.6s ease-out infinite;
+  }
+
+  .snapx {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
     scrollbar-width: none;
   }
-  .no-scrollbar::-webkit-scrollbar {
+  .snapx::-webkit-scrollbar {
     display: none;
+  }
+  .snapx > * {
+    scroll-snap-align: start;
+  }
+
+  .video-dialog::backdrop {
+    background: rgb(2 8 20 / 0.85);
+    backdrop-filter: blur(6px);
+  }
+}
+
+@keyframes text-drift {
+  to {
+    background-position: -100% 0;
+  }
+}
+@keyframes orbit {
+  to {
+    --angle: 360deg;
+  }
+}
+@keyframes wander {
+  to {
+    transform: translate(60px, 40px) scale(1.15);
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    translate: 0 36px;
+  }
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    translate: 0 22px;
+    filter: blur(6px);
+  }
+}
+@keyframes write {
+  from {
+    clip-path: inset(-20% 100% -20% -5%);
+  }
+  to {
+    clip-path: inset(-20% -10% -20% -5%);
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes candle {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes bob {
+  to {
+    translate: 0 -10px;
+  }
+}
+@keyframes pulse-ring {
+  from {
+    opacity: 0.7;
+    scale: 1;
+  }
+  to {
+    opacity: 0;
+    scale: 2;
+  }
+}
+@keyframes promo-progress {
+  from {
+    scale: 0 1;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fx-pulse,
-  .fx-spark {
-    display: none;
-  }
-  html {
-    scroll-behavior: auto;
-  }
   *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
   }
-}
-
-@media print {
-  [data-print="hide"] {
-    display: none !important;
+  .marquee-wrap {
+    overflow-x: auto;
   }
 }
