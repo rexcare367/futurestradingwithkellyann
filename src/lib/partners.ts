@@ -1,4 +1,5 @@
 import { ACCOUNTS } from "@/lib/accounts"
+import { firstNumber, isNone } from "@/lib/values"
 import { LINKS } from "@/lib/site"
 
 type PartnerInfo = {
@@ -44,7 +45,7 @@ function toPartner(info: PartnerInfo): Partner {
   const accounts = ACCOUNTS.filter((account) => account.firm === info.name)
   if (!accounts.length) throw new Error(`No accounts in props.json for partner "${info.name}"`)
 
-  const unlimited = accounts.filter((account) => !account.dailyLoss).length
+  const unlimited = accounts.filter((account) => isNone(account.dailyLoss)).length
   const drawdowns = [...new Set(accounts.map((account) => account.drawdown))]
   const lowest = Math.min(...accounts.map((account) => account.price))
 
@@ -54,7 +55,7 @@ function toPartner(info: PartnerInfo): Partner {
     code: accounts[0].code,
     url: accounts[0].url,
     highlights: [
-      `Payouts from day ${Math.min(...accounts.map((account) => account.daysToPayout))}`,
+      `Payouts from day ${Math.min(...accounts.map((account) => firstNumber(account.daysToPayout)))}`,
       unlimited === accounts.length
         ? "No daily loss limit"
         : unlimited

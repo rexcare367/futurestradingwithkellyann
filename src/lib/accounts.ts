@@ -1,4 +1,5 @@
 import raw from "@/data/props.json"
+import { firstNumber, isNone } from "@/lib/values"
 
 /** [start of the account name, firm] */
 const FIRMS: [prefix: string, firm: string][] = [
@@ -20,33 +21,41 @@ const FIRMS: [prefix: string, firm: string][] = [
   ["IQ Capital", "IQ Capital"],
 ]
 
-/** One row of the Prop Rules table. `null` means the account has no such rule. */
+export type Tier = "gold" | "silver" | "caution"
+
+/** One row of the Prop Rules table. A trailing asterisk on a rule means extra conditions apply. */
 export type Account = {
   id: number
+  tier: Tier
   firm: string
   plan: string
   url: string
-  drawdown: string
-  platforms: string[]
-  dailyLoss: string | null
-  consistency: string | null
-  /** The source data marks these rules with an asterisk: extra conditions apply. */
-  dailyLossNote: boolean
-  consistencyNote: boolean
-  news: boolean
+  /** Account price plus setup fee, in dollars. */
   price: number
-  reset: number
   code: string
-  daysToPayout: number
+  accountType: string
+  platforms: string[]
+  maxAccounts: string[]
+  drawdownAmount: string
+  drawdown: string
+  consistencyEval: string
+  consistencyFunded: string
+  dailyLoss: string
+  profitTarget: string
+  daysToPass: string
+  daysToPayout: string
+  buffer: string
+  maxPayout: string[]
+  accountPrice: string
+  setupFee: string
+  profitSplit: string
+  rules: Record<string, boolean>
 }
 
-const isNone = (value: string) => /^none\*?$/i.test(value)
-const noStar = (value: string) => value.replace(/\*$/, "")
-
-/** First number in a string. "None" is 0. */
-function toNumber(value: string) {
-  const match = value.replace(/,/g, "").match(/\d+(\.\d+)?/)
-  return match ? Number(match[0]) : 0
+/** The source mixes "$3000", "$3,000" and "2000". All of them become "$3,000" style. */
+function money(value: string) {
+  if (isNone(value)) return value.replace(/^n/, "N")
+  return value.replace(/\$?(\d{4,})/g, (_, digits) => `$${Number(digits).toLocaleString("en-US")}`)
 }
 
 /** "Humble Futures (Express Path - EOD)" at Humble Futures is "Express Path - EOD". */
@@ -60,31 +69,32 @@ function planName(name: string, prefix: string) {
   return plan.charAt(0).toUpperCase() + plan.slice(1)
 }
 
-function consistency(evaluation: string, funded: string) {
-  const parts = [
-    isNone(evaluation) ? null : `${noStar(evaluation)} eval`,
-    isNone(funded) ? null : `${noStar(funded)} funded`,
-  ].filter(Boolean)
-  return parts.length ? parts.join(" · ") : null
-}
-
 export const ACCOUNTS: Account[] = raw.map((account) => {
   const [prefix, firm] = FIRMS.find(([start]) => account.name.startsWith(start)) ?? ["", account.name]
   return {
     id: account.id,
+    tier: account.tier as Tier,
     firm,
     plan: planName(account.name, prefix),
     url: account.url,
-    drawdown: account.drawdown[account.drawdown.length - 1],
-    platforms: account.platforms,
-    dailyLoss: isNone(account.dailyLossLimit) ? null : noStar(account.dailyLossLimit),
-    dailyLossNote: account.dailyLossLimit.endsWith("*"),
-    consistency: consistency(account.consistencyEval, account.consistencyPA),
-    consistencyNote: account.consistencyEval.endsWith("*") || account.consistencyPA.endsWith("*"),
-    news: account.rules.News,
-    price: toNumber(account.totalCost),
-    reset: toNumber(account.resetFee),
+    price: firstNumber(account.totalCost),
     code: account.promoCode,
-    daysToPayout: toNumber(account.daysToPayout),
+    accountType: account.accountType,
+    platforms: account.platforms,
+    maxAccounts: account.maxAccounts,
+    drawdownAmount: account.drawdown[0],
+    drawdown: account.drawdown[account.drawdown.length - 1],
+    consistencyEval: account.consistencyEval,
+    consistencyFunded: account.consistencyPA,
+    dailyLoss: account.dailyLossLimit,
+    profitTarget: money(account.profitTarget),
+    daysToPass: account.daysToPass,
+    daysToPayout: account.daysToPayout,
+    buffer: money(account.buffer),
+    maxPayout: account.maxPayout.map(money),
+    accountPrice: account.accountPrice,
+    setupFee: account.setupFee,
+    profitSplit: account.profitSplit,
+    rules: account.rules,
   }
 })

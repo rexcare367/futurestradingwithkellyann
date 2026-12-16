@@ -11,10 +11,12 @@ export const metadata: Metadata = {
 
 export default function PropRulesPage() {
   return (
-    <section className="wrap py-12">
-      <SectionTitle as="h1" sub="Search and filter every partner account side by side. Click a column to sort.">
-        Prop Firm Rules Comparison
-      </SectionTitle>
+    <section className="py-12">
+      <div className="wrap">
+        <SectionTitle as="h1" sub="Search and filter every partner account side by side. Click a column to sort.">
+          Prop Firm Rules Comparison
+        </SectionTitle>
+      </div>
       <PropTable accounts={ACCOUNTS} />
     </section>
   )

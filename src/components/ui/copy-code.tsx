@@ -69,9 +69,9 @@ export function BigCode({ code, compact }: { code: string; compact?: boolean }) 
 /** The small code pill of the Prop Rules table. */
 export function CodePill({ code }: { code: string }) {
   return (
-    <CopyButton code={code} className="btn btn-teal min-h-[36px] px-3.5 font-mono text-[13px] tracking-wide">
+    <CopyButton code={code} className="btn btn-teal min-h-[34px] gap-1! px-2.5 font-mono text-[12px]">
       {code}
-      <Copy className="size-3.5 opacity-70" />
+      <Copy className="size-3 opacity-70" />
     </CopyButton>
   )
 }
