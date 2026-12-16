@@ -17,12 +17,23 @@ async function copyText(text: string) {
 }
 
 /** A button that copies a promo code, with sparks and a toast. */
-export function CopyButton({ code, className, children }: { code: string; className: string; children: ReactNode }) {
+export function CopyButton({
+  code,
+  className,
+  tabIndex,
+  children,
+}: {
+  code: string
+  className: string
+  tabIndex?: number
+  children: ReactNode
+}) {
   return (
     <button
       type="button"
       title="Click to copy"
       aria-label={`Copy code ${code}`}
+      tabIndex={tabIndex}
       className={className}
       onClick={async (event) => {
         const button = event.currentTarget

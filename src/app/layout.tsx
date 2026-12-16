@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next"
 import { Kaushan_Script, Playfair_Display, Raleway } from "next/font/google"
 import { MotionConfig } from "motion/react"
 import { PointerFx } from "@/components/effects/pointer-fx"
+import { DealRibbon, type Deal } from "@/components/layout/deal-ribbon"
 import { Footer } from "@/components/layout/footer"
 import { Header } from "@/components/layout/header"
-import { PromoBar, type Promo } from "@/components/layout/promo-bar"
 import { CopyToast } from "@/components/ui/copy-code"
 import { PARTNERS } from "@/lib/partners"
 import { SITE } from "@/lib/site"
@@ -34,9 +34,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#020814" }
 
 const vest = PARTNERS.find((partner) => partner.name === "Vest Markets")!
-const PROMOS: Promo[] = [
-  { name: `PERPS are here! Click here to check out VEST and use code ${vest.code}`, code: vest.code, url: vest.url },
-  ...PARTNERS.map(({ name, tag, code, url }) => ({ name, tag, code, url })),
+/** The code follows each text in its own box. */
+const DEALS: Deal[] = [
+  { firm: vest.name, logo: vest.logo, text: "PERPS are here! Click here to check out VEST and use code", code: vest.code, url: vest.url },
+  ...PARTNERS.map(({ name, logo, tag, code, url }) => ({ firm: name, logo, text: name, tag, code, url })),
 ]
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -50,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           >
             Skip to content
           </a>
-          <PromoBar promos={PROMOS} />
+          <DealRibbon deals={DEALS} />
           <Header />
           <main id="main" className="flex-1">{children}</main>
           <Footer />

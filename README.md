@@ -34,7 +34,7 @@ There is no backend. Everything is a file, and every page is prerendered.
 | Menu, social and outside links | `src/lib/site.ts` |
 | Colors, buttons and effect styles | `src/app/globals.css` |
 
-Partner cards and the top promo bar take their code, lowest price and highlights from `props.json`, so they always match the table.
+Partner cards and the scrolling deal ribbon at the top take their code, lowest price and highlights from `props.json`, so they always match the table.
 
 ## Effects
 
