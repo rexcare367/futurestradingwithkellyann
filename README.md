@@ -29,7 +29,7 @@ There is no backend. Everything is a file, and every page is prerendered.
 | Prop accounts: prices, rules, codes, partner links | `src/data/props.json` |
 | Partner order, promo tags, review videos, logos | `src/lib/partners.ts` |
 | Platform logos in the Prop Rules table | `src/lib/platforms.ts`, files in `public/images/platforms` |
-| Videos, newest first | `src/data/videos.json` |
+| Videos, newest first. Add `"short": true` to a YouTube Short | `src/data/videos.json` |
 | Testimonials (real quotes, keep them word for word) | `src/lib/testimonials.ts` |
 | Live schedule and host bios | `src/lib/hosts.ts` |
 | Menu, social and outside links | `src/lib/site.ts` |

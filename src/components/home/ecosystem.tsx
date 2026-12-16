@@ -39,7 +39,7 @@ export function Ecosystem() {
                 href={site.href}
                 {...OUT}
                 data-fx="tilt"
-                className="beam beam-hover group block h-full overflow-hidden rounded-2xl border bg-panel shadow-lg shadow-black/30"
+                className="beam beam-hover group block h-full overflow-hidden rounded-2xl border border-frost/40 bg-linear-to-b from-[#123a78] to-[#0b2350] shadow-lg shadow-black/30"
               >
                 <div className="relative grid h-44 place-items-center sm:h-52" style={{ background: site.background }}>
                   <ArrowUpRight className="absolute top-4 right-4 size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
