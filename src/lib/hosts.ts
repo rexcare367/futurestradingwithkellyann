@@ -31,7 +31,7 @@ export const HOSTS: Host[] = [
     role: "Founder · Power Hour host",
     session: "Power Hour",
     time: "3PM – 4PM",
-    bio: "Kelly Ann is a proud Army and Navy mom, a trader since 2020 and the founder of FTWKA. She trades futures and perpetual futures live during Power Hour, with prop firm news between setups. Passionate about her community and lifting others, she spends her days standing up for traders: pushing prop firms to pay out, fix unfair rules and treat people right. She built LiveWire Indicators and PropSaver to make trading fairer and more affordable for everyone.",
+    bio: "Kelly Ann is a proud Army and Navy mom, a trader since 2020 and the founder of FTWKA. She trades futures and perpetual futures live during Power Hour, with prop firm news between setups. Passionate about her community and lifting others, she spends her days standing up for traders: pushing prop firms to pay out, fix unfair rules and treat people right. She built LiveWire Indicators and PropSaver.",
     cutout: { src: "/images/brand/kelly.webp", width: 500, height: 621 },
     avatar: "/images/brand/kelly.webp",
   },

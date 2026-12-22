@@ -35,7 +35,7 @@ There is no backend. Everything is a file, and every page is prerendered.
 | Menu, social and outside links | `src/lib/site.ts` |
 | Colors, buttons and effect styles | `src/app/globals.css` |
 
-Partner cards and the scrolling deal ribbon at the top take their code, lowest price and highlights from `props.json`, so they always match the table.
+Partner cards and the scrolling deal ribbon at the top take their code, lowest price and highlights from `props.json`, so they always match the table. Tradesyncer is a tool, not a prop firm, so its details are in `src/lib/partners.ts`.
 
 ## Effects
 
@@ -44,4 +44,4 @@ Partner cards and the scrolling deal ribbon at the top take their code, lowest p
 ## Before launch
 
 - **Forms:** the contact form and newsletter open the visitor's email app. Replace `openEmail` in `src/lib/email.ts` with a request to the email service.
-- **Partner logos:** add a file to `public/images/partners` and set `logo` in `src/lib/partners.ts`. Cards show initials until then.
+- **Partner logos:** for a new partner, add a square image with its own background (192 × 192) to `public/images/partners` and set `logo` in `src/lib/partners.ts`. Cards show initials until then.

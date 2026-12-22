@@ -47,7 +47,7 @@ export function Partners() {
         <SectionTitle sub="Every firm here is one I partner with and keep an eye on. No rankings — pick the rules that fit how you trade.">
           Official Partners &amp; Deals
         </SectionTitle>
-        <ul className="snapx -mx-4 flex gap-4 scroll-px-4 px-4 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-3 xl:grid-cols-5">
+        <ul className="snapx -mx-4 flex gap-4 scroll-px-4 px-4 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-3">
           {FEATURED.map((partner, i) => (
             <li key={partner.name} className="reveal shrink-0 basis-[85%] sm:basis-auto" style={order(i)}>
               <article

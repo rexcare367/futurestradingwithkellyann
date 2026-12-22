@@ -12,6 +12,7 @@ export const LINKS = {
   livewire: "https://livewireindicators.com/",
   propsaver: "https://propsaver.com",
   rankprops: "http://rankprops.com/",
+  tradesyncer: "https://bit.ly/TradesyncerKellyAnn",
   youtube: "https://www.youtube.com/@FuturesTradingwithKellyAnn",
   x: "https://x.com/Kellyanntrades",
   discord: "https://discord.com/invite/qvmVEJEtkA",

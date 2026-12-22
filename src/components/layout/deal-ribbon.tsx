@@ -48,7 +48,7 @@ function DealItem({ deal, copy }: { deal: Deal; copy?: boolean }) {
             alt=""
             width={36}
             height={36}
-            className="size-[18px] rounded-[4px] bg-white object-contain opacity-80 grayscale transition group-hover:opacity-100 group-hover:grayscale-0"
+            className="size-[18px] rounded-[4px] object-cover opacity-80 grayscale transition group-hover:opacity-100 group-hover:grayscale-0"
           />
         ) : (
           <span
