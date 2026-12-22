@@ -1,8 +1,9 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Newsletter } from "@/components/layout/newsletter"
+import { ExternalMark } from "@/components/ui/external-mark"
 import { Socials } from "@/components/ui/socials"
-import { NAV, OUR_SITES, OUT } from "@/lib/site"
+import { OUR_SITES, OUT, PAGES } from "@/lib/site"
 
 const link = "flex min-h-[36px] w-fit items-center text-[15px] text-aqua transition hover:translate-x-1 hover:text-white"
 
@@ -23,14 +24,14 @@ export function Footer() {
           </div>
           <nav aria-labelledby="footer-explore">
             <h2 id="footer-explore" className="mb-3 text-[20px] font-bold">Explore</h2>
-            {NAV.filter((item) => !item.external).map((item) => (
+            {PAGES.map((item) => (
               <Link key={item.label} href={item.href} className={link}>{item.label}</Link>
             ))}
           </nav>
           <nav aria-labelledby="footer-sites">
             <h2 id="footer-sites" className="mb-3 text-[20px] font-bold">Our Sites</h2>
             {OUR_SITES.map((item) => (
-              <a key={item.label} href={item.href} {...OUT} className={link}>{item.label}</a>
+              <a key={item.label} href={item.href} {...OUT} className={link}>{item.label}<ExternalMark /></a>
             ))}
           </nav>
         </div>

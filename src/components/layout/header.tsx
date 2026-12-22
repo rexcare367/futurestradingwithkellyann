@@ -5,13 +5,14 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { AnimatePresence, motion } from "motion/react"
+import { ExternalMark } from "@/components/ui/external-mark"
 import { Socials } from "@/components/ui/socials"
 import { NAV, OUT, type NavItem } from "@/lib/site"
 
 function NavLink({ item, active, mobile, onClick }: { item: NavItem; active: boolean; mobile?: boolean; onClick?: () => void }) {
   const look = `relative rounded-md px-2.5 py-2 font-bold whitespace-nowrap transition-colors ${mobile ? "flex min-h-[44px] items-center text-[16px]" : "text-[15px]"} ${active ? "text-aqua" : "hover:text-aqua"}`
   if (item.external) {
-    return <a href={item.href} {...OUT} className={look} onClick={onClick}>{item.label}</a>
+    return <a href={item.href} {...OUT} className={look} onClick={onClick}>{item.label}<ExternalMark /></a>
   }
   return (
     <Link href={item.href} aria-current={active ? "page" : undefined} className={look} onClick={onClick}>

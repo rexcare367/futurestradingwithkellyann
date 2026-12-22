@@ -11,6 +11,7 @@ export const LINKS = {
   giveaways: "https://propsaver.com/Winners-Circle.html",
   livewire: "https://livewireindicators.com/",
   propsaver: "https://propsaver.com",
+  compareFirms: "https://propsaver.com/Compare-Firms.html",
   rankprops: "http://rankprops.com/",
   tradesyncer: "https://bit.ly/TradesyncerKellyAnn",
   youtube: "https://www.youtube.com/@FuturesTradingwithKellyAnn",
@@ -22,12 +23,21 @@ export const LINKS = {
 
 export type NavItem = { label: string; href: string; external?: boolean }
 
+/** The top nav. Prop Rules goes to PropSaver here; the on-site page is still in `PAGES`. */
 export const NAV: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Prop Rules", href: "/prop-rules" },
+  { label: "Prop Rules", href: LINKS.compareFirms, external: true },
   { label: "Live Streamers", href: "/live-streamers" },
   { label: "Giveaway Winners", href: LINKS.giveaways, external: true },
   { label: "LiveWire Indicators", href: LINKS.livewire, external: true },
+  { label: "Contact Me", href: "/contact" },
+]
+
+/** The pages on this site, for the footer and the sitemap. */
+export const PAGES: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "Prop Rules", href: "/prop-rules" },
+  { label: "Live Streamers", href: "/live-streamers" },
   { label: "Contact Me", href: "/contact" },
 ]
 
