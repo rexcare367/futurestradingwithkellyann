@@ -25,7 +25,7 @@ export function Footer() {
           <nav aria-labelledby="footer-explore">
             <h2 id="footer-explore" className="mb-3 text-[20px] font-bold">Explore</h2>
             {PAGES.map((item) => (
-              <Link key={item.label} href={item.href} className={link}>{item.label}</Link>
+              <Link key={item.label} href={item.href} className={link}>{item.label}{item.external && <ExternalMark />}</Link>
             ))}
           </nav>
           <nav aria-labelledby="footer-sites">

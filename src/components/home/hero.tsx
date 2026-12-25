@@ -41,7 +41,7 @@ export function Hero() {
             </p>
           </div>
           <div className="enter mt-8 flex flex-wrap gap-3" style={order(4)}>
-            <Link href="/prop-rules" className="btn btn-aqua min-h-[50px] px-6">Compare All Prop Rules</Link>
+            <Link href={LINKS.compareFirms} {...OUT} className="btn btn-aqua min-h-[50px] px-6">Compare All Prop Rules</Link>
             <Link href="/live-streamers" className="btn min-h-[50px] border border-emerald bg-emerald/15 px-6 hover:bg-emerald/25">
               <span className="relative size-2.5 rounded-full bg-red-500">
                 <span className="pulse-ring absolute inset-0 rounded-full bg-red-500" />

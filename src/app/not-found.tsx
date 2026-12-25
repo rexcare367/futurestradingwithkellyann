@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { LINKS, OUT } from "@/lib/site"
 
 export default function NotFound() {
   return (
@@ -9,7 +10,7 @@ export default function NotFound() {
         <p className="mx-auto mt-4 max-w-lg text-[17px] font-medium">The address may be old or mistyped. These are the two places most people are looking for.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link href="/" className="btn btn-aqua min-h-[50px] px-6">Go to Home</Link>
-          <Link href="/prop-rules" className="btn min-h-[50px] border border-frost/60 bg-white/5 px-6">Compare All Prop Rules</Link>
+          <Link href={LINKS.compareFirms} {...OUT} className="btn min-h-[50px] border border-frost/60 bg-white/5 px-6">Compare All Prop Rules</Link>
         </div>
       </div>
     </section>

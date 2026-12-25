@@ -26,8 +26,8 @@ export type NavItem = { label: string; href: string; external?: boolean }
 /** The top nav. Prop Rules goes to PropSaver here; the on-site page is still in `PAGES`. */
 export const NAV: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Prop Rules", href: LINKS.compareFirms, external: true },
   { label: "Live Streamers", href: "/live-streamers" },
+  { label: "Prop Rules", href: LINKS.compareFirms, external: true },
   { label: "Giveaway Winners", href: LINKS.giveaways, external: true },
   { label: "LiveWire Indicators", href: LINKS.livewire, external: true },
   { label: "Contact Me", href: "/contact" },
@@ -36,13 +36,13 @@ export const NAV: NavItem[] = [
 /** The pages on this site, for the footer and the sitemap. */
 export const PAGES: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Prop Rules", href: "/prop-rules" },
   { label: "Live Streamers", href: "/live-streamers" },
+  { label: "Prop Rules", href: LINKS.compareFirms, external: true },
   { label: "Contact Me", href: "/contact" },
 ]
 
 export const OUR_SITES: NavItem[] = [
-  { label: "PropSaver.com", href: LINKS.propsaver, external: true },
+  { label: "PropSaver", href: LINKS.propsaver, external: true },
   { label: "RankProps", href: LINKS.rankprops, external: true },
   { label: "LiveWire Indicators", href: LINKS.livewire, external: true },
   { label: "Giveaway Winners", href: LINKS.giveaways, external: true },
